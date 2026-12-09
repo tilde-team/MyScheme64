@@ -1,0 +1,9 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-final/init-monitor.log"
+log on
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-final/program-b46b044e687f5428.prg" 0
+> $cf00 $78 $d8 $a9 $35 $85 $01 $a2 $ff $9a $20 $db $09 $4c $50 $cf
+break exec $cf50
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-final/init-status.prg" 0 $82e7 $82e7
+dump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-final/initialized.vsf"
+quit

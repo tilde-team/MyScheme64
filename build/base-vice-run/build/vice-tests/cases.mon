@@ -1,0 +1,434 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/cases-monitor.log"
+log on
+break exec $cf50
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/000-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/000-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/000-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/001-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/001-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/001-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/002-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/002-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/002-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/003-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/003-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/003-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/004-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/004-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/004-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/005-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/005-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/005-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/006-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/006-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/006-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/007-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/007-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/007-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/008-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/008-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/008-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/009-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/009-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/009-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/010-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/010-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/010-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/011-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/011-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/011-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/012-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/012-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/012-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/013-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/013-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/013-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/014-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/014-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/014-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/015-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/015-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/015-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/016-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/016-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/016-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/017-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/017-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/017-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/018-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/018-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/018-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/019-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/019-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/019-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/020-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/020-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/020-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/021-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/021-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/021-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/022-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/022-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/022-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/023-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/023-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/023-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/024-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/024-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/024-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/025-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/025-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/025-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/026-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/026-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/026-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/027-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/027-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/027-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/028-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/028-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/028-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/029-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/029-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/029-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/030-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/030-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/030-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/031-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/031-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/031-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/032-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/032-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/032-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/033-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/033-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/033-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/034-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/034-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/034-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/035-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/035-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/035-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/036-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/036-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/036-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/037-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/037-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/037-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/038-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/038-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/038-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/039-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/039-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/039-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/040-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/040-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/040-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/041-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/041-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/041-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/042-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $93 $7c $20 $7c $0b $ad $91 $7c $d0 $07 $a9 $00 $85 $3f $20 $3c $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/042-error.prg" 0 $7c91 $7c91
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/base-vice-run/build/vice-tests/042-output.prg" 0 $c100 $c7ff
+quit

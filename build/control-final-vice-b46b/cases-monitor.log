@@ -1,0 +1,1321 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/000-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)   89/$059,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686216263
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/000-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/000-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/001-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  120/$078,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686257488
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/001-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/001-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/002-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  251/$0fb,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686226473
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/002-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/002-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/003-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  114/$072,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686217819
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/003-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/003-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/004-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  234/$0ea,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686225401
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/004-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/004-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/005-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  101/$065,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686216979
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/005-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/005-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/006-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)  182/$0b6,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686222142
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/006-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/006-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/007-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)  125/$07d,  27/$1b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686218518
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/007-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/007-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/008-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   84/$054,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686215933
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/008-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/008-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/009-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)   70/$046,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686215043
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/009-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/009-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/010-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)  101/$065,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686216993
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/010-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/010-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/011-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)   78/$04e,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686215533
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/011-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/011-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/012-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  158/$09e,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686240236
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/012-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/012-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/013-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  162/$0a2,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686240484
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/013-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/013-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/014-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  310/$136,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686249828
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/014-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/014-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/015-source.prg' from F000 to F00A (000B bytes)
+#1 (Stop on  exec cf50)  122/$07a,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686257630
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/015-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/015-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/016-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  129/$081,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686218783
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/016-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/016-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/017-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  105/$069,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686217267
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/017-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/017-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/018-source.prg' from F000 to F015 (0016 bytes)
+#1 (Stop on  exec cf50)   73/$049,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686254549
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/018-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/018-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/019-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  216/$0d8,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686224234
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/019-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/019-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/020-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)  134/$086,  27/$1b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686219085
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/020-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/020-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/021-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)   89/$059,  59/$3b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686216282
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/021-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/021-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/022-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   93/$05d,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686216489
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/022-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/022-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/023-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)  151/$097,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  686141550
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/023-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/023-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/024-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)  136/$088,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:08 X:FF Y:00 SP:ff ..-B.I.C  686140600
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/024-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/024-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/025-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)  134/$086,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  686140470
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/025-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/025-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/026-source.prg' from F000 to F002 (0003 bytes)
+#1 (Stop on  exec cf50)  126/$07e,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  686139960
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/026-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/026-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/027-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  144/$090,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  686141092
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/027-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/027-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/028-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)  170/$0aa,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:00 SP:ff ..-B.I.C  686142747
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/028-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/028-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/029-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  139/$08b,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:01 SP:ff ..-B.I.C  686140755
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/029-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/029-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/030-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  149/$095,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  686141440
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/030-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/030-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/031-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  194/$0c2,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:05 SP:ff .V-B.I.C  686144216
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/031-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/031-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/032-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  187/$0bb,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:00 SP:ff ..-B.I.C  686143779
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/032-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/032-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/033-source.prg' from F000 to F00A (000B bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  31/$1f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  686144056
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/033-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/033-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/034-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  137/$089,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  686140666
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/034-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/034-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/035-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  141/$08d,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  686140929
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/035-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/035-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/036-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  149/$095,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686966938
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/036-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/036-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/037-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  270/$10e,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:06 SP:ff ..-B.IZ.  686306279
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/037-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/037-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/038-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)   85/$055,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:07 SP:ff ..-B.IZ.  686314304
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/038-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/038-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/039-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)  200/$0c8,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718144560
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/039-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/039-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/040-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  125/$07d,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  725294655
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/040-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/040-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/041-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  304/$130,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721866145
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/041-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/041-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/042-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)   14/$00e,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  724285188
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/042-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/042-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/043-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  310/$136,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  723910707
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/043-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/043-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/044-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  118/$076,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721775803
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/044-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/044-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/045-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)   60/$03c,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  724995734
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/045-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/045-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/046-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)   61/$03d,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721418402
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/046-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/046-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/047-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  261/$105,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  723042786
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/047-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/047-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/048-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  241/$0f1,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719582056
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/048-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/048-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/049-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)   53/$035,  20/$14
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  723147599
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/049-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/049-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/050-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  137/$089,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719575537
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/050-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/050-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/051-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)   78/$04e,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719748691
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/051-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/051-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/052-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  172/$0ac,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722565429
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/052-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/052-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/053-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  151/$097,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  724942468
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/053-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/053-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/054-source.prg' from F000 to F01D (001E bytes)
+#1 (Stop on  exec cf50)   25/$019,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  726054950
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/054-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/054-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/055-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  305/$131,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  723379687
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/055-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/055-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/056-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)    1/$001,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722554648
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/056-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/056-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/057-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  287/$11f,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  731005108
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/057-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/057-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/058-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)   93/$05d,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  741960949
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/058-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/058-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/059-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)  177/$0b1,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  725907256
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/059-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/059-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/060-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)   57/$039,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  724268241
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/060-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/060-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/061-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  111/$06f,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722836756
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/061-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/061-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/062-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)  262/$106,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  717539191
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/062-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/062-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/063-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)  249/$0f9,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  717538318
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/063-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/063-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/064-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  722449309
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/064-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/064-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/065-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  287/$11f,  11/$0b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  720528428
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/065-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/065-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/066-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)   39/$027,  42/$2a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  724326099
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/066-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/066-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/067-source.prg' from F000 to F020 (0021 bytes)
+#1 (Stop on  exec cf50)  219/$0db,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  701163029
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/067-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/067-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/068-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  237/$0ed,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  700142013
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/068-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/068-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/069-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  265/$109,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721136385
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/069-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/069-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/070-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  202/$0ca,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686695147
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/070-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/070-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/071-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)   73/$049,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686686993
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/071-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/071-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/072-source.prg' from F000 to F022 (0023 bytes)
+#1 (Stop on  exec cf50)  232/$0e8,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  686421852
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/072-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/072-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/073-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  292/$124,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686720419
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/073-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/073-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/074-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)   38/$026,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686684776
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/074-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/074-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/075-source.prg' from F000 to F024 (0025 bytes)
+#1 (Stop on  exec cf50)   77/$04d,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  697851870
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/075-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/075-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/076-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  177/$0b1,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  713012927
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/076-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/076-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/077-source.prg' from F000 to F030 (0031 bytes)
+#1 (Stop on  exec cf50)  100/$064,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  709076877
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/077-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/077-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/078-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)   16/$010,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687017546
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/078-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/078-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/079-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)   77/$04d,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  747856730
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/079-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/079-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/080-source.prg' from F000 to F080 (0081 bytes)
+#1 (Stop on  exec cf50)   31/$01f,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  758114235
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/080-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/080-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/081-source.prg' from F000 to F04D (004E bytes)
+#1 (Stop on  exec cf50)  173/$0ad,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  710536001
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/081-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/081-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/082-source.prg' from F000 to F073 (0074 bytes)
+#1 (Stop on  exec cf50)  237/$0ed,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  725223101
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/082-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/082-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/083-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)   47/$02f,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686842595
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/083-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/083-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/084-source.prg' from F000 to F02C (002D bytes)
+#1 (Stop on  exec cf50)  294/$126,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687074362
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/084-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/084-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/085-source.prg' from F000 to F123 (0124 bytes)
+#1 (Stop on  exec cf50)   73/$049,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  827286343
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/085-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/085-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/086-source.prg' from F000 to F0C1 (00C2 bytes)
+#1 (Stop on  exec cf50)  192/$0c0,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  793603474
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/086-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/086-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/087-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)   21/$015,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688393756
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/087-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/087-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/088-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  689682133
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/088-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/088-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/089-source.prg' from F000 to F02F (0030 bytes)
+#1 (Stop on  exec cf50)  148/$094,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  691350203
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/089-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/089-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/090-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687205494
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/090-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/090-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/091-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687205472
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/091-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/091-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/092-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  117/$075,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687534941
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/092-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/092-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/093-source.prg' from F000 to F040 (0041 bytes)
+#1 (Stop on  exec cf50)  235/$0eb,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687286847
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/093-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/093-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/094-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)  110/$06e,  52/$34
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687632830
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/094-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/094-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/095-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)  250/$0fa,  20/$14
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687641618
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/095-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/095-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/096-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)  279/$117,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  700007056
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/096-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/096-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/097-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)   94/$05e,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687533511
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/097-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/097-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/098-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)  296/$128,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687526561
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/098-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/098-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/099-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)   28/$01c,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687529350
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/099-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/099-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/100-source.prg' from F000 to F04D (004E bytes)
+#1 (Stop on  exec cf50)    9/$009,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687940916
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/100-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/100-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/101-source.prg' from F000 to F041 (0042 bytes)
+#1 (Stop on  exec cf50)  226/$0e2,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  698431284
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/101-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/101-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/102-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  282/$11a,  52/$34
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  699437266
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/102-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/102-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/103-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  240/$0f0,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687523092
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/103-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/103-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/104-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)  281/$119,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687525621
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/104-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/104-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/105-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)  304/$130,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  705669587
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/105-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/105-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/106-source.prg' from F000 to F04F (0050 bytes)
+#1 (Stop on  exec cf50)  175/$0af,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  707312530
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/106-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/106-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/107-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)   64/$040,  13/$0d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  699187621
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/107-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/107-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/108-source.prg' from F000 to F040 (0041 bytes)
+#1 (Stop on  exec cf50)  307/$133,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687212807
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/108-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/108-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/109-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)   53/$035,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687511277
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/109-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/109-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/110-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)  229/$0e5,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687286496
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/110-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/110-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/111-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)  304/$130,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  700264187
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/111-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/111-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/112-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)  250/$0fa,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  710580160
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/112-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/112-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/113-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)    6/$006,  20/$14
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  730535294
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/113-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/113-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/114-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  116/$074,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686905932
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/114-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/114-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/115-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  204/$0cc,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  699668172
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/115-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/115-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/116-source.prg' from F000 to F082 (0083 bytes)
+#1 (Stop on  exec cf50)    1/$001,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688254951
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/116-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/116-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/117-source.prg' from F000 to F15E (015F bytes)
+#1 (Stop on  exec cf50)    8/$008,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  748068573
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/117-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/117-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/118-source.prg' from F000 to F146 (0147 bytes)
+#1 (Stop on  exec cf50)  166/$0a6,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  746682944
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/118-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/118-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/119-source.prg' from F000 to F0E8 (00E9 bytes)
+#1 (Stop on  exec cf50)   34/$022,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  716974436
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/119-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/119-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/120-source.prg' from F000 to F0CB (00CC bytes)
+#1 (Stop on  exec cf50)   71/$047,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  742254383
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/120-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/120-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/121-source.prg' from F000 to F02A (002B bytes)
+#1 (Stop on  exec cf50)   35/$023,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  735726321
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/121-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/121-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/122-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  221/$0dd,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  736937037
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/122-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/122-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/123-source.prg' from F000 to F034 (0035 bytes)
+#1 (Stop on  exec cf50)  193/$0c1,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  691372687
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/123-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/123-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/124-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)  227/$0e3,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687679463
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/124-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/124-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/125-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)  204/$0cc,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687678020
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/125-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/125-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/126-source.prg' from F000 to F06A (006B bytes)
+#1 (Stop on  exec cf50)  128/$080,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  692705164
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/126-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/126-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/127-source.prg' from F000 to F082 (0083 bytes)
+#1 (Stop on  exec cf50)   69/$045,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  694529460
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/127-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/127-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/128-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)  290/$122,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687015160
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/128-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/128-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/129-source.prg' from F000 to F045 (0046 bytes)
+#1 (Stop on  exec cf50)   17/$011,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  715459848
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/129-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/129-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/130-source.prg' from F000 to F07E (007F bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:05 SP:ff ..-B.IZ.  716001505
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/130-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/130-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/131-source.prg' from F000 to F080 (0081 bytes)
+#1 (Stop on  exec cf50)   63/$03f,  31/$1f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  707482408
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/131-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/131-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/132-source.prg' from F000 to F0BF (00C0 bytes)
+#1 (Stop on  exec cf50)  306/$132,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  708519799
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/132-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/132-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/133-source.prg' from F000 to F03F (0040 bytes)
+#1 (Stop on  exec cf50)   42/$02a,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687196072
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/133-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/133-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/134-source.prg' from F000 to F05D (005E bytes)
+#1 (Stop on  exec cf50)  289/$121,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687427862
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/134-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/134-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/135-source.prg' from F000 to F0AC (00AD bytes)
+#1 (Stop on  exec cf50)  246/$0f6,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688191749
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/135-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/135-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/136-source.prg' from F000 to F03F (0040 bytes)
+#1 (Stop on  exec cf50)  157/$09d,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687065744
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/136-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/136-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/137-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   34/$022,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  708718940
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/137-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/137-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/138-source.prg' from F000 to F0B4 (00B5 bytes)
+#1 (Stop on  exec cf50)  113/$071,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689677220
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/138-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/138-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/139-source.prg' from F000 to F0B1 (00B2 bytes)
+#1 (Stop on  exec cf50)  142/$08e,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  691605360
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/139-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/139-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/140-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  293/$125,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  736568147
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/140-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/140-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/141-source.prg' from F000 to F053 (0054 bytes)
+#1 (Stop on  exec cf50)  197/$0c5,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  715195994
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/141-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/141-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/142-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)  303/$12f,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687153556
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/142-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/142-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/143-source.prg' from F000 to F03F (0040 bytes)
+#1 (Stop on  exec cf50)  190/$0be,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687421612
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/143-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/143-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/144-source.prg' from F000 to F02F (0030 bytes)
+#1 (Stop on  exec cf50)  305/$131,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687428879
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/144-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/144-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/145-source.prg' from F000 to F030 (0031 bytes)
+#1 (Stop on  exec cf50)  186/$0ba,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686910300
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/145-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/145-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/146-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)  150/$096,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687242188
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/146-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/146-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/147-source.prg' from F000 to F036 (0037 bytes)
+#1 (Stop on  exec cf50)  200/$0c8,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687245343
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/147-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/147-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/148-source.prg' from F000 to F025 (0026 bytes)
+#1 (Stop on  exec cf50)  221/$0dd,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687148433
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/148-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/148-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/149-source.prg' from F000 to F07B (007C bytes)
+#1 (Stop on  exec cf50)  305/$131,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688942377
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/149-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/149-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/150-source.prg' from F000 to F041 (0042 bytes)
+#1 (Stop on  exec cf50)  236/$0ec,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687542479
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/150-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/150-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/151-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)  111/$06f,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687534580
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/151-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/151-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/152-source.prg' from F000 to F08E (008F bytes)
+#1 (Stop on  exec cf50)  126/$07e,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688341456
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/152-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/152-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/153-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)   71/$047,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686942411
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/153-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/153-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/154-source.prg' from F000 to F066 (0067 bytes)
+#1 (Stop on  exec cf50)  208/$0d0,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687835547
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/154-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/154-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/155-source.prg' from F000 to F0A7 (00A8 bytes)
+#1 (Stop on  exec cf50)  251/$0fb,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688604831
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/155-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/155-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/156-source.prg' from F000 to F101 (0102 bytes)
+#1 (Stop on  exec cf50)  253/$0fd,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689902232
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/156-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/156-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/157-source.prg' from F000 to F05D (005E bytes)
+#1 (Stop on  exec cf50)  273/$111,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687525162
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/157-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/157-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/158-source.prg' from F000 to F054 (0055 bytes)
+#1 (Stop on  exec cf50)   10/$00a,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687547883
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/158-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/158-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/159-source.prg' from F000 to F07B (007C bytes)
+#1 (Stop on  exec cf50)   27/$01b,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688079693
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/159-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/159-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/160-source.prg' from F000 to F0A3 (00A4 bytes)
+#1 (Stop on  exec cf50)   65/$041,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687806880
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/160-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/160-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/161-source.prg' from F000 to F06A (006B bytes)
+#1 (Stop on  exec cf50)  230/$0e6,  31/$1f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687601057
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/161-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/161-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/162-source.prg' from F000 to F09F (00A0 bytes)
+#1 (Stop on  exec cf50)   13/$00d,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688294990
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/162-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/162-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/163-source.prg' from F000 to F022 (0023 bytes)
+#1 (Stop on  exec cf50)  181/$0b5,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686870696
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/163-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/163-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/164-source.prg' from F000 to F020 (0021 bytes)
+#1 (Stop on  exec cf50)  162/$0a2,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  686751566
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/164-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/164-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/165-source.prg' from F000 to F027 (0028 bytes)
+#1 (Stop on  exec cf50)  231/$0e7,  31/$1f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687188344
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/165-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/165-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/166-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)  159/$09f,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687242764
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/166-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/166-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/167-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)  140/$08c,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687477453
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/167-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/167-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/168-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  116/$074,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687456300
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/168-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/168-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/169-source.prg' from F000 to F0A4 (00A5 bytes)
+#1 (Stop on  exec cf50)  210/$0d2,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688012567
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/169-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/169-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/170-source.prg' from F000 to F0E0 (00E1 bytes)
+#1 (Stop on  exec cf50)  142/$08e,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688204828
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/170-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/170-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/171-source.prg' from F000 to F13B (013C bytes)
+#1 (Stop on  exec cf50)   57/$039,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  689025018
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/171-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/171-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/172-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)   14/$00e,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688589877
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/172-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/172-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/173-source.prg' from F000 to F085 (0086 bytes)
+#1 (Stop on  exec cf50)  197/$0c5,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688149348
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/173-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/173-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/174-source.prg' from F000 to F0C4 (00C5 bytes)
+#1 (Stop on  exec cf50)   19/$013,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  749759682
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/174-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/174-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/175-source.prg' from F000 to F0FB (00FC bytes)
+#1 (Stop on  exec cf50)  148/$094,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  690249450
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/175-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/175-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/176-source.prg' from F000 to F0FB (00FC bytes)
+#1 (Stop on  exec cf50)   84/$054,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689911251
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/176-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/176-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/177-source.prg' from F000 to F105 (0106 bytes)
+#1 (Stop on  exec cf50)  269/$10d,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688625627
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/177-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/177-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/178-source.prg' from F000 to F074 (0075 bytes)
+#1 (Stop on  exec cf50)  304/$130,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687939879
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/178-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/178-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/179-source.prg' from F000 to F060 (0061 bytes)
+#1 (Stop on  exec cf50)  105/$069,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  703829032
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/179-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/179-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/180-source.prg' from F000 to F09E (009F bytes)
+#1 (Stop on  exec cf50)  194/$0c2,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687716722
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/180-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/180-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/181-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)   44/$02c,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:03 X:FF Y:05 SP:ff ..-B.I.C  687097922
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/181-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/181-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/182-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  120/$078,  46/$2e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:03 X:FF Y:04 SP:ff ..-B.I.C  686375470
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/182-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/182-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/183-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  115/$073,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:05 SP:ff ..-B.I.C  686434139
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/183-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/183-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/184-source.prg' from F000 to F062 (0063 bytes)
+#1 (Stop on  exec cf50)   66/$042,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:06 X:FF Y:00 SP:ff ..-B.I.C  738440815
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/184-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/184-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/185-source.prg' from F000 to F062 (0063 bytes)
+#1 (Stop on  exec cf50)   87/$057,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  689026930
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/185-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/185-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/186-source.prg' from F000 to F00E (000F bytes)
+#1 (Stop on  exec cf50)  286/$11e,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686621807
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/186-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/186-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/187-source.prg' from F000 to F00F (0010 bytes)
+#1 (Stop on  exec cf50)   61/$03d,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686627274
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/187-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/187-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/188-source.prg' from F000 to F010 (0011 bytes)
+#1 (Stop on  exec cf50)  128/$080,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686631493
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/188-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/188-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/189-source.prg' from F000 to F00D (000E bytes)
+#1 (Stop on  exec cf50)   39/$027,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686586563
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/189-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/189-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/190-source.prg' from F000 to F00D (000E bytes)
+#1 (Stop on  exec cf50)   80/$050,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:03 SP:ff ..-B.I.C  686510498
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/190-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/190-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/191-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)   21/$015,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686605076
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/191-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/191-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/192-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  149/$095,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686966938
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/192-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/192-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/193-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  13/$0d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687284716
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/193-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/193-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/194-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  252/$0fc,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686560656
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/194-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/194-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/195-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   22/$016,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:03 SP:ff ..-B.I.C  686742735
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/195-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/195-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/196-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)  273/$111,  13/$0d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:08 X:FF Y:03 SP:ff ..-B.I.C  686738884
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/196-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/196-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/197-source.prg' from F000 to F05C (005D bytes)
+#1 (Stop on  exec cf50)  208/$0d0,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688405562
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/197-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/197-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/198-source.prg' from F000 to F042 (0043 bytes)
+#1 (Stop on  exec cf50)   77/$04d,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687768329
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/198-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/198-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/199-source.prg' from F000 to F00E (000F bytes)
+#1 (Stop on  exec cf50)  202/$0ca,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686419945
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/199-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/199-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/200-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)  127/$07f,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:03 SP:ff ..-B.I.C  686316953
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/200-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/200-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/201-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  292/$124,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  686916973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/201-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/201-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/202-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)  102/$066,  42/$2a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687101604
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/202-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/202-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/203-source.prg' from F000 to F031 (0032 bytes)
+#1 (Stop on  exec cf50)  216/$0d8,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  690371652
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/203-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/203-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/204-source.prg' from F000 to F031 (0032 bytes)
+#1 (Stop on  exec cf50)   19/$013,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  690378897
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/204-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/204-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/205-source.prg' from F000 to F034 (0035 bytes)
+#1 (Stop on  exec cf50)   41/$029,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  687982297
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/205-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/205-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/206-source.prg' from F000 to F015 (0016 bytes)
+#1 (Stop on  exec cf50)   19/$013,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688983313
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/206-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/206-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/207-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  183/$0b7,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686340100
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/207-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/207-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/208-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)  184/$0b8,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686576053
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/208-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/208-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/209-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  214/$0d6,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687265883
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/209-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/209-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/210-source.prg' from F000 to F011 (0012 bytes)
+#1 (Stop on  exec cf50)  224/$0e0,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  692121565
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/210-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/210-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/211-source.prg' from F000 to F00E (000F bytes)
+#1 (Stop on  exec cf50)  205/$0cd,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  690253034
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/211-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/211-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/212-source.prg' from F000 to F010 (0011 bytes)
+#1 (Stop on  exec cf50)  286/$11e,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  691398200
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/212-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/212-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/213-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)  308/$134,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:03 SP:ff ..-B.I.C  689139115
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/213-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/213-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/214-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)  251/$0fb,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687975815
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/214-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/214-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/215-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)   65/$041,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  700642218
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/215-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/215-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/216-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)  114/$072,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688556900
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/216-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/216-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/217-source.prg' from F000 to F00A (000B bytes)
+#1 (Stop on  exec cf50)  225/$0e1,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687423824
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/217-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/217-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/218-source.prg' from F000 to F00F (0010 bytes)
+#1 (Stop on  exec cf50)  134/$086,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688892327
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/218-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/218-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/219-source.prg' from F000 to F010 (0011 bytes)
+#1 (Stop on  exec cf50)   50/$032,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688199067
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/219-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/219-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/220-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)  132/$084,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688204188
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/220-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/220-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/221-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)  106/$06a,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:03 SP:ff ..-B.I.C  687986340
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/221-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/221-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/222-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)   40/$028,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:08 X:FF Y:03 SP:ff ..-B.I.C  687982212
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/222-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/222-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/223-source.prg' from F000 to F00C (000D bytes)
+#1 (Stop on  exec cf50)  148/$094,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  690976692
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/223-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/223-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/224-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)   79/$04f,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693940407
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/224-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/224-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/225-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)  290/$122,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693953742
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/225-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/225-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/226-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)   79/$04f,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  694471173
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/226-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/226-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/227-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  213/$0d5,  41/$29
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  687482060
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/227-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/227-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/228-source.prg' from F000 to F012 (0013 bytes)
+#1 (Stop on  exec cf50)  160/$0a0,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688874278
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/228-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/228-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/229-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)  106/$06a,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688556379
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/229-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/229-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/230-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  222/$0de,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688544036
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/230-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/230-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/231-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  140/$08c,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693629756
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/231-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/231-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/232-source.prg' from F000 to F022 (0023 bytes)
+#1 (Stop on  exec cf50)  268/$10c,  11/$0b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693814727
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/232-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/232-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/233-source.prg' from F000 to F012 (0013 bytes)
+#1 (Stop on  exec cf50)   54/$036,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688415535
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/233-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/233-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/234-source.prg' from F000 to F064 (0065 bytes)
+#1 (Stop on  exec cf50)  259/$103,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  695150787
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/234-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/234-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/235-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  193/$0c1,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688679819
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/235-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/235-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/236-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)   90/$05a,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688083653
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/236-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/236-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/237-source.prg' from F000 to F013 (0014 bytes)
+#1 (Stop on  exec cf50)   20/$014,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688668932
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/237-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/237-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/238-source.prg' from F000 to F013 (0014 bytes)
+#1 (Stop on  exec cf50)   53/$035,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688454787
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/238-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/238-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/239-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  237/$0ed,  55/$37
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693242794
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/239-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/239-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/240-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  110/$06e,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  690463249
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/240-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/240-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/241-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  141/$08d,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  689364481
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/241-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/241-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/242-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)  135/$087,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:04 SP:ff ..-B.IZ.  693000501
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/242-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/242-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/243-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)   42/$02a,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:04 SP:ff ..-B.IZ.  695078148
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/243-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/243-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/244-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)   42/$02a,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:04 SP:ff ..-B.IZ.  695078163
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/244-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/244-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/245-source.prg' from F000 to F026 (0027 bytes)
+#1 (Stop on  exec cf50)   15/$00f,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  691164924
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/245-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/245-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/246-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  221/$0dd,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:05 SP:ff ..-B.IZ.  705015737
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/246-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/246-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/247-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)  235/$0eb,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  705842113
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/247-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/247-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/248-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  246/$0f6,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  693538195
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/248-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/248-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/249-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  150/$096,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  693610732
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/249-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/249-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/250-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  128/$080,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  696086002
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/250-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/250-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/251-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  283/$11b,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  695761628
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/251-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/251-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/252-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  115/$073,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  694080270
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/252-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/252-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/253-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)   13/$00d,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  691911679
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/253-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/253-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/254-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)   12/$00c,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  694073815
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/254-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/254-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/255-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)   10/$00a,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  696471695
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/255-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/255-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/256-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)   58/$03a,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  696828511
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/256-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/256-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/257-source.prg' from F000 to F023 (0024 bytes)
+#1 (Stop on  exec cf50)  162/$0a2,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688422326
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/257-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/257-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/258-source.prg' from F000 to F053 (0054 bytes)
+#1 (Stop on  exec cf50)   73/$049,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689576425
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/258-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/258-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/259-source.prg' from F000 to F01D (001E bytes)
+#1 (Stop on  exec cf50)    4/$004,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686623678
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/259-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/259-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/260-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  296/$128,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686642087
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/260-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/260-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/261-source.prg' from F000 to F012 (0013 bytes)
+#1 (Stop on  exec cf50)  240/$0f0,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  690864574
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/261-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/261-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/262-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  267/$10b,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  833824351
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/262-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/262-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/263-source.prg' from F000 to F023 (0024 bytes)
+#1 (Stop on  exec cf50)  152/$098,  59/$3b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  691900835
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/263-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice-b46b/263-output.prg' from $c100 to $c7ff

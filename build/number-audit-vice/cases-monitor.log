@@ -1,0 +1,711 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/000-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)    9/$009,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683066257
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/000-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/000-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/001-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)   36/$024,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683107280
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/001-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/001-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/002-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  168/$0a8,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683076250
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/002-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/002-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/003-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)   32/$020,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683067688
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/003-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/003-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/004-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)  151/$097,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683075178
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/004-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/004-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/005-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   19/$013,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683066893
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/005-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/005-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/006-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)   98/$062,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683071880
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/006-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/006-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/007-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   41/$029,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683068299
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/007-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/007-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/008-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)    4/$004,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683065930
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/008-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/008-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/009-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)  303/$12f,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683065121
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/009-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/009-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/010-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   19/$013,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683066907
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/010-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/010-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/011-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)  310/$136,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683065573
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/011-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/011-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/012-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   73/$049,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683089956
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/012-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/012-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/013-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)   78/$04e,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683090255
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/013-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/013-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/014-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  232/$0e8,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683099940
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/014-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/014-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/015-source.prg' from F000 to F00A (000B bytes)
+#1 (Stop on  exec cf50)   38/$026,  55/$37
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683107417
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/015-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/015-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/016-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)   46/$02e,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683068571
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/016-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/016-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/017-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)   24/$018,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683067176
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/017-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/017-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/018-source.prg' from F000 to F015 (0016 bytes)
+#1 (Stop on  exec cf50)  306/$132,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683104608
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/018-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/018-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/019-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  132/$084,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683074015
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/019-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/019-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/020-source.prg' from F000 to F00B (000C bytes)
+#1 (Stop on  exec cf50)   50/$032,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683068823
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/020-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/020-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/021-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)    9/$009,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683066279
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/021-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/021-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/022-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   12/$00c,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683066446
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/022-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/022-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/023-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)   77/$04d,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  682991900
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/023-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/023-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/024-source.prg' from F000 to F003 (0004 bytes)
+#1 (Stop on  exec cf50)   62/$03e,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:08 X:FF Y:00 SP:ff ..-B.I.C  682990950
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/024-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/024-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/025-source.prg' from F000 to F004 (0005 bytes)
+#1 (Stop on  exec cf50)   60/$03c,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  682990818
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/025-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/025-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/026-source.prg' from F000 to F002 (0003 bytes)
+#1 (Stop on  exec cf50)   52/$034,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  682990309
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/026-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/026-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/027-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   69/$045,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  682991441
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/027-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/027-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/028-source.prg' from F000 to F007 (0008 bytes)
+#1 (Stop on  exec cf50)   96/$060,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:00 SP:ff ..-B.I.C  682993095
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/028-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/028-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/029-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   64/$040,  46/$2e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:01 SP:ff ..-B.I.C  682991110
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/029-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/029-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/030-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)   74/$04a,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  682991755
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/030-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/030-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/031-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  119/$077,  41/$29
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:05 SP:ff .V-B.I.C  682994570
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/031-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/031-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/032-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)  112/$070,  46/$2e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:07 X:FF Y:00 SP:ff ..-B.I.C  682994134
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/032-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/032-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/033-source.prg' from F000 to F00A (000B bytes)
+#1 (Stop on  exec cf50)  117/$075,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:00 SP:ff ..-B.I.C  682994410
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/033-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/033-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/034-source.prg' from F000 to F005 (0006 bytes)
+#1 (Stop on  exec cf50)   63/$03f,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  682991019
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/034-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/034-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/035-source.prg' from F000 to F006 (0007 bytes)
+#1 (Stop on  exec cf50)   66/$042,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  682991238
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/035-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/035-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/036-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  120/$078,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683820197
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/036-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/036-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/037-source.prg' from F000 to F008 (0009 bytes)
+#1 (Stop on  exec cf50)  202/$0ca,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:06 SP:ff ..-B.IZ.  683157051
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/037-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/037-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/038-source.prg' from F000 to F009 (000A bytes)
+#1 (Stop on  exec cf50)   18/$012,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:07 SP:ff ..-B.IZ.  683165100
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/038-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/038-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/039-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)  304/$130,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  715359988
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/039-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/039-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/040-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)   86/$056,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721243036
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/040-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/040-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/041-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  307/$133,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719075155
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/041-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/041-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/042-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  132/$084,  55/$37
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719830747
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/042-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/042-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/043-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  164/$0a4,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718751653
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/043-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/043-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/044-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  157/$09d,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  717866669
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/044-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/044-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/045-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)  146/$092,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722976562
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/045-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/045-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/046-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  226/$0e2,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718008627
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/046-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/046-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/047-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)   84/$054,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718314160
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/047-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/047-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/048-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)  247/$0f7,  41/$29
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  716417834
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/048-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/048-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/049-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  109/$06d,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  720163453
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/049-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/049-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/050-source.prg' from F000 to F017 (0018 bytes)
+#1 (Stop on  exec cf50)   93/$05d,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  716073967
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/050-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/050-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/051-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  136/$088,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  716882597
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/051-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/051-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/052-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)   40/$028,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  719038705
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/052-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/052-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/053-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  134/$086,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721088855
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/053-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/053-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/054-source.prg' from F000 to F01D (001E bytes)
+#1 (Stop on  exec cf50)  255/$0ff,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722668941
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/054-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/054-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/055-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  261/$105,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721627566
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/055-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/055-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/056-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)    6/$006,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721827695
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/056-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/056-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/057-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  205/$0cd,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  729093314
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/057-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/057-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/058-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  269/$10d,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  732635426
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/058-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/058-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/059-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)  284/$11c,  20/$14
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  723850112
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/059-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/059-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/060-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)   66/$042,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  722283582
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/060-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/060-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/061-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  189/$0bd,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  720129146
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/061-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/061-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/062-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)   50/$032,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  714754336
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/062-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/062-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/063-source.prg' from F000 to F016 (0017 bytes)
+#1 (Stop on  exec cf50)   37/$025,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  714753481
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/063-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/063-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/064-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  143/$08f,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  717728207
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/064-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/064-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/065-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)   81/$051,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  716485975
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/065-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/065-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/066-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  126/$07e,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  720675572
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/066-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/066-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/067-source.prg' from F000 to F020 (0021 bytes)
+#1 (Stop on  exec cf50)  301/$12d,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  697689028
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/067-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/067-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/068-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  266/$10a,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  698197904
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/068-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/068-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/069-source.prg' from F000 to F01A (001B bytes)
+#1 (Stop on  exec cf50)  182/$0b6,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  717239310
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/069-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/069-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/070-source.prg' from F000 to F01C (001D bytes)
+#1 (Stop on  exec cf50)  251/$0fb,  24/$18
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683553237
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/070-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/070-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/071-source.prg' from F000 to F01B (001C bytes)
+#1 (Stop on  exec cf50)  113/$071,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683544566
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/071-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/071-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/072-source.prg' from F000 to F022 (0023 bytes)
+#1 (Stop on  exec cf50)  133/$085,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  683545819
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/072-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/072-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/073-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  245/$0f5,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683572505
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/073-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/073-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/074-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)   11/$00b,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683538141
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/074-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/074-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/075-source.prg' from F000 to F024 (0025 bytes)
+#1 (Stop on  exec cf50)   24/$018,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  694369407
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/075-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/075-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/076-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  108/$06c,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  710197744
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/076-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/076-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/077-source.prg' from F000 to F030 (0031 bytes)
+#1 (Stop on  exec cf50)  148/$094,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  706013557
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/077-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/077-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/078-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  181/$0b5,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684138501
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/078-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/078-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/079-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)  152/$098,  59/$3b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  742318475
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/079-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/079-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/080-source.prg' from F000 to F080 (0081 bytes)
+#1 (Stop on  exec cf50)  303/$12f,  52/$34
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  756323053
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/080-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/080-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/081-source.prg' from F000 to F04D (004E bytes)
+#1 (Stop on  exec cf50)   53/$035,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  707796248
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/081-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/081-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/082-source.prg' from F000 to F073 (0074 bytes)
+#1 (Stop on  exec cf50)   92/$05c,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  722894558
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/082-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/082-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/083-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)    5/$005,  52/$34
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683695015
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/083-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/083-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/084-source.prg' from F000 to F02C (002D bytes)
+#1 (Stop on  exec cf50)    3/$003,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683930719
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/084-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/084-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/085-source.prg' from F000 to F123 (0124 bytes)
+#1 (Stop on  exec cf50)   52/$034,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  825948408
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/085-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/085-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/086-source.prg' from F000 to F0C1 (00C2 bytes)
+#1 (Stop on  exec cf50)  241/$0f1,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  794687614
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/086-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/086-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/087-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  215/$0d7,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684926899
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/087-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/087-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/088-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)  266/$10a,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  686168438
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/088-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/088-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/089-source.prg' from F000 to F02F (0030 bytes)
+#1 (Stop on  exec cf50)   24/$018,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  687018043
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/089-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/089-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/090-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  113/$071,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  683996658
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/090-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/090-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/091-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)  113/$071,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  683996636
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/091-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/091-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/092-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)    5/$005,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684323955
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/092-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/092-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/093-source.prg' from F000 to F040 (0041 bytes)
+#1 (Stop on  exec cf50)   56/$038,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684071676
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/093-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/093-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/094-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)  272/$110,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684419440
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/094-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/094-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/095-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)    8/$008,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684422432
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/095-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/095-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/096-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)  126/$07e,  42/$2a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  694906548
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/096-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/096-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/097-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)  249/$0f9,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684319715
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/097-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/097-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/098-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)  134/$086,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684312434
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/098-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/098-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/099-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)  218/$0da,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684317765
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/099-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/099-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/100-source.prg' from F000 to F04D (004E bytes)
+#1 (Stop on  exec cf50)  197/$0c5,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684729204
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/100-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/100-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/101-source.prg' from F000 to F041 (0042 bytes)
+#1 (Stop on  exec cf50)  158/$09e,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  694358189
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/101-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/101-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/102-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  235/$0eb,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  695699619
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/102-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/102-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/103-source.prg' from F000 to F03C (003D bytes)
+#1 (Stop on  exec cf50)   82/$052,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684309182
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/103-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/103-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/104-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)  120/$078,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684311584
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/104-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/104-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/105-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)  153/$099,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  702888594
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/105-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/105-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/106-source.prg' from F000 to F04F (0050 bytes)
+#1 (Stop on  exec cf50)   22/$016,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  704098968
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/106-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/106-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/107-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)  133/$085,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  695319741
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/107-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/107-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/108-source.prg' from F000 to F040 (0041 bytes)
+#1 (Stop on  exec cf50)  200/$0c8,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684002114
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/108-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/108-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/109-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)  144/$090,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684293419
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/109-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/109-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/110-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)   47/$02f,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684071075
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/110-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/110-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/111-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)   62/$03e,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  696887783
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/111-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/111-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/112-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)   23/$017,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  706320169
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/112-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/112-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/113-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)   58/$03a,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  724799032
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/113-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/113-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/114-source.prg' from F000 to F028 (0029 bytes)
+#1 (Stop on  exec cf50)  138/$08a,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  683428201
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/114-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/114-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/115-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  217/$0d9,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  696111288
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/115-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/115-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/116-source.prg' from F000 to F082 (0083 bytes)
+#1 (Stop on  exec cf50)   98/$062,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  684447785
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/116-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/116-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/117-source.prg' from F000 to F15E (015F bytes)
+#1 (Stop on  exec cf50)   34/$022,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  742311000
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/117-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/117-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/118-source.prg' from F000 to F146 (0147 bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  742341210
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/118-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/118-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/119-source.prg' from F000 to F0E8 (00E9 bytes)
+#1 (Stop on  exec cf50)   16/$010,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  712766927
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/119-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/119-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/120-source.prg' from F000 to F0CB (00CC bytes)
+#1 (Stop on  exec cf50)   24/$018,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  735411100
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/120-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/120-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/121-source.prg' from F000 to F02A (002B bytes)
+#1 (Stop on  exec cf50)   87/$057,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  735945811
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/121-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/121-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/122-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  101/$065,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  732329960
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/122-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/122-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/123-source.prg' from F000 to F034 (0035 bytes)
+#1 (Stop on  exec cf50)   98/$062,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688300373
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/123-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/123-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/124-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)   40/$028,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684797932
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/124-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/124-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/125-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)  310/$136,  26/$1a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684795284
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/125-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/125-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/126-source.prg' from F000 to F06A (006B bytes)
+#1 (Stop on  exec cf50)  229/$0e5,  11/$0b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689527262
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/126-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/126-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/127-source.prg' from F000 to F082 (0083 bytes)
+#1 (Stop on  exec cf50)  198/$0c6,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  691373016
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/127-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/127-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/128-source.prg' from F000 to F047 (0048 bytes)
+#1 (Stop on  exec cf50)   69/$045,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684151104
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/128-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/128-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/129-source.prg' from F000 to F045 (0046 bytes)
+#1 (Stop on  exec cf50)  208/$0d0,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  710754443
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/129-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/129-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/130-source.prg' from F000 to F07E (007F bytes)
+#1 (Stop on  exec cf50)   12/$00c,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:05 SP:ff ..-B.IZ.  711135198
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/130-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/130-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/131-source.prg' from F000 to F080 (0081 bytes)
+#1 (Stop on  exec cf50)  308/$134,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  704746001
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/131-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/131-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/132-source.prg' from F000 to F0BF (00C0 bytes)
+#1 (Stop on  exec cf50)   50/$032,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  704945995
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/132-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/132-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/133-source.prg' from F000 to F03F (0040 bytes)
+#1 (Stop on  exec cf50)    2/$002,  50/$32
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  684048632
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/133-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/133-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/134-source.prg' from F000 to F05D (005E bytes)
+#1 (Stop on  exec cf50)  121/$079,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684291973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/134-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/134-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/135-source.prg' from F000 to F0AC (00AD bytes)
+#1 (Stop on  exec cf50)  255/$0ff,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  685302907
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/135-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/135-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/136-source.prg' from F000 to F03F (0040 bytes)
+#1 (Stop on  exec cf50)  232/$0e8,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  684200725
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/136-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/136-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/137-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   80/$050,  55/$37
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  704770975
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/137-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/137-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/138-source.prg' from F000 to F0B4 (00B5 bytes)
+#1 (Stop on  exec cf50)   20/$014,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  686487090
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/138-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/138-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/139-source.prg' from F000 to F0B1 (00B2 bytes)
+#1 (Stop on  exec cf50)  125/$07d,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  688557595
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/139-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/139-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/140-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  250/$0fa,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  733931521
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/140-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/140-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/141-source.prg' from F000 to F053 (0054 bytes)
+#1 (Stop on  exec cf50)  109/$06d,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  709549184
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/141-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/141-output.prg' from $c100 to $c7ff

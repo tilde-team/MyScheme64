@@ -1,0 +1,160 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/cases-monitor.log"
+log on
+break exec $cf50
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/000-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/000-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/000-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/001-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/001-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/001-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/002-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/002-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/002-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/003-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/003-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/003-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/004-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/004-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/004-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/005-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/005-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/005-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/006-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/006-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/006-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/007-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/007-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/007-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/008-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/008-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/008-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/009-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/009-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/009-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/010-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/010-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/010-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/011-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/011-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/011-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/initialized.vsf"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/includes.d64" 8
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/012-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c9c $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $c7 $83 $20 $8d $0b $ad $c5 $83 $d0 $07 $a9 $00 $85 $3f $20 $3f $5b $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/012-error.prg" 0 $83c5 $83c5
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final-pathfix/012-output.prg" 0 $c100 $c7ff
+quit

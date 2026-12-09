@@ -1,0 +1,66 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/000-source.prg' from F000 to F456 (0457 bytes)
+#1 (Stop on  exec cf50)  165/$0a5,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  839380581
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/000-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/000-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/001-source.prg' from F000 to F024 (0025 bytes)
+#1 (Stop on  exec cf50)   67/$043,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  704534238
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/001-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/001-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/002-source.prg' from F000 to F030 (0031 bytes)
+#1 (Stop on  exec cf50)  152/$098,  59/$3b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  699507707
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/002-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/002-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/003-source.prg' from F000 to F01D (001E bytes)
+#1 (Stop on  exec cf50)  287/$11f,  60/$3c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  699791397
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/003-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/003-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/004-source.prg' from F000 to F087 (0088 bytes)
+#1 (Stop on  exec cf50)  132/$084,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  793324501
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/004-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/004-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/005-source.prg' from F000 to F079 (007A bytes)
+#1 (Stop on  exec cf50)  266/$10a,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  788477907
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/005-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/005-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/006-source.prg' from F000 to F072 (0073 bytes)
+#1 (Stop on  exec cf50)   21/$015,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  794280642
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/006-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/006-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/007-source.prg' from F000 to F030 (0031 bytes)
+#1 (Stop on  exec cf50)   69/$045,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  708426304
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/007-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/007-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/008-source.prg' from F000 to F018 (0019 bytes)
+#1 (Stop on  exec cf50)  169/$0a9,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  696894533
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/008-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/008-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/009-source.prg' from F000 to F013 (0014 bytes)
+#1 (Stop on  exec cf50)  277/$115,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  697707227
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/009-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/009-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/010-source.prg' from F000 to F013 (0014 bytes)
+#1 (Stop on  exec cf50)  176/$0b0,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  697759813
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/010-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/010-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/011-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)   18/$012,  13/$0d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  743037259
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/011-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/011-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/012-source.prg' from F000 to F067 (0068 bytes)
+#1 (Stop on  exec cf50)  220/$0dc,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  699708529
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/012-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata/012-output.prg' from $c100 to $c7ff

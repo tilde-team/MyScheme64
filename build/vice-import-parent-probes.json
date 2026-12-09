@@ -1,0 +1,28 @@
+{
+  "passed": 1,
+  "total": 2,
+  "program_sha256": "cbbd495663919b534a6f14a1766b48a0f89106517f8a876e9400b5f663f46446",
+  "suite_sha256": {
+    "tests\\libraries.json": "ced2e2decd80798b1bf54dc5b1dcf23a8c8d9f17290a5d227c14d41c53efb042"
+  },
+  "case_selector": "library-import-shadows-unimported-parent|library-import-conflicts-in-same-environment",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 11.569,
+  "tests": [
+    {
+      "name": "library-import-shadows-unimported-parent",
+      "suite": "libraries.json",
+      "passed": false,
+      "actual": "",
+      "error": 1,
+      "failure": "error=1; expected '42', got ''"
+    },
+    {
+      "name": "library-import-conflicts-in-same-environment",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    }
+  ]
+}

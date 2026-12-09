@@ -1,0 +1,269 @@
+{
+  "program_sha256": "5684f078311db00c9561c8dc7159bea3fcbc97e53f704bab8e1620664ee137a6",
+  "passed": 36,
+  "total": 36,
+  "tests": [
+    {
+      "name": "read-ratio-decimal",
+      "error": 0,
+      "instructions": 2346,
+      "actual": 2,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-negative-min",
+      "error": 0,
+      "instructions": 3245,
+      "actual": -16384,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-hex",
+      "error": 0,
+      "instructions": 2972,
+      "actual": 85,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-binary",
+      "error": 0,
+      "instructions": 2761,
+      "actual": 3,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-octal",
+      "error": 0,
+      "instructions": 2701,
+      "actual": 24,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-exact-prefix",
+      "error": 0,
+      "instructions": 2539,
+      "actual": 2,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-unsigned-component",
+      "error": 0,
+      "instructions": 4211,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-zero",
+      "error": 0,
+      "instructions": 3054,
+      "actual": 0,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-one",
+      "error": 0,
+      "instructions": 2277,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-leading-dot",
+      "error": 0,
+      "instructions": 2021,
+      "actual": 0,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-leading-dot-value",
+      "error": 0,
+      "instructions": 2598,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-trailing-dot",
+      "error": 0,
+      "instructions": 2169,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-exponent-positive",
+      "error": 0,
+      "instructions": 2821,
+      "actual": 1000,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-exponent-uppercase",
+      "error": 0,
+      "instructions": 2899,
+      "actual": 1000,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-boundary",
+      "error": 0,
+      "instructions": 3181,
+      "actual": 32767,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-min",
+      "error": 0,
+      "instructions": 3257,
+      "actual": -32768,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-decimal-fraction-cancel",
+      "error": 0,
+      "instructions": 3161,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-negative-exponent-cancel",
+      "error": 0,
+      "instructions": 2680,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-large-mantissa-cancel",
+      "error": 0,
+      "instructions": 4623,
+      "actual": 32767,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-many-trailing-zeroes",
+      "error": 0,
+      "instructions": 4587,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-zero-large-exponent",
+      "error": 0,
+      "instructions": 3256,
+      "actual": 0,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-exponent-signnegativezero",
+      "error": 0,
+      "instructions": 2370,
+      "actual": 0,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-exact-radix-order",
+      "error": 0,
+      "instructions": 2434,
+      "actual": 1,
+      "tag": 2,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-nonintegral",
+      "error": 10,
+      "instructions": 6494,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-zero-divisor",
+      "error": 8,
+      "instructions": 6267,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-negative-denominator",
+      "error": 1,
+      "instructions": 6204,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-missing-denominator",
+      "error": 1,
+      "instructions": 6068,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-many-slashes",
+      "error": 1,
+      "instructions": 6399,
+      "passed": true
+    },
+    {
+      "name": "read-ratio-component-overflow",
+      "error": 7,
+      "instructions": 6936,
+      "passed": true
+    },
+    {
+      "name": "read-exact-fractional-decimal",
+      "error": 10,
+      "instructions": 6282,
+      "passed": true
+    },
+    {
+      "name": "read-exact-fractional-exponent",
+      "error": 10,
+      "instructions": 6488,
+      "passed": true
+    },
+    {
+      "name": "read-exact-positive-overflow",
+      "error": 7,
+      "instructions": 7341,
+      "passed": true
+    },
+    {
+      "name": "read-exact-large-exponent-overflow",
+      "error": 7,
+      "instructions": 7234,
+      "passed": true
+    },
+    {
+      "name": "read-exact-negative-exponent-fraction",
+      "error": 10,
+      "instructions": 7303,
+      "passed": true
+    },
+    {
+      "name": "read-exact-malformed-exponent",
+      "error": 1,
+      "instructions": 6259,
+      "passed": true
+    },
+    {
+      "name": "read-exact-two-dots",
+      "error": 1,
+      "instructions": 6321,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-regressions-final/program-cbbd495663919b53.prg' from 0801 to BB7A (B37A bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)  281/$119,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:DF X:0D Y:05 SP:ff N.-B.I.C  686071104
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-regressions-final/init-status.prg' from $82d5 to $82d5

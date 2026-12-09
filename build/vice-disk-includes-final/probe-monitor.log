@@ -1,0 +1,58 @@
+Drive8Type=1542
+Drive8TrueEmulation=1
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final/001-source.prg' from F000 to F024 (0025 bytes)
+BREAK: 1  C:$3c96  (Stop on exec)
+#1 (Stop on  exec 3c96)  257/$101,  42/$2a
+.C:3c96  20 51 3E    JSR $3E51      - A:01 X:01 Y:0C SP:f9 .V-B.IZ.  691003257
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;3c96 01 01 0c f9 2f 35 01110110 257 042  691003257
+.C:0cff  D0 EF       BNE $0CF0      A:76 X:01 Y:76 SP:f5 .V-B.I..    691003155
+.C:0cf0  B5 20       LDA $20,X      A:76 X:01 Y:76 SP:f5 .V-B.I..    691003159
+.C:0cf2  A8          TAY            A:00 X:01 Y:76 SP:f5 .V-B.IZ.    691003163
+.C:0cf3  BD 14 83    LDA $8314,X    A:00 X:01 Y:00 SP:f5 .V-B.IZ.    691003165
+.C:0cf6  95 20       STA $20,X      A:de X:01 Y:00 SP:f5 NV-B.I..    691003169
+.C:0cf8  98          TYA            A:de X:01 Y:00 SP:f5 NV-B.I..    691003173
+.C:0cf9  9D 14 83    STA $8314,X    A:00 X:01 Y:00 SP:f5 .V-B.IZ.    691003175
+.C:0cfc  CA          DEX            A:00 X:01 Y:00 SP:f5 .V-B.IZ.    691003180
+.C:0cfd  E0 FF       CPX #$FF       A:00 X:00 Y:00 SP:f5 .V-B.IZ.    691003182
+.C:0cff  D0 EF       BNE $0CF0      A:00 X:00 Y:00 SP:f5 .V-B.I..    691003184
+.C:0cf0  B5 20       LDA $20,X      A:00 X:00 Y:00 SP:f5 .V-B.I..    691003188
+.C:0cf2  A8          TAY            A:00 X:00 Y:00 SP:f5 .V-B.IZ.    691003192
+.C:0cf3  BD 14 83    LDA $8314,X    A:00 X:00 Y:00 SP:f5 .V-B.IZ.    691003194
+.C:0cf6  95 20       STA $20,X      A:10 X:00 Y:00 SP:f5 .V-B.I..    691003198
+.C:0cf8  98          TYA            A:10 X:00 Y:00 SP:f5 .V-B.I..    691003202
+.C:0cf9  9D 14 83    STA $8314,X    A:00 X:00 Y:00 SP:f5 .V-B.IZ.    691003204
+.C:0cfc  CA          DEX            A:00 X:00 Y:00 SP:f5 .V-B.IZ.    691003209
+.C:0cfd  E0 FF       CPX #$FF       A:00 X:ff Y:00 SP:f5 NV-B.I..    691003211
+.C:0cff  D0 EF       BNE $0CF0      A:00 X:ff Y:00 SP:f5 .V-B.IZC    691003213
+.C:0d01  60          RTS            A:00 X:ff Y:00 SP:f5 .V-B.IZC    691003215
+.C:0d3f  AD 09 83    LDA $8309      A:00 X:ff Y:00 SP:f7 .V-B.IZC    691003221
+.C:0d42  09 04       ORA #$04       A:72 X:ff Y:00 SP:f7 .V-B.I.C    691003225
+.C:0d44  29 F7       AND #$F7       A:76 X:ff Y:00 SP:f7 .V-B.I.C    691003227
+.C:0d46  48          PHA            A:76 X:ff Y:00 SP:f7 .V-B.I.C    691003229
+.C:0d47  AD 06 83    LDA $8306      A:76 X:ff Y:00 SP:f6 .V-B.I.C    691003232
+.C:0d4a  AE 07 83    LDX $8307      A:01 X:ff Y:00 SP:f6 .V-B.I.C    691003236
+.C:0d4d  AC 08 83    LDY $8308      A:01 X:01 Y:00 SP:f6 .V-B.I.C    691003240
+.C:0d50  28          PLP            A:01 X:01 Y:0c SP:f6 .V-B.I.C    691003244
+.C:0d51  60          RTS            A:01 X:01 Y:0c SP:f7 .V-B.IZ.    691003248
+.C:3a7a  4C 96 3C    JMP $3C96      A:01 X:01 Y:0c SP:f9 .V-B.IZ.    691003254
+>C:3f2f  00 36 32 00  2a 01 03 02  30 30 63 75  72            62*00cur
+>C:8306  01 01 0c 72                                          r
+>C:c000  49 4e 43 2d  45 58 50 52  2c 53 2c 52  77 65 72 00   INC-EXPR,S,Rwer
+>C:c010  6e 73 00 74  61 78 00 74  00 61 74 69  6f 6e 00 67   nstaxtationg
+>C:0100  33 38 39 31  31 00 30 30  30 30 ff ff  ff ff 00 00   389110000ÿÿÿÿ
+>C:0110  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0120  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0130  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0140  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0150  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0160  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0170  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0180  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0190  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01a0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01b0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01c0  00 00 ff 29  7e 29 7e ce  7d ce 7d 29  7e ce 7d ce   ÿ)~)~Î}Î})~Î}Î
+>C:01d0  7d 29 7e ce  7d 51 7e 51  7e 51 7e 51  7e 51 7e 51   })~Î}Q~Q~Q~Q~Q~Q
+>C:01e0  7e 51 7e 51  7e 51 7e 51  7d ea 0c 08  7d a8 ed 0f   ~Q~Q~Q~Q}ê}¨í
+>C:01f0  ee 56 f6 f0  f2 01 3e 76  79 3a 07 14  ff 0b 0f cf   îVöðò>vy:ÿÏ

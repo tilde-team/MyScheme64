@@ -1,0 +1,33 @@
+{
+  "passed": 2,
+  "total": 2,
+  "program_sha256": "c33697bbd7c082d4bbe94adb5299d91d4ec4b37c358db4c23cbee1339c35afa9",
+  "initialization_instructions": 66541189,
+  "test_suite": "control.json",
+  "tests": [
+    {
+      "name": "callcc-captured-data-after-gc",
+      "passed": true,
+      "actual": "(42 #\\x)",
+      "error": 0,
+      "instructions": 113686158,
+      "max_vstack_bytes": 24,
+      "min_hardware_sp": 224,
+      "reu_transfers": 1040301,
+      "garbage_collections": 1,
+      "seconds": 96.906
+    },
+    {
+      "name": "values-tail-producer",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 40558976,
+      "max_vstack_bytes": 26,
+      "min_hardware_sp": 224,
+      "reu_transfers": 359834,
+      "garbage_collections": 0,
+      "seconds": 33.343
+    }
+  ]
+}

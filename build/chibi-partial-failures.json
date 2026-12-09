@@ -1,0 +1,178 @@
+[
+  {
+    "index": 73,
+    "name": "chibi-L0491",
+    "section": "4.3 Macros",
+    "error": 2,
+    "actual": "",
+    "source": "(define-syntax part-2x\n  (syntax-rules ()\n    ((_ (a b (m n) ... x y . rest))\n     (vector (list a b) (list m ...) (list n ...) (list x y)\n             (cons \"rest:\" 'rest)))\n    ((_ . rest) 'error)))\n(let ((%chibi-ok-L491 #t)) (if (equal? '#((10 43) (31 41 51) (32 42 52) (63 77) (\"rest:\")) (part-2x (10 (+ 21 22) (31 32) (41 42) (51 52) (+ 61 2) 77))) #t (set! %chibi-ok-L491 #f)) %chibi-ok-L491)"
+  },
+  {
+    "index": 74,
+    "name": "chibi-L0493",
+    "section": "4.3 Macros",
+    "error": 2,
+    "actual": "",
+    "source": "(define-syntax part-2x\n  (syntax-rules ()\n    ((_ (a b (m n) ... x y . rest))\n     (vector (list a b) (list m ...) (list n ...) (list x y)\n             (cons \"rest:\" 'rest)))\n    ((_ . rest) 'error)))\n(let ((%chibi-ok-L493 #t)) (if (equal? '#((10 43) (31 41 51) (32 42 52) (63 77) (\"rest:\" . \"tail\")) (part-2x (10 (+ 21 22) (31 32) (41 42) (51 52) (+ 61 2) 77 . \"tail\"))) #t (set! %chibi-ok-L493 #f)) %chibi-ok-L493)"
+  },
+  {
+    "index": 86,
+    "name": "chibi-L0585",
+    "section": "4.3 Macros",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L585 #t)) (let-syntax\n    ((m (syntax-rules ()\n          ((m x) (let-syntax\n                     ((n (syntax-rules (k)\n                           ((n x) 'bound-identifier=?)\n                           ((n y) 'free-identifier=?))))\n                   (n z))))))\n  (if (equal? 'bound-identifier=? (m k)) #t (set! %chibi-ok-L585 #f))) %chibi-ok-L585)"
+  },
+  {
+    "index": 87,
+    "name": "chibi-L0595",
+    "section": "4.3 Macros",
+    "error": 10,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L595 #t)) (let ()\n  (define-syntax elli-lit-1\n    (syntax-rules ... (...)\n      ((_ x)\n       '(x ...))))\n  (if (equal? '(100 ...) (elli-lit-1 100)) #t (set! %chibi-ok-L595 #f))) %chibi-ok-L595)"
+  },
+  {
+    "index": 130,
+    "name": "chibi-L0776",
+    "section": "6.2 Numbers",
+    "error": 1,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L776 #t)) (if (equal? #t (rational? 6/3)) #t (set! %chibi-ok-L776 #f)) %chibi-ok-L776)"
+  },
+  {
+    "index": 131,
+    "name": "chibi-L0779",
+    "section": "6.2 Numbers",
+    "error": 1,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L779 #t)) (if (equal? #t (integer? 8/4)) #t (set! %chibi-ok-L779 #f)) %chibi-ok-L779)"
+  },
+  {
+    "index": 132,
+    "name": "chibi-L0782",
+    "section": "6.2 Numbers",
+    "error": 1,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L782 #t)) (if (equal? #t (exact? #e3.0)) #t (set! %chibi-ok-L782 #f)) %chibi-ok-L782)"
+  },
+  {
+    "index": 577,
+    "name": "chibi-L2158",
+    "section": "6.13 Input and output",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2158 #t)) (if (equal? \"((1 2 3) (1 2 3))\" (let ((out (open-output-string))\n          (x (list 1 2 3)))\n      (write (list x x) out)\n      (get-output-string out))) #t (set! %chibi-ok-L2158 #f)) %chibi-ok-L2158)"
+  },
+  {
+    "index": 663,
+    "name": "chibi-L2296",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2296 #t)) (if (equal? \"|-.4|\" (let ((%chibi-out (open-output-string))) (write '|-.4| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2296 #f)) %chibi-ok-L2296)"
+  },
+  {
+    "index": 664,
+    "name": "chibi-L2297",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2297 #t)) (if (equal? \"|+i|\" (let ((%chibi-out (open-output-string))) (write '|+i| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2297 #f)) %chibi-ok-L2297)"
+  },
+  {
+    "index": 665,
+    "name": "chibi-L2298",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2298 #t)) (if (equal? \"|-i|\" (let ((%chibi-out (open-output-string))) (write '|-i| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2298 #f)) %chibi-ok-L2298)"
+  },
+  {
+    "index": 666,
+    "name": "chibi-L2299",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2299 #t)) (if (equal? \"|+inf.0|\" (let ((%chibi-out (open-output-string))) (write '|+inf.0| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2299 #f)) %chibi-ok-L2299)"
+  },
+  {
+    "index": 667,
+    "name": "chibi-L2300",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2300 #t)) (if (equal? \"|-inf.0|\" (let ((%chibi-out (open-output-string))) (write '|-inf.0| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2300 #f)) %chibi-ok-L2300)"
+  },
+  {
+    "index": 668,
+    "name": "chibi-L2301",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2301 #t)) (if (equal? \"|+nan.0|\" (let ((%chibi-out (open-output-string))) (write '|+nan.0| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2301 #f)) %chibi-ok-L2301)"
+  },
+  {
+    "index": 669,
+    "name": "chibi-L2302",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2302 #t)) (if (equal? \"|+NaN.0|\" (let ((%chibi-out (open-output-string))) (write '|+NaN.0| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2302 #f)) %chibi-ok-L2302)"
+  },
+  {
+    "index": 670,
+    "name": "chibi-L2303",
+    "section": "Read syntax",
+    "error": 0,
+    "actual": "#f",
+    "source": "(let ((%chibi-ok-L2303 #t)) (if (equal? \"|+NaN.0abc|\" (let ((%chibi-out (open-output-string))) (write '|+NaN.0abc| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2303 #f)) %chibi-ok-L2303)"
+  },
+  {
+    "index": 674,
+    "name": "chibi-L2356",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(define-syntax test-numeric-syntax\n  (syntax-rules ()\n    ((test-numeric-syntax str expect strs ...)\n     (let* ((z (read (open-input-string str)))\n            (out (open-output-string))\n            (z-str (begin (write z out) (get-output-string out))))\n       (test expect (values z))\n       (test #t (and (member z-str '(str strs ...)) #t))))))\n(let* ((%chibi-z (read (open-input-string \"+1\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 1 (values %chibi-z)) (if (member %chibi-repr (list \"+1\" \"1\")) #t #f)))\n(let ((%chibi-ok-L2356 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e1.0\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 1 (values %chibi-z)) (if (member %chibi-repr (list \"#e1.0\" \"1\")) #t #f))) #t (set! %chibi-ok-L2356 #f)) %chibi-ok-L2356)"
+  },
+  {
+    "index": 675,
+    "name": "chibi-L2357",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L2357 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e-.0\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e-.0\" \"0\")) #t #f))) #t (set! %chibi-ok-L2357 #f)) %chibi-ok-L2357)"
+  },
+  {
+    "index": 676,
+    "name": "chibi-L2358",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(define-syntax test-numeric-syntax\n  (syntax-rules ()\n    ((test-numeric-syntax str expect strs ...)\n     (let* ((z (read (open-input-string str)))\n            (out (open-output-string))\n            (z-str (begin (write z out) (get-output-string out))))\n       (test expect (values z))\n       (test #t (and (member z-str '(str strs ...)) #t))))))\n(let* ((%chibi-z (read (open-input-string \"#e-.0\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e-.0\" \"0\")) #t #f)))\n(let ((%chibi-ok-L2358 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e-0.\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e-0.\" \"0\")) #t #f))) #t (set! %chibi-ok-L2358 #f)) %chibi-ok-L2358)"
+  },
+  {
+    "index": 677,
+    "name": "chibi-L2383",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(let ((%chibi-ok-L2383 #t)) (if (let* ((%chibi-z (read (open-input-string \"10/2\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 5 (values %chibi-z)) (if (member %chibi-repr (list \"10/2\" \"5\")) #t #f))) #t (set! %chibi-ok-L2383 #f)) %chibi-ok-L2383)"
+  },
+  {
+    "index": 678,
+    "name": "chibi-L2385",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(define-syntax test-numeric-syntax\n  (syntax-rules ()\n    ((test-numeric-syntax str expect strs ...)\n     (let* ((z (read (open-input-string str)))\n            (out (open-output-string))\n            (z-str (begin (write z out) (get-output-string out))))\n       (test expect (values z))\n       (test #t (and (member z-str '(str strs ...)) #t))))))\n(let* ((%chibi-z (read (open-input-string \"#e-0.\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e-0.\" \"0\")) #t #f)))\n(let ((%chibi-ok-L2385 #t)) (if (let* ((%chibi-z (read (open-input-string \"0/10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"0/10\" \"0\")) #t #f))) #t (set! %chibi-ok-L2385 #f)) %chibi-ok-L2385)"
+  },
+  {
+    "index": 679,
+    "name": "chibi-L2386",
+    "section": "Numeric syntax",
+    "error": 1,
+    "actual": "",
+    "source": "(define-syntax test-numeric-syntax\n  (syntax-rules ()\n    ((test-numeric-syntax str expect strs ...)\n     (let* ((z (read (open-input-string str)))\n            (out (open-output-string))\n            (z-str (begin (write z out) (get-output-string out))))\n       (test expect (values z))\n       (test #t (and (member z-str '(str strs ...)) #t))))))\n(let* ((%chibi-z (read (open-input-string \"0/10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"0/10\" \"0\")) #t #f)))\n(let ((%chibi-ok-L2386 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e0/10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e0/10\" \"0\")) #t #f))) #t (set! %chibi-ok-L2386 #f)) %chibi-ok-L2386)"
+  }
+]

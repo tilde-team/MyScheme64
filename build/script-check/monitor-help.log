@@ -1,0 +1,18 @@
+
+Syntax: warp [on|off|toggle]
+Turn warp mode on or off. If the argument is 'toggle' then the current mode is
+toggled. When no argument is given the current mode is displayed.
+
+Syntax: resourceset "<resource>" "<value>"
+Abbreviation: resset
+Sets the value of the resource.
+
+Syntax: command <checknum> "<Command>"
+Specify `command' as the command to execute when checkpoint `checknum' is hit. 
+Note that the `x' command is not yet supported as a command argument.
+
+Syntax: load "<filename>" <device> [<address>]
+Abbreviation: l
+Load the specified file into memory at the specified address. Use (otherwise
+ignored) two-byte load address from file if no address specified.
+If device is 0, the file is read from the file system.

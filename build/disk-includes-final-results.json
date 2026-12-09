@@ -1,0 +1,103 @@
+{
+  "passed": 13,
+  "total": 13,
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "suite_sha256": "484ca9095cd112d496690b922466c90393a853734b53646c36ff79c5af283910",
+  "fixture_sha256": {
+    "INC-EXPR": "603188e3a3b6168281679a2f74178b40b7c21b081da0a8f7aef4e3e446d7a28c",
+    "INC-LOCAL": "b9d5737bbc4f4d1d6b1e38691fb18b3fbd97e2d7746bd6da4a455983a89ff227",
+    "INC-CASE": "821734737dcd2266b97e384f90fc1c4053c586a940d10b822ed738cb770df2cf",
+    "INC-LIB": "e388471ec61a9454fa6441141dafdd1e7f3be4f83c3639ea4075560bae4318ce",
+    "INC-DECL": "7b58b33c5ec587346dda98fac4e71ec3489f016d02b0079fb18f10f3deb4a410",
+    "INC-FIRST": "cb4cfca68e85257a7134eed8c8712e0f83b0e9d52681280fb77e02f40dddf682",
+    "INC-SECOND": "2146c586e1693e85dc1107f8c5a734d7eb423638440e59d6554ff6c524ed69c8",
+    "INC-EMPTY": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "INC-ONE": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "INC-TWO": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+    "INC-LONG": "bd737bf27db112af0ad4c9bebe5919f4119c80cc1861da0087b539ae80eff1b2",
+    "INC-NULSTR": "924f5f1e2d738cab52b99fa18fb5287ed264ce3070a41c712168d04bc1ffe039"
+  },
+  "disk_sha256": "788445ce3fdd7e7354d5f5df0a47b9f7f0ebe958ea72ae4b838c8059b3d9e3bd",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+  "seconds": 37.641,
+  "tests": [
+    {
+      "name": "registered-standard-libraries",
+      "passed": true,
+      "actual": "((base . #t) (case-lambda . #f) (char . #f) (complex . #f) (cxr . #f) (eval . #t) (file . #f) (inexact . #f) (lazy . #f) (load . #f) (process-context . #f) (r5rs . #f) (read . #t) (repl . #t) (time . #f) (write . #t))",
+      "error": 0
+    },
+    {
+      "name": "disk-include-top-level",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-lexical-context",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-ci",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-library-include",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-library-include-ci",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-library-include-declarations",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-file-order",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-empty-file",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-single-byte-file",
+      "passed": true,
+      "actual": "4",
+      "error": 0
+    },
+    {
+      "name": "disk-include-two-byte-file",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-cross-sector-file",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "disk-include-literal-nul-in-string",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    }
+  ]
+}

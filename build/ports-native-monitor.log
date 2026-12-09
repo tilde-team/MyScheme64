@@ -1,0 +1,25 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to AF63 (A763 bytes)
+BREAK: 1  C:$57b8  (Stop on exec)
+#1 (Stop on  exec 57b8)  110/$06e,   5/$05
+.C:57b8  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   70630943
+BREAK: 1  C:$ce00  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to B198 (A998 bytes)
+BREAK: 1  C:$588c  (Stop on exec)
+#1 (Stop on  exec 588c)  110/$06e,   5/$05
+.C:588c  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   70630943
+BREAK: 1  C:$ce00  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to B1C6 (A9C6 bytes)
+BREAK: 1  C:$588d  (Stop on exec)
+#1 (Stop on  exec 588d)   46/$02e,   3/$03
+.C:588d  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   64042149
+BREAK: 1  C:$ce00  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to B1C6 (A9C6 bytes)
+BREAK: 1  C:$588d  (Stop on exec)
+#1 (Stop on  exec 588d)   46/$02e,   3/$03
+.C:588d  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   64042149
+BREAK: 1  C:$ce00  (Stop on exec)
+#1 (Stop on  exec ce00)   66/$042,  50/$32
+.C:ce00  FF FF 00    ISB $00FF,X    - A:77 X:00 Y:06 SP:ed ..-B.I.C   70687184
+>C:776b  00                                                   
+>C:3de3  30 30                                                00
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native-screen.prg' from $0400 to $07e7

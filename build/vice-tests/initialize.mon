@@ -1,0 +1,11 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/init-monitor.log"
+log on
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/program-45197b6c6ae40007.prg" 0
+> $cf00 $78 $d8 $a9 $35 $85 $01 $a2 $ff $9a $20 $db $09 $4c $50 $cf
+break exec $cf50
+trace exec $0b8d
+trace store $21a4
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/init-status.prg" 0 $796f $796f
+dump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/initialized.vsf"
+quit

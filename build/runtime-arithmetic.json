@@ -1,0 +1,182 @@
+{
+  "passed": 16,
+  "total": 16,
+  "tests": [
+    {
+      "name": "integer-zero",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "instructions": 849827,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.459
+    },
+    {
+      "name": "integer-negative",
+      "passed": true,
+      "actual": "-1234",
+      "error": 0,
+      "instructions": 866766,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.47
+    },
+    {
+      "name": "integer-bound-min",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "instructions": 871198,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.472
+    },
+    {
+      "name": "integer-bound-max",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "instructions": 867062,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.461
+    },
+    {
+      "name": "add-empty",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "instructions": 854781,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.483
+    },
+    {
+      "name": "add-many",
+      "passed": true,
+      "actual": "10",
+      "error": 0,
+      "instructions": 862377,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.542
+    },
+    {
+      "name": "add-signed",
+      "passed": true,
+      "actual": "-7",
+      "error": 0,
+      "instructions": 860913,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.746
+    },
+    {
+      "name": "subtract",
+      "passed": true,
+      "actual": "5",
+      "error": 0,
+      "instructions": 857585,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.634
+    },
+    {
+      "name": "unary-minus",
+      "passed": true,
+      "actual": "-42",
+      "error": 0,
+      "instructions": 863983,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.573
+    },
+    {
+      "name": "multiply-empty",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "instructions": 854696,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.53
+    },
+    {
+      "name": "multiply-signed",
+      "passed": true,
+      "actual": "-42",
+      "error": 0,
+      "instructions": 865139,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.716
+    },
+    {
+      "name": "numeric-equal",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 860996,
+      "max_vstack_bytes": 10,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.645
+    },
+    {
+      "name": "numeric-not-equal",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "instructions": 860087,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.693
+    },
+    {
+      "name": "numeric-less",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 860994,
+      "max_vstack_bytes": 10,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.829
+    },
+    {
+      "name": "numeric-greater",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 860945,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.842
+    },
+    {
+      "name": "integer-predicate",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 859208,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "seconds": 0.834
+    }
+  ]
+}

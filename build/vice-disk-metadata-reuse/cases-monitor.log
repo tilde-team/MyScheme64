@@ -1,0 +1,6 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata-reuse/000-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)   37/$025,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  744493003
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata-reuse/000-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-metadata-reuse/000-output.prg' from $c100 to $c7ff

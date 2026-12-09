@@ -1,0 +1,52 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to B1C6 (A9C6 bytes)
+BREAK: 1  C:$588d  (Stop on exec)
+#1 (Stop on  exec 588d)   46/$02e,   3/$03
+.C:588d  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   64042149
+BREAK: 1  C:$0008  (Stop on exec)
+#1 (Stop on  exec 0008)  206/$0ce,   4/$04
+.C:0008  22          JAM            - A:2E X:2E Y:01 SP:ea ..-B.I..   64130854
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0008 2e 2e 01 ea 2f 35 00110100 206 004   64130854
+.C:4973  20 48 49    JSR $4948      A:00 X:02 Y:00 SP:e9 ..-B.IZC     64130663
+.C:4948  A0 00       LDY #$00       A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130669
+.C:494a  AD 2A 3D    LDA $3D2A      A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130671
+.C:494d  0D 2B 3D    ORA $3D2B      A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130718
+.C:4950  F0 03       BEQ $4955      A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130722
+.C:4955  AD 96 21    LDA $2196      A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130725
+.C:4958  F0 03       BEQ $495D      A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130729
+.C:495d  B1 38       LDA ($38),Y    A:00 X:02 Y:00 SP:e7 ..-B.IZC     64130732
+.C:495f  60          RTS            A:29 X:02 Y:00 SP:e7 ..-B.I.C     64130737
+.C:4976  F0 06       BEQ $497E      A:29 X:02 Y:00 SP:e9 ..-B.I.C     64130743
+.C:4978  E6 38       INC $38        A:29 X:02 Y:00 SP:e9 ..-B.I.C     64130745
+.C:497a  D0 02       BNE $497E      A:29 X:02 Y:00 SP:e9 ..-B.I.C     64130750
+.C:497e  60          RTS            A:29 X:02 Y:00 SP:e9 ..-B.I.C     64130753
+.C:4bb5  20 3A 4A    JSR $4A3A      A:29 X:02 Y:00 SP:eb ..-B.I.C     64130759
+.C:4a3a  A5 5C       LDA $5C        A:29 X:02 Y:00 SP:e9 ..-B.I.C     64130765
+.C:4a3c  0A          ASL A          A:01 X:02 Y:00 SP:e9 ..-B.I.C     64130768
+.C:4a3d  AA          TAX            A:02 X:02 Y:00 SP:e9 ..-B.I..     64130770
+.C:4a3e  60          RTS            A:02 X:02 Y:00 SP:e9 ..-B.I..     64130772
+.C:4bb8  BD 83 50    LDA $5083,X    A:02 X:02 Y:00 SP:eb ..-B.I..     64130778
+.C:4bbb  85 20       STA $20        A:06 X:02 Y:00 SP:eb ..-B.I..     64130782
+.C:4bbd  BD 84 50    LDA $5084,X    A:06 X:02 Y:00 SP:eb ..-B.I..     64130785
+.C:4bc0  85 21       STA $21        A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130789
+.C:4bc2  A9 00       LDA #$00       A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130792
+.C:4bc4  9D 83 50    STA $5083,X    A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130794
+.C:4bc7  9D 84 50    STA $5084,X    A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130799
+.C:4bca  9D E3 50    STA $50E3,X    A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130804
+.C:4bcd  9D E4 50    STA $50E4,X    A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130809
+.C:4bd0  C6 5C       DEC $5C        A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130814
+.C:4bd2  60          RTS            A:00 X:02 Y:00 SP:eb ..-B.IZ.     64130819
+.C:c834  00          BRK            A:00 X:02 Y:00 SP:ed ..-B.IZ.     64130825
+.C:ffff  FF 2F 35    ISB $352F,X    A:00 X:02 Y:00 SP:ea ..-B.IZ.     64130832
+.C:0002  18          CLC            A:8b X:02 Y:00 SP:ea N.-B.I..     64130839
+.C:0003  C8          INY            A:8b X:02 Y:00 SP:ea N.-B.I..     64130841
+.C:0004  B1 91       LDA ($91),Y    A:8b X:02 Y:01 SP:ea ..-B.I..     64130843
+.C:0006  B3 22       LAX ($22),Y    A:33 X:02 Y:01 SP:ea ..-B.I..     64130849
+>C:01c0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01d0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 d4   ÿÿÿÿÿÿÿÿÔ
+>C:01e0  72 ac 72 51  72 51 72 35  75 49 b7 36  36 c8 ff cd   r¬rQrQr5uI·66ÈÿÍ
+>C:01f0  fa 09 18 08  00 0a 14 e1  64 a5 85 a4  79 a6 9c e3   ú	
+ád¥…¤y¦œã
+>C:776b  00                                                   
+>C:3de3  00 00                                                
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-jam2-screen.prg' from $0400 to $07e7

@@ -1,0 +1,21 @@
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-final/initialized.vsf"
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final/probe-monitor.log"
+log on
+resourceget "Drive8Type"
+resourceget "Drive8TrueEmulation"
+resourceset "Drive8TrueEmulation" "1"
+attach "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final/includes.d64" 8
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-includes-final/001-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c8b $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $e9 $82 $20 $7c $0b $ad $e7 $82 $d0 $07 $a9 $00 $85 $3f $20 $61 $5a $4c $50 $cf
+r sp=$ff
+break exec $3c96
+g $cf00
+r
+cpuhistory 30
+m $3f2f $3f3b
+m $8306 $8309
+m $c000 $c01f
+m $0100 $01ff
+quit

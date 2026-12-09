@@ -1,0 +1,6 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-direct/program.prg' from 0801 to B198 (A998 bytes)
+BREAK: 1  C:$5832  (Stop on exec)
+#1 (Stop on  exec 5832)   41/$029,  27/$1b
+.C:5832  A9 00       LDA #$00       - A:00 X:A0 Y:0A SP:f1 ..-B.IZC    2145114
+>C:0070  00 80 a3 e6  7a d0                                   Ä£Êz–
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-direct/reached.prg' from $0070 to $0075

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "eoi-two",
+    "source": "(define p (open-binary-input-file \"EOI-TWO\")) (list (read-u8 p) (read-u8 p) (eof-object? (read-u8 p)))",
+    "expect": "(52 50 #t)",
+    "files": {
+      "EOI-TWO": "build/eoi-boundary/two.seq"
+    }
+  },
+  {
+    "name": "eoi-three",
+    "source": "(define p (open-binary-input-file \"EOI-THREE\")) (list (read-u8 p) (read-u8 p) (read-u8 p) (eof-object? (read-u8 p)))",
+    "expect": "(49 50 51 #t)",
+    "files": {
+      "EOI-THREE": "build/eoi-boundary/three.seq"
+    }
+  }
+]

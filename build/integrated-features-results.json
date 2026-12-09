@@ -1,0 +1,1360 @@
+{
+  "passed": 193,
+  "total": 193,
+  "program_sha256": "e241d9fc463a7d7f409f1e562ed9ba86a22a6821af4860b51f4aafb44a7a38a5",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 85.057,
+  "tests": [
+    {
+      "name": "r7rs-hygienic-macro",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-local-syntax",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-continuation",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-multiple-values",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-guard-and-raise",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-parameter",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-dynamic-wind",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-record",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-vector",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-bytevector",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-string-port",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "\"a\"",
+      "error": 0
+    },
+    {
+      "name": "r7rs-string-input-port",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "#\\a",
+      "error": 0
+    },
+    {
+      "name": "r7rs-quasiquote",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "(answer 42)",
+      "error": 0
+    },
+    {
+      "name": "r7rs-datum-comment",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-nested-comment",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-datum-label-identity",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "r7rs-equal-cyclic",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "r7rs-let-values",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-do",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "r7rs-case",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "vector-empty",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#()",
+      "error": 0
+    },
+    {
+      "name": "vector-constructor",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(1 two #t)",
+      "error": 0
+    },
+    {
+      "name": "vector-predicate",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(#t #f #f)",
+      "error": 0
+    },
+    {
+      "name": "vector-make",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(x x x)",
+      "error": 0
+    },
+    {
+      "name": "vector-ref-set",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(3 42)",
+      "error": 0
+    },
+    {
+      "name": "vector-literal",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "vector-list-copy",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "vector-to-list-fresh",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "vector-list-bounds",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(2 3)",
+      "error": 0
+    },
+    {
+      "name": "vector-string-conversion",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "\"bc\"",
+      "error": 0
+    },
+    {
+      "name": "vector-copy-fresh",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(#(1 2 3) #(8 3))",
+      "error": 0
+    },
+    {
+      "name": "vector-copy-overlap-right",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(1 1 2 3 4)",
+      "error": 0
+    },
+    {
+      "name": "vector-copy-overlap-left",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(2 3 4 5 5)",
+      "error": 0
+    },
+    {
+      "name": "vector-append",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "vector-fill-bounds",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(1 x x 4)",
+      "error": 0
+    },
+    {
+      "name": "vector-map-multiple-shortest",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#(11 22)",
+      "error": 0
+    },
+    {
+      "name": "vector-for-each-multiple",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "50",
+      "error": 0
+    },
+    {
+      "name": "vector-equal",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "vector-self-cycle-equal",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "vector-bad-index",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 9
+    },
+    {
+      "name": "vector-negative-length",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "vector-copy-bounds-error",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "bytevector-empty",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8()",
+      "error": 0
+    },
+    {
+      "name": "bytevector-constructor",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8(0 128 255)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-predicate",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(#t #f #f)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-make",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8(255 255 255)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-literal",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "bytevector-mutation",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(3 #u8(1 255 3))",
+      "error": 0
+    },
+    {
+      "name": "bytevector-copy-fresh",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(#u8(1 2 3) #u8(42 3))",
+      "error": 0
+    },
+    {
+      "name": "bytevector-copy-overlap",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8(1 1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-append",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-large-no-apply-limit",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(300 42)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-equal",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "bytevector-invalid-value",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 9
+    },
+    {
+      "name": "bytevector-invalid-mutation",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 9
+    },
+    {
+      "name": "utf8-ascii-roundtrip",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "\"bc\"",
+      "error": 0
+    },
+    {
+      "name": "utf8-latin1-encode",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#u8(195 191)",
+      "error": 0
+    },
+    {
+      "name": "utf8-latin1-decode",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "255",
+      "error": 0
+    },
+    {
+      "name": "utf8-invalid-continuation",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "utf8-incomplete-sequence",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "record-native-storage",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "(#t 42)",
+      "error": 0
+    },
+    {
+      "name": "record-generative-type",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "record-wrong-type-error",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "record-arity-error",
+      "suite": "data.json",
+      "passed": true,
+      "actual": "",
+      "error": 3
+    },
+    {
+      "name": "port-predicates",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#f #f #f #f #f)",
+      "error": 0
+    },
+    {
+      "name": "default-port-parameters",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#t #t #t)",
+      "error": 0
+    },
+    {
+      "name": "string-port-kinds",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#t #t #t #f)",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-peek",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#\\a #\\a #\\a #\\b #t #t)",
+      "error": 0
+    },
+    {
+      "name": "string-port-output",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "\"abc\"",
+      "error": 0
+    },
+    {
+      "name": "string-port-write-display",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "\"(1 \\\"two\\\")!\"",
+      "error": 0
+    },
+    {
+      "name": "string-port-newline",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "\"\\n\"",
+      "error": 0
+    },
+    {
+      "name": "string-port-repeated-retrieval",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(\"a\" \"ab\")",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-datums",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(42 (a . b) #t #t)",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-vector",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#(1 2)",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-char-position",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#\\z",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-empty",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "string-port-incomplete-read",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "string-port-read-line",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(\"a\" \"b\" \"c\" #t)",
+      "error": 0
+    },
+    {
+      "name": "string-port-read-string",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(\"ab\" \"c\" #t \"\")",
+      "error": 0
+    },
+    {
+      "name": "string-port-write-string-bounds",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "\"bc\"",
+      "error": 0
+    },
+    {
+      "name": "string-port-current-output-parameter",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "\"answer42\"",
+      "error": 0
+    },
+    {
+      "name": "string-port-current-input-parameter",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "port-close-idempotent",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#t #f \"\")",
+      "error": 0
+    },
+    {
+      "name": "port-close-input",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "port-read-closed-error",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "port-write-closed-error",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "port-wrong-direction-close",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "byte-port-kinds",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#t #t #f)",
+      "error": 0
+    },
+    {
+      "name": "byte-port-read-peek-eof",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(0 0 255 255 #t #t)",
+      "error": 0
+    },
+    {
+      "name": "byte-port-output",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#u8(0 255)",
+      "error": 0
+    },
+    {
+      "name": "byte-port-write-slice",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#u8(2 3)",
+      "error": 0
+    },
+    {
+      "name": "byte-port-read-bytevector",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#u8(1 2) #u8(3) #t #u8())",
+      "error": 0
+    },
+    {
+      "name": "byte-port-read-bytevector-mutate",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(3 #u8(0 1 2 3 0))",
+      "error": 0
+    },
+    {
+      "name": "byte-port-read-bytevector-empty-range",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "byte-port-get-after-close",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "#u8(42)",
+      "error": 0
+    },
+    {
+      "name": "byte-port-write-invalid-byte",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 9
+    },
+    {
+      "name": "byte-port-text-operation-error",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "string-port-byte-operation-error",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "call-with-port-result-and-close",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#\\a #f)",
+      "error": 0
+    },
+    {
+      "name": "call-with-port-multiple-values",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "port-eof-object",
+      "suite": "ports.json",
+      "passed": true,
+      "actual": "(#t #f)",
+      "error": 0
+    },
+    {
+      "name": "values-single",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "values-zero",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "values-many",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "values-ordinary-producer",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "callcc-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "callcc-normal-return",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "callcc-procedure-predicate",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "callcc-multishot",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "callcc-many-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "callcc-zero-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "wind-normal-order",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "wind-preserves-result",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "wind-preserves-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "wind-exit-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0
+    },
+    {
+      "name": "wind-reentry",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2 3 1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "handler-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-continuable",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-continuable-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-parent-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-system-type-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "handler-error-properties",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(\"bad\" (20 22))",
+      "error": 0
+    },
+    {
+      "name": "parameter-default",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameter-procedure-predicate",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "parameter-converter-initial",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameter-converter-set",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameter-raw-set",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "-42",
+      "error": 0
+    },
+    {
+      "name": "parameter-convert-helper",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-noncontinuable-return",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "wind-after-handler-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "wind-before-handler-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameter-converter-once",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(42 1)",
+      "error": 0
+    },
+    {
+      "name": "error-category-generic",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(#f #f)",
+      "error": 0
+    },
+    {
+      "name": "callcc-captured-data-after-gc",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(42 #\\x)",
+      "error": 0
+    },
+    {
+      "name": "callcc-before-thunk-continuation",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(b t a t a)",
+      "error": 0
+    },
+    {
+      "name": "callcc-after-thunk-continuation",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(b t a)",
+      "error": 0
+    },
+    {
+      "name": "handler-continuation-restore",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-syntax-error-is-not-read-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "values-tail-producer",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "handler-after-normal-return-restored",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "values-consumer-arity-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 3
+    },
+    {
+      "name": "callcc-no-argument-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 3
+    },
+    {
+      "name": "parameter-too-many-arguments",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "handler-stack-restriction-is-finite",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 6
+    },
+    {
+      "name": "letstar-dependent-bindings",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "10",
+      "error": 0
+    },
+    {
+      "name": "letstar-shadowed-location",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "letstar-empty-bindings",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "letstar-lexical-parent",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "letstar-initializer-side-effects",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2 2)",
+      "error": 0
+    },
+    {
+      "name": "letstar-invalid-binding",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "letstar-missing-body",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "letrec-mutual-recursion",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "letrec-local-recursion",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "720",
+      "error": 0
+    },
+    {
+      "name": "letrec-multiple-initializers",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "letrec-empty-bindings",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "letrec-missing-body",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "cond-select-clause",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "cond-test-only-value",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "cond-else-sequence",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "cond-arrow",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "cond-arrow-single-evaluation",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0
+    },
+    {
+      "name": "cond-short-circuit",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "cond-else-must-be-last",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "cond-arrow-arity",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "when-true-sequence",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "when-false-short-circuit",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "unless-false-sequence",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "unless-true-short-circuit",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-tail-mutual-recursion",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "and-empty",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "and-value",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "and-short-circuit",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "or-empty",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "or-short-circuit",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-parallel-bindings",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "30",
+      "error": 0
+    },
+    {
+      "name": "named-let-local-recursion",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "apply-list",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "apply-fixed-prefix",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "apply-closure",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-ordinary",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(list 3 4)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-unquote-top",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-unquote-dotted-tail",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a . 42)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-list-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a b c d)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-empty-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a b)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-only-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-nested-level",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a (quasiquote (b (unquote (+ 1 2)) (unquote 7))) 11)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-nested-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a (quasiquote (b (unquote-splicing (quote (c d))))))",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-shadowed-procedures",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2 3 4)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-unquote-side-effects",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0
+    },
+    {
+      "name": "quasiquote-splice-not-list",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "quasiquote-splice-as-whole",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "quasiquote-unquote-arity",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "quasiquote-circular-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 3
+    }
+  ]
+}

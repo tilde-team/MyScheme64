@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/program-4f98cb45f8d2ccb5.prg' from 0801 to BC66 (B466 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)   44/$02c,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:DF X:0D Y:05 SP:ff N.-B.I.C  689004545
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/init-status.prg' from $83c1 to $83c1

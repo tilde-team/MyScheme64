@@ -1,0 +1,16 @@
+[
+  {"name":"file-read-datums","files":{"INPUT.SCM":"42 (a . b) #t"},"source":"(define p (open-input-file \"input.scm\")) (list (read p) (read p) (read p) (eof-object? (read p)))","expect":"(42 (a . b) #t #t)","max_steps":100000000},
+  {"name":"file-peek-last-byte","files":{"ONE":"z"},"source":"(define p (open-input-file \"one\")) (list (peek-char p) (peek-char p) (read-char p) (eof-object? (read-char p)))","expect":"(#\\z #\\z #\\z #t)","max_steps":100000000},
+  {"name":"file-lookahead-literal","files":{"INPUT.SCM":"#(1 #\\a) #u8(0 255)"},"source":"(define p (open-input-file \"input.scm\")) (list (read p) (read p))","expect":"(#(1 #\\a) #u8(0 255))","max_steps":100000000},
+  {"name":"file-simultaneous-input-ports","files":{"A":"a","B":"b"},"source":"(define a (open-input-file \"a\")) (define b (open-input-file \"b\")) (list (read-char a) (read-char b))","expect":"(#\\a #\\b)","max_steps":100000000},
+  {"name":"file-text-write-readback","source":"(define p (open-output-file \"out\")) (write-string \"abc\" p) (close-port p) (define i (open-input-file \"out\")) (list (read-string 3 i) (eof-object? (read-char i)))","expect":"(\"abc\" #t)","expect_files":{"OUT":"abc"},"max_steps":100000000},
+  {"name":"file-binary-write-readback","source":"(define p (open-binary-output-file \"out\")) (write-u8 0 p) (write-u8 255 p) (close-port p) (define i (open-binary-input-file \"out\")) (list (read-u8 i) (read-u8 i) (eof-object? (read-u8 i)))","expect":"(0 255 #t)","expect_files":{"OUT":[0,255]},"max_steps":100000000},
+  {"name":"file-missing-is-file-error","source":"(guard (e ((file-error? e) #t) (else #f)) (open-input-file \"missing\"))","expect":"#t","max_steps":100000000},
+  {"name":"file-read-incomplete-is-read-error","files":{"BROKEN":"(1"},"source":"(guard (e ((read-error? e) #t) (else #f)) (read (open-input-file \"broken\")))","expect":"#t","max_steps":100000000},
+  {"name":"file-close-channel-reuse","files":{"A":"a"},"source":"(let loop ((n 15)) (if (= n 0) 42 (begin (close-port (open-input-file \"a\")) (loop (- n 1)))))","expect":"42","max_steps":100000000},
+  {"name":"file-call-with-input-file-closes","files":{"A":"a"},"source":"(define saved #f) (define x (call-with-input-file \"a\" (lambda (p) (set! saved p) (read-char p)))) (list x (input-port-open? saved))","expect":"(#\\a #f)","max_steps":100000000},
+  {"name":"file-with-input-parameter","files":{"A":"42"},"source":"(with-input-from-file \"a\" (lambda () (read)))","expect":"42","max_steps":100000000},
+  {"name":"file-with-output-parameter","source":"(with-output-to-file \"out\" (lambda () (display \"answer\") (write 42))) (read-string 8 (open-input-file \"out\"))","expect":"\"answer42\"","expect_files":{"OUT":"answer42"},"max_steps":100000000},
+  {"name":"file-include","files":{"LIB.SCM":"(define included-value 42)"},"source":"(include \"lib.scm\") included-value","expect":"42","max_steps":100000000},
+  {"name":"file-include-ci","files":{"LIB.SCM":"(DEFINE Included-Value \"Hello\")"},"source":"(include-ci \"lib.scm\") included-value","expect":"\"Hello\"","max_steps":100000000}
+]

@@ -1,0 +1,27 @@
+{
+  "passed": 0,
+  "total": 2,
+  "program_sha256": "f68a8ee55e8e41d11c62cabb28de1f9161a19dcc616430400d44277f1bdcec2a",
+  "suite_sha256": "0b76c6f8676dd1b6f27e58579ca4e997686c9cd6ac2dbbb0e5fd755cb83e5078",
+  "fixture_sha256": {
+    "INC-ONE": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "INC-EMPTY": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "disk_sha256": "6b07a8752b5ef43a232c7ccaffd414a3e7e135c048fe73d569cee59167bbe39e",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+  "seconds": 1.556,
+  "tests": [
+    {
+      "name": "raw-one-byte",
+      "passed": false,
+      "actual": "(52 0 2)",
+      "error": 0
+    },
+    {
+      "name": "raw-empty",
+      "passed": false,
+      "actual": "(0 0)",
+      "error": 0
+    }
+  ]
+}

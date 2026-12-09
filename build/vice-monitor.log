@@ -1,0 +1,15 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/myscheme.prg' from 0801 to BC6A (B46A bytes)
+BREAK: 1  C:$0cdd  (Stop on exec)
+#1 (Stop on  exec 0cdd)   12/$00c,  53/$35
+.C:0cdd  8A          TXA            - A:00 X:84 Y:00 SP:f1 ..-..IZC  687882185
+BREAK: 1  C:$0820  (Stop on exec)
+#1 (Stop on  exec 0820)  311/$137,  53/$35
+.C:0820  A9 D1       LDA #$D1       - A:00 X:02 Y:03 SP:f3 ..-..IZC  688510358
+>C:c100  28 2b 20 32  30 20 32 32  29 00 00 00  00 00 ff ff   (+ 20 22)ÿÿ
+>C:c110  ff ff 00 00  00 00 ff ff  ff ff 00 00  00 00 ff ff   ÿÿÿÿÿÿÿÿ
+>C:c120  ff ff 00 00  00 00 ff ff  ff ff 00 00  00 00 ff ff   ÿÿÿÿÿÿÿÿ
+#1 (Stop on  exec 0820)    5/$005,  55/$37
+.C:0820  A9 D1       LDA #$D1       - A:DE X:02 Y:03 SP:f3 N.-..I.C  689257666
+>C:83c5  00                                                   
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-smoke-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-screen.prg' from $0400 to $07e7

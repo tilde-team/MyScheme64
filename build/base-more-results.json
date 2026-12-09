@@ -1,0 +1,555 @@
+{
+  "passed": 78,
+  "total": 78,
+  "program_sha256": "e241d9fc463a7d7f409f1e562ed9ba86a22a6821af4860b51f4aafb44a7a38a5",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 40.934,
+  "tests": [
+    {
+      "name": "add-final-result-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0
+    },
+    {
+      "name": "subtract-final-result-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0
+    },
+    {
+      "name": "multiply-final-sign-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0
+    },
+    {
+      "name": "multiply-late-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "multiply-even-min-sign",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 7
+    },
+    {
+      "name": "multiply-signs",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-42",
+      "error": 0
+    },
+    {
+      "name": "divide-exact",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "divide-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "divide-unary-one",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-1",
+      "error": 0
+    },
+    {
+      "name": "divide-nonintegral",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "divide-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 8
+    },
+    {
+      "name": "numeric-type-tower",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#t #t #t #t #t #f)",
+      "error": 0
+    },
+    {
+      "name": "numeric-type-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#f #f #f #f)",
+      "error": 0
+    },
+    {
+      "name": "exact-identity",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0
+    },
+    {
+      "name": "inexact-restriction",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "fraction-parts",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-42 1)",
+      "error": 0
+    },
+    {
+      "name": "round-integral",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-42 -42 -42 -42)",
+      "error": 0
+    },
+    {
+      "name": "floor-division-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-3 1)",
+      "error": 0
+    },
+    {
+      "name": "floor-division-negative-divisor",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-3 -1)",
+      "error": 0
+    },
+    {
+      "name": "truncate-division-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-2 -1)",
+      "error": 0
+    },
+    {
+      "name": "floor-quotient",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-3",
+      "error": 0
+    },
+    {
+      "name": "floor-remainder-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "truncate-remainder-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "gcd-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "gcd-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "gcd-min-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0
+    },
+    {
+      "name": "gcd-min-third-operand",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0
+    },
+    {
+      "name": "gcd-min-unrepresentable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 7
+    },
+    {
+      "name": "lcm-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "lcm-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "lcm-late-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "expt-zero-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "expt-min-one",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0
+    },
+    {
+      "name": "expt-negative-one-even-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "expt-negative-one-odd",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-1",
+      "error": 0
+    },
+    {
+      "name": "expt-negative-fraction-restriction",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "expt-negative-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 8
+    },
+    {
+      "name": "expt-negative-boundary",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0
+    },
+    {
+      "name": "integer-sqrt-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(0 0)",
+      "error": 0
+    },
+    {
+      "name": "integer-sqrt-perfect",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(42 0)",
+      "error": 0
+    },
+    {
+      "name": "integer-sqrt-max",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(181 6)",
+      "error": 0
+    },
+    {
+      "name": "integer-sqrt-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "rationalize-positive",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "40",
+      "error": 0
+    },
+    {
+      "name": "rationalize-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-40",
+      "error": 0
+    },
+    {
+      "name": "rationalize-cross-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "map-shortest",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(5 7)",
+      "error": 0
+    },
+    {
+      "name": "map-three-inputs",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(111 222)",
+      "error": 0
+    },
+    {
+      "name": "map-empty-shortest",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0
+    },
+    {
+      "name": "foreach-order",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(11 22)",
+      "error": 0
+    },
+    {
+      "name": "boolean-variadic-true",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "boolean-variadic-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "symbol-variadic-true",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "symbol-variadic-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "string-list-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#\\b #\\c #\\d)",
+      "error": 0
+    },
+    {
+      "name": "string-list-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0
+    },
+    {
+      "name": "string-list-invalid-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "string-fill-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"axxxe\"",
+      "error": 0
+    },
+    {
+      "name": "string-copy-overlap-right",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"aabcd\"",
+      "error": 0
+    },
+    {
+      "name": "string-copy-overlap-left",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"bcdee\"",
+      "error": 0
+    },
+    {
+      "name": "string-copy-capacity-error",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "string-map-multiple",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"XY\"",
+      "error": 0
+    },
+    {
+      "name": "string-foreach-multiple",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#\\X #\\Y)",
+      "error": 0
+    },
+    {
+      "name": "string-number-explicit-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "string-number-prefix-overrides-default",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "string-number-exact-before-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "string-number-exact-after-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "string-number-explicit-default-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "string-number-inexact-unsupported",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "string-number-malformed-prefix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "string-number-overflow-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "string-number-invalid-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0
+    },
+    {
+      "name": "map-single-input",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(2 3 4)",
+      "error": 0
+    },
+    {
+      "name": "foreach-single-input",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "add-large-cancellation",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-2",
+      "error": 0
+    },
+    {
+      "name": "subtract-large-cancellation",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0
+    },
+    {
+      "name": "gcd-extreme-coprime",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0
+    },
+    {
+      "name": "inventory-base-exports",
+      "suite": "base-inventory.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0
+    },
+    {
+      "name": "standard-procedure-global-definition-isolation",
+      "suite": "base-inventory.json",
+      "passed": true,
+      "actual": "32",
+      "error": 0
+    }
+  ]
+}

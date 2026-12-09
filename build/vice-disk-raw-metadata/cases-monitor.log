@@ -1,0 +1,16 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/000-source.prg' from F000 to F059 (005A bytes)
+#1 (Stop on  exec cf50)   26/$01a,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  692698773
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/000-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/000-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/001-source.prg' from F000 to F04F (0050 bytes)
+#1 (Stop on  exec cf50)   93/$05d,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  692565414
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/001-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/001-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/002-source.prg' from F000 to F04D (004E bytes)
+#1 (Stop on  exec cf50)   48/$030,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  692582223
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/002-error.prg' from $83c1 to $83c1
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-disk-raw-metadata/002-output.prg' from $c100 to $c7ff

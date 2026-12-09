@@ -1,0 +1,57 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "a30cf32442f8a6bded5af1406e840755a499e8a8fec11717a19bb944254348b1",
+  "initialization_instructions": 1373759,
+  "test_suite": "gc.json",
+  "tests": [
+    {
+      "name": "last-result-survives-trailing-datum-comments",
+      "passed": true,
+      "actual": "\"a\"",
+      "error": 0,
+      "instructions": 4392140,
+      "max_vstack_bytes": 10,
+      "min_hardware_sp": 237,
+      "reu_transfers": 0,
+      "garbage_collections": 2,
+      "seconds": 2.433
+    },
+    {
+      "name": "temporary-string-chains-collected",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 10904135,
+      "max_vstack_bytes": 22,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 5,
+      "seconds": 6.296
+    },
+    {
+      "name": "global-string-survives-gc",
+      "passed": true,
+      "actual": "\"zzzzzzzz\"",
+      "error": 0,
+      "instructions": 9070086,
+      "max_vstack_bytes": 22,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 4,
+      "seconds": 4.841
+    },
+    {
+      "name": "closed-over-pairs-survive-gc",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 10924955,
+      "max_vstack_bytes": 32,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 5,
+      "seconds": 6.216
+    }
+  ]
+}

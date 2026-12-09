@@ -1,0 +1,69 @@
+{
+  "passed": 5,
+  "total": 5,
+  "program_sha256": "8806d21e031f406e2c27a9cec75930490a8932d5225fbf2d2c5c615bb3419c96",
+  "initialization_instructions": 15235437,
+  "test_suite": "core.json",
+  "tests": [
+    {
+      "name": "integer-zero",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "instructions": 4293,
+      "max_vstack_bytes": 0,
+      "min_hardware_sp": 236,
+      "reu_transfers": 2,
+      "garbage_collections": 0,
+      "seconds": 0.012
+    },
+    {
+      "name": "comment-reader",
+      "passed": true,
+      "actual": "5",
+      "error": 0,
+      "instructions": 81114,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 234,
+      "reu_transfers": 628,
+      "garbage_collections": 0,
+      "seconds": 0.051
+    },
+    {
+      "name": "add-many",
+      "passed": true,
+      "actual": "10",
+      "error": 0,
+      "instructions": 92866,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 234,
+      "reu_transfers": 664,
+      "garbage_collections": 0,
+      "seconds": 0.058
+    },
+    {
+      "name": "lambda-application",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 150495,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 230,
+      "reu_transfers": 1055,
+      "garbage_collections": 0,
+      "seconds": 0.088
+    },
+    {
+      "name": "closure-capture",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 447485,
+      "max_vstack_bytes": 14,
+      "min_hardware_sp": 230,
+      "reu_transfers": 3270,
+      "garbage_collections": 0,
+      "seconds": 0.252
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "passed": 5,
+  "total": 5,
+  "program_sha256": "f62e777dd1f6a5e13941f41885399a170ae89f7c06a09e5c4566c75867c50ae7",
+  "initialization_instructions": 1378421,
+  "test_suite": "core.json",
+  "tests": [
+    {
+      "name": "integer-zero",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "instructions": 3526,
+      "max_vstack_bytes": 0,
+      "min_hardware_sp": 245,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.006
+    },
+    {
+      "name": "quote-list",
+      "passed": true,
+      "actual": "(1 two (3))",
+      "error": 0,
+      "instructions": 41279,
+      "max_vstack_bytes": 0,
+      "min_hardware_sp": 239,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.025
+    },
+    {
+      "name": "closure-capture",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 55045,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 239,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.032
+    },
+    {
+      "name": "recursive-factorial",
+      "passed": true,
+      "actual": "5040",
+      "error": 0,
+      "instructions": 154531,
+      "max_vstack_bytes": 92,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.089
+    },
+    {
+      "name": "symbol-interning",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 22392,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 243,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.017
+    }
+  ]
+}

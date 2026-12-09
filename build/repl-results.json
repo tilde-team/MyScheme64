@@ -1,0 +1,141 @@
+{
+  "passed": 11,
+  "total": 11,
+  "program_sha256": "a30cf32442f8a6bded5af1406e840755a499e8a8fec11717a19bb944254348b1",
+  "initialization_instructions": 0,
+  "test_suite": "repl.json",
+  "tests": [
+    {
+      "name": "repl-simple",
+      "passed": true,
+      "actual": "\n42\n> ",
+      "error": 0,
+      "instructions": 1615220,
+      "max_vstack_bytes": 12,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 1.093
+    },
+    {
+      "name": "repl-uppercase-string",
+      "passed": true,
+      "actual": "\n\"Hello\"\n> ",
+      "error": 0,
+      "instructions": 1615895,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.903
+    },
+    {
+      "name": "repl-uppercase-escaped-symbol",
+      "passed": true,
+      "actual": "\nHello\n> ",
+      "error": 0,
+      "instructions": 1619580,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.922
+    },
+    {
+      "name": "repl-paren-character",
+      "passed": true,
+      "actual": "\n#\\(\n> ",
+      "error": 0,
+      "instructions": 1591884,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.945
+    },
+    {
+      "name": "repl-semicolon-character",
+      "passed": true,
+      "actual": "\n#\\;\n> ",
+      "error": 0,
+      "instructions": 1591888,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.927
+    },
+    {
+      "name": "repl-quote-character",
+      "passed": true,
+      "actual": "\n#\\\"\n> ",
+      "error": 0,
+      "instructions": 1591890,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.926
+    },
+    {
+      "name": "repl-string-parens",
+      "passed": true,
+      "actual": "\n\"a(b)c\"\n> ",
+      "error": 0,
+      "instructions": 1615887,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.895
+    },
+    {
+      "name": "repl-escaped-symbol-parens",
+      "passed": true,
+      "actual": "\n|a(b)c|\n> ",
+      "error": 0,
+      "instructions": 1625333,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.917
+    },
+    {
+      "name": "repl-escaped-symbol-unbalanced-paren",
+      "passed": true,
+      "actual": "\n|a(b|\n> ",
+      "error": 0,
+      "instructions": 1613233,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.888
+    },
+    {
+      "name": "repl-list-semicolon-character",
+      "passed": true,
+      "actual": "\n(#\\; 42)\n> ",
+      "error": 0,
+      "instructions": 1643196,
+      "max_vstack_bytes": 8,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 1.026
+    },
+    {
+      "name": "repl-block-comment-paren",
+      "passed": true,
+      "actual": "\n42\n> ",
+      "error": 0,
+      "instructions": 1610214,
+      "max_vstack_bytes": 2,
+      "min_hardware_sp": 227,
+      "reu_transfers": 0,
+      "garbage_collections": 0,
+      "seconds": 0.895
+    }
+  ]
+}

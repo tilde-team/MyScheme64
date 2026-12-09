@@ -1,0 +1,2 @@
+keybuf 10 open2,8,2,"one,s,r"\x0d20 get#2,a$:s=st:printasc(a$+chr$(0)),s\x0d30 get#2,a$:s=st:printasc(a$+chr$(0)),s:close2\x0drun\x0d
+x

@@ -1,0 +1,43 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/000-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/000-source.prg' from F000 to F0AF (00B0 bytes)
+#1 (Stop on  exec cf50)  124/$07c,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  702690203
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/000-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/000-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/000-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/001-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/001-source.prg' from F000 to F06F (0070 bytes)
+#1 (Stop on  exec cf50)  134/$086,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:06 SP:ff ..-B.IZ.  686926683
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/001-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/001-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/001-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/002-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/002-source.prg' from F000 to F0A3 (00A4 bytes)
+#1 (Stop on  exec cf50)  180/$0b4,  59/$3b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  697406279
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/002-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/002-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/002-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/003-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/003-source.prg' from F000 to F07B (007C bytes)
+#1 (Stop on  exec cf50)   91/$05b,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  706776581
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/003-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/003-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/003-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/004-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/004-source.prg' from F000 to F112 (0113 bytes)
+#1 (Stop on  exec cf50)  308/$134,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689257098
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/004-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/004-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/004-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/005-gc-before.prg' from $68c5 to $68c6
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/005-source.prg' from F000 to F10C (010D bytes)
+#1 (Stop on  exec cf50)  155/$09b,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  723232635
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/005-gc-after.prg' from $68c5 to $68c6
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/005-error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-fold-case-profile/005-output.prg' from $c100 to $c7ff

@@ -1,0 +1,36 @@
+{
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU",
+  "passed": 1,
+  "total": 1,
+  "checks": {
+    "single_native_entry_via_BASIC_SYS": true,
+    "full_boot_reaches_first_keyboard_request": true,
+    "ROM_banking_on_entry": true,
+    "runtime_banking_on_first_input": true,
+    "no_native_error": true,
+    "ROM_banner_and_prompt": true,
+    "screenshot_saved": true
+  },
+  "exit_code": 0,
+  "seconds": 41.483,
+  "observed_entry_count": 1,
+  "observed_keyboard_count": 1,
+  "entry": {
+    "pc": 2064,
+    "sp": 246,
+    "banking": 55,
+    "cycles": 3126498
+  },
+  "first_input": {
+    "pc": 3293,
+    "sp": 244,
+    "banking": 53,
+    "cycles": 689103417
+  },
+  "basic_sys_return_address": 57670,
+  "error_code": 0,
+  "screen_text": "MYSCHEME64 - R7RS SMALL                 16 MB REU TARGET / TYPE EXPRESSIONS     >                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ",
+  "work_directory": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-loader",
+  "native_boot_cycles": 685976919
+}

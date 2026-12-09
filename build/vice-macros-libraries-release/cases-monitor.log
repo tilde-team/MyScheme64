@@ -1,0 +1,715 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/000-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/000-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)  290/$122,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718346812
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/000-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/000-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/000-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/001-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/001-source.prg' from F000 to F04C (004D bytes)
+#1 (Stop on  exec cf50)  188/$0bc,  30/$1e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  722448498
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/001-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/001-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/001-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/002-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/002-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  283/$11b,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  786454399
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/002-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/002-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/002-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/003-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/003-source.prg' from F000 to F046 (0047 bytes)
+#1 (Stop on  exec cf50)  225/$0e1,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  717517187
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/003-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/003-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/003-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/004-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/004-source.prg' from F000 to F065 (0066 bytes)
+#1 (Stop on  exec cf50)  251/$0fb,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  819730030
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/004-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/004-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/004-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/005-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/005-source.prg' from F000 to F070 (0071 bytes)
+#1 (Stop on  exec cf50)  231/$0e7,  57/$39
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1170549066
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/005-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/005-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/005-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/006-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/006-source.prg' from F000 to F05F (0060 bytes)
+#1 (Stop on  exec cf50)   55/$037,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1016729736
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/006-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/006-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/006-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/007-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/007-source.prg' from F000 to F090 (0091 bytes)
+#1 (Stop on  exec cf50)   53/$035,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  778931316
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/007-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/007-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/007-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/008-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/008-source.prg' from F000 to F05F (0060 bytes)
+#1 (Stop on  exec cf50)  289/$121,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718720253
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/008-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/008-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/008-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/009-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/009-source.prg' from F000 to F05D (005E bytes)
+#1 (Stop on  exec cf50)  132/$084,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  711516248
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/009-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/009-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/009-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/010-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/010-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  129/$081,  36/$24
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  699781419
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/010-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/010-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/010-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/011-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/011-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   28/$01c,  20/$14
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  703431056
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/011-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/011-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/011-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/012-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/012-source.prg' from F000 to F078 (0079 bytes)
+#1 (Stop on  exec cf50)  281/$119,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  712311850
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/012-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/012-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/012-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/013-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/013-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)  181/$0b5,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  720855920
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/013-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/013-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/013-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/014-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/014-source.prg' from F000 to F053 (0054 bytes)
+#1 (Stop on  exec cf50)   61/$03d,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  708740240
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/014-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/014-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/014-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/015-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/015-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)  254/$0fe,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  761371564
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/015-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/015-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/015-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/016-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/016-source.prg' from F000 to F050 (0051 bytes)
+#1 (Stop on  exec cf50)   56/$038,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  805015014
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/016-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/016-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/016-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/017-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/017-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)   94/$05e,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  761282847
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/017-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/017-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/017-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/018-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/018-source.prg' from F000 to F045 (0046 bytes)
+#1 (Stop on  exec cf50)  148/$094,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  704205213
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/018-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/018-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/018-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/019-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/019-source.prg' from F000 to F066 (0067 bytes)
+#1 (Stop on  exec cf50)   25/$019,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  700030420
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/019-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/019-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/019-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/020-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/020-source.prg' from F000 to F05C (005D bytes)
+#1 (Stop on  exec cf50)   71/$047,  40/$28
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  734804761
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/020-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/020-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/020-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/021-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/021-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)   87/$057,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688869669
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/021-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/021-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/021-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/022-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/022-source.prg' from F000 to F035 (0036 bytes)
+#1 (Stop on  exec cf50)  207/$0cf,  12/$0c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688228581
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/022-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/022-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/022-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/023-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/023-source.prg' from F000 to F096 (0097 bytes)
+#1 (Stop on  exec cf50)  139/$08b,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  844745015
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/023-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/023-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/023-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/024-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/024-source.prg' from F000 to F031 (0032 bytes)
+#1 (Stop on  exec cf50)  106/$06a,  33/$21
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  700094463
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/024-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/024-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/024-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/025-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/025-source.prg' from F000 to F037 (0038 bytes)
+#1 (Stop on  exec cf50)  212/$0d4,  53/$35
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  701575361
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/025-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/025-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/025-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/026-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/026-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   85/$055,  57/$39
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  786874404
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/026-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/026-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/026-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/027-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/027-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)  163/$0a3,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  721012061
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/027-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/027-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/027-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/028-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/028-source.prg' from F000 to F033 (0034 bytes)
+#1 (Stop on  exec cf50)  127/$07f,   1/$01
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  692213698
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/028-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/028-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/028-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/029-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/029-source.prg' from F000 to F042 (0043 bytes)
+#1 (Stop on  exec cf50)    9/$009,  11/$0b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  693090794
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/029-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/029-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/029-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/030-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/030-source.prg' from F000 to F0B2 (00B3 bytes)
+#1 (Stop on  exec cf50)  161/$0a1,   0/$00
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  696245319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/030-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/030-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/030-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/031-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/031-source.prg' from F000 to F068 (0069 bytes)
+#1 (Stop on  exec cf50)  186/$0ba,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  844217316
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/031-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/031-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/031-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/032-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/032-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)  289/$121,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  716990525
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/032-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/032-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/032-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/033-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/033-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)  255/$0ff,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  707946567
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/033-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/033-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/033-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/034-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/034-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)    8/$008,  62/$3e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  703842614
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/034-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/034-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/034-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/035-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/035-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)  125/$07d,  11/$0b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  827348582
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/035-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/035-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/035-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/036-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/036-source.prg' from F000 to F060 (0061 bytes)
+#1 (Stop on  exec cf50)  200/$0c8,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  794449171
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/036-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/036-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/036-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/037-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/037-source.prg' from F000 to F069 (006A bytes)
+#1 (Stop on  exec cf50)  162/$0a2,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  826604021
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/037-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/037-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/037-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/038-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/038-source.prg' from F000 to F095 (0096 bytes)
+#1 (Stop on  exec cf50)   20/$014,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:05 SP:ff ..-B.IZ.  840806339
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/038-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/038-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/038-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/039-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/039-source.prg' from F000 to F065 (0066 bytes)
+#1 (Stop on  exec cf50)  257/$101,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  716182553
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/039-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/039-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/039-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/040-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/040-source.prg' from F000 to F025 (0026 bytes)
+#1 (Stop on  exec cf50)  247/$0f7,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  706452255
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/040-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/040-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/040-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/041-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/041-source.prg' from F000 to F046 (0047 bytes)
+#1 (Stop on  exec cf50)   13/$00d,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  703508771
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/041-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/041-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/041-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/042-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/042-source.prg' from F000 to F032 (0033 bytes)
+#1 (Stop on  exec cf50)  297/$129,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  707025403
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/042-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/042-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/042-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/043-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/043-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)  142/$08e,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  701865755
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/043-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/043-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/043-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/044-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/044-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)    9/$009,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  735370841
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/044-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/044-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/044-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/045-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/045-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)   58/$03a,   2/$02
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  705771992
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/045-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/045-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/045-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/046-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/046-source.prg' from F000 to F027 (0028 bytes)
+#1 (Stop on  exec cf50)   82/$052,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  704279694
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/046-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/046-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/046-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/047-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/047-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)  216/$0d8,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  700573118
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/047-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/047-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/047-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/048-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/048-source.prg' from F000 to F078 (0079 bytes)
+#1 (Stop on  exec cf50)  224/$0e0,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  702657202
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/048-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/048-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/048-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/049-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/049-source.prg' from F000 to F02C (002D bytes)
+#1 (Stop on  exec cf50)  274/$112,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  709186091
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/049-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/049-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/049-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/050-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/050-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)  295/$127,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  708479803
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/050-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/050-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/050-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/051-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/051-source.prg' from F000 to F024 (0025 bytes)
+#1 (Stop on  exec cf50)  160/$0a0,  19/$13
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  704264923
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/051-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/051-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/051-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/052-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/052-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)   20/$014,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  702447788
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/052-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/052-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/052-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/053-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/053-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)   16/$010,   7/$07
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  710427823
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/053-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/053-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/053-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/054-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/054-source.prg' from F000 to F036 (0037 bytes)
+#1 (Stop on  exec cf50)  215/$0d7,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721192219
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/054-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/054-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/054-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/055-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/055-source.prg' from F000 to F032 (0033 bytes)
+#1 (Stop on  exec cf50)  269/$10d,  38/$26
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  712409393
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/055-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/055-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/055-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/056-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/056-source.prg' from F000 to F029 (002A bytes)
+#1 (Stop on  exec cf50)  308/$134,   9/$09
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  732205413
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/056-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/056-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/056-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/057-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/057-source.prg' from F000 to F023 (0024 bytes)
+#1 (Stop on  exec cf50)  284/$11c,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  710444703
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/057-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/057-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/057-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/058-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/058-source.prg' from F000 to F02B (002C bytes)
+#1 (Stop on  exec cf50)  289/$121,  21/$15
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  707594916
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/058-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/058-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/058-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/059-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/059-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)   76/$04c,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  707954979
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/059-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/059-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/059-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/060-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/060-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)  305/$131,  29/$1d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  714357596
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/060-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/060-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/060-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/061-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/061-source.prg' from F000 to F073 (0074 bytes)
+#1 (Stop on  exec cf50)  216/$0d8,  22/$16
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  713152966
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/061-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/061-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/061-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/062-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/062-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)  247/$0f7,  54/$36
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  715710231
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/062-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/062-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/062-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/063-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/063-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)  260/$104,  51/$33
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  699298287
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/063-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/063-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/063-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/064-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/064-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)  251/$0fb,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  717047060
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/064-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/064-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/064-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/065-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/065-source.prg' from F000 to F085 (0086 bytes)
+#1 (Stop on  exec cf50)  140/$08c,   8/$08
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  717059708
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/065-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/065-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/065-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/066-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/066-source.prg' from F000 to F0F3 (00F4 bytes)
+#1 (Stop on  exec cf50)    2/$002,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  720923286
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/066-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/066-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/066-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/067-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/067-source.prg' from F000 to F107 (0108 bytes)
+#1 (Stop on  exec cf50)   43/$02b,  47/$2f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  726999572
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/067-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/067-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/067-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/068-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/068-source.prg' from F000 to F062 (0063 bytes)
+#1 (Stop on  exec cf50)  293/$125,  14/$0e
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  730278185
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/068-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/068-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/068-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/069-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/069-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)  130/$082,  28/$1c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  718356394
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/069-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/069-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/069-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/070-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/070-source.prg' from F000 to F07E (007F bytes)
+#1 (Stop on  exec cf50)  176/$0b0,  35/$23
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  743813819
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/070-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/070-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/070-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/071-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/071-source.prg' from F000 to F083 (0084 bytes)
+#1 (Stop on  exec cf50)  236/$0ec,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  721861816
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/071-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/071-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/071-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/072-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/072-source.prg' from F000 to F074 (0075 bytes)
+#1 (Stop on  exec cf50)  172/$0ac,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  726988011
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/072-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/072-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/072-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/073-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/073-source.prg' from F000 to F049 (004A bytes)
+#1 (Stop on  exec cf50)  240/$0f0,   3/$03
+.C:cf50  FF FF 00    ISB $00FF,X    - A:02 X:FF Y:00 SP:ff ..-B.I.C  717242907
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/073-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/073-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/073-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/074-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/074-source.prg' from F000 to F029 (002A bytes)
+#1 (Stop on  exec cf50)  283/$11b,  32/$20
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  696390629
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/074-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/074-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/074-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/075-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/075-source.prg' from F000 to F07C (007D bytes)
+#1 (Stop on  exec cf50)  158/$09e,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  783105011
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/075-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/075-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/075-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/076-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/076-source.prg' from F000 to F0A1 (00A2 bytes)
+#1 (Stop on  exec cf50)   43/$02b,  34/$22
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  782056015
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/076-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/076-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/076-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/077-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/077-source.prg' from F000 to F09E (009F bytes)
+#1 (Stop on  exec cf50)  268/$10c,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  781991580
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/077-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/077-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/077-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/078-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/078-source.prg' from F000 to F092 (0093 bytes)
+#1 (Stop on  exec cf50)  265/$109,  58/$3a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  782286241
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/078-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/078-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/078-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/079-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/079-source.prg' from F000 to F081 (0082 bytes)
+#1 (Stop on  exec cf50)  151/$097,  56/$38
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  784952273
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/079-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/079-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/079-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/080-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/080-source.prg' from F000 to F083 (0084 bytes)
+#1 (Stop on  exec cf50)   95/$05f,  49/$31
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  788781658
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/080-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/080-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/080-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/081-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/081-source.prg' from F000 to F08C (008D bytes)
+#1 (Stop on  exec cf50)  129/$081,  18/$12
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  784616697
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/081-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/081-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/081-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/082-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/082-source.prg' from F000 to F097 (0098 bytes)
+#1 (Stop on  exec cf50)  178/$0b2,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  787489585
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/082-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/082-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/082-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/083-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/083-source.prg' from F000 to F095 (0096 bytes)
+#1 (Stop on  exec cf50)  272/$110,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  790247321
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/083-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/083-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/083-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/084-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/084-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)  145/$091,  25/$19
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  742396624
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/084-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/084-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/084-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/085-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/085-source.prg' from F000 to F0E1 (00E2 bytes)
+#1 (Stop on  exec cf50)   10/$00a,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  801788549
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/085-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/085-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/085-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/086-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/086-source.prg' from F000 to F0B7 (00B8 bytes)
+#1 (Stop on  exec cf50)  280/$118,  24/$18
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  796577064
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/086-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/086-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/086-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/087-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/087-source.prg' from F000 to F0A5 (00A6 bytes)
+#1 (Stop on  exec cf50)  192/$0c0,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  787215284
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/087-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/087-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/087-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/088-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/088-source.prg' from F000 to F072 (0073 bytes)
+#1 (Stop on  exec cf50)  200/$0c8,  10/$0a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  705505762
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/088-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/088-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/088-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/089-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/089-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  280/$118,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  697215965
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/089-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/089-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/089-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/090-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/090-source.prg' from F000 to F02B (002C bytes)
+#1 (Stop on  exec cf50)  213/$0d5,  57/$39
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  785486892
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/090-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/090-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/090-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/091-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/091-source.prg' from F000 to F057 (0058 bytes)
+#1 (Stop on  exec cf50)  160/$0a0,  48/$30
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  775242768
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/091-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/091-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/091-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/092-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/092-source.prg' from F000 to F07B (007C bytes)
+#1 (Stop on  exec cf50)   50/$032,  44/$2c
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:FF Y:05 SP:ff ..-B.I.C  732405410
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/092-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/092-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/092-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/093-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/093-source.prg' from F000 to F092 (0093 bytes)
+#1 (Stop on  exec cf50)  129/$081,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:04 X:FF Y:00 SP:ff ..-B.I.C  780921396
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/093-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/093-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/093-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/094-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/094-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  216/$0d8,  15/$0f
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  753860535
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/094-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/094-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/094-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/095-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/095-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)  255/$0ff,  17/$11
+.C:cf50  FF FF 00    ISB $00FF,X    - A:04 X:FF Y:00 SP:ff ..-B.I.C  753253658
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/095-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/095-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/095-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/096-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/096-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)   35/$023,  55/$37
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  688453660
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/096-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/096-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/096-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/097-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/097-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  278/$116,  61/$3d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  702975103
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/097-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/097-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/097-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/098-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/098-source.prg' from F000 to F070 (0071 bytes)
+#1 (Stop on  exec cf50)  110/$06e,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  778875935
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/098-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/098-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/098-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/099-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/099-source.prg' from F000 to F086 (0087 bytes)
+#1 (Stop on  exec cf50)  272/$110,  39/$27
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  783112215
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/099-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/099-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/099-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/100-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/100-source.prg' from F000 to F085 (0086 bytes)
+#1 (Stop on  exec cf50)  246/$0f6,   5/$05
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:03 SP:ff ..-B.IZ.  750383303
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/100-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/100-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/100-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/101-gc-before.prg' from $6972 to $6973
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/101-source.prg' from F000 to F0A7 (00A8 bytes)
+#1 (Stop on  exec cf50)   86/$056,  42/$2a
+.C:cf50  FF FF 00    ISB $00FF,X    - A:01 X:FF Y:00 SP:ff ..-B.I.C  811798260
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/101-gc-after.prg' from $6972 to $6973
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/101-error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-macros-libraries-release/101-output.prg' from $c100 to $c7ff

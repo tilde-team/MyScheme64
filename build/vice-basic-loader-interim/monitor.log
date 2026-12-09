@@ -1,0 +1,31 @@
+BREAK: 1  C:$0810  (Stop on exec)
+BREAK: 2  C:$0cdd  (Stop on exec)
+#1 (Stop on  exec 0810)  112/$070,   1/$01
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    3112705
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0810 00 00 00 f6 2f 37 00100000 112 001    3112705
+>C:0100  33 38 39 31  31 00 30 30  30 30 ff ff  ff ff 00 00   389110000ÿÿÿÿ
+>C:0110  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0120  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0130  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0140  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0150  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0160  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0170  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0180  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:0190  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01a0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01b0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01c0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01d0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01e0  00 00 ff ff  ff 7d 7d ea  00 04 02 22  23 b9 64 b8   ÿÿÿ}}ê"#¹d¸
+>C:01f0  0c bd ba b7  bc 03 00 46  e1 e9 a7 a7  79 a6 9c e3   ½º·¼Fáé§§y¦œã
+>C:0801  0b 08 0a 00  9e 32 30 36  34 00 00 00  00 00 00 78   
+ž2064x
+>C:0811  d8 a9 35 85  01                                      Ø©5…
+#2 (Stop on  exec 0cdd)  118/$076,   1/$01
+.C:0cdd  8A          TXA            - A:00 X:84 Y:00 SP:f4 ..-..IZC  689657851
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0cdd 00 84 00 f4 2f 35 00100111 118 001  689657851
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-basic-loader-interim/error.prg' from $8319 to $8319
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-basic-loader-interim/screen.prg' from $0400 to $07e7

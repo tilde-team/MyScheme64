@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-independent/program-d3a31faaca21069c.prg' from 0801 to B7EF (AFEF bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)   62/$03e,  43/$2b
+.C:cf50  FF FF 00    ISB $00FF,X    - A:E3 X:00 Y:05 SP:ff N.-B.I.C  708307909
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-chibi-independent/init-status.prg' from $7cbb to $7cbb

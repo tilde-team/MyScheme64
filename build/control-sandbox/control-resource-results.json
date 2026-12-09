@@ -1,0 +1,45 @@
+{
+  "passed": 3,
+  "total": 3,
+  "program_sha256": "e030fd38609acd0bea39aca7b7206c8cc9697da1f09f620f77432f1dfbffd6d5",
+  "initialization_instructions": 3583809,
+  "test_suite": "control.json",
+  "tests": [
+    {
+      "name": "handler-system-type-error",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 3926557,
+      "max_vstack_bytes": 30,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 1,
+      "seconds": 2.066
+    },
+    {
+      "name": "handler-noncontinuable-return",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 3949022,
+      "max_vstack_bytes": 32,
+      "min_hardware_sp": 231,
+      "reu_transfers": 0,
+      "garbage_collections": 1,
+      "seconds": 2.037
+    },
+    {
+      "name": "handler-stack-restriction-is-finite",
+      "passed": true,
+      "actual": "",
+      "error": 5,
+      "instructions": 40514666,
+      "max_vstack_bytes": 702,
+      "min_hardware_sp": 233,
+      "reu_transfers": 0,
+      "garbage_collections": 10,
+      "seconds": 21.061
+    }
+  ]
+}

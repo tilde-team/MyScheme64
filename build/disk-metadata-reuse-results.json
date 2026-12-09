@@ -1,0 +1,21 @@
+{
+  "passed": 1,
+  "total": 1,
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "suite_sha256": "2b358f8d789241c9134c63ce8182113268d7bcf88c9bff41f5b7d91eb160752d",
+  "fixture_sha256": {
+    "INC-ONE": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "INC-LONG": "bd737bf27db112af0ad4c9bebe5919f4119c80cc1861da0087b539ae80eff1b2"
+  },
+  "disk_sha256": "01c70df690d3afd74f5a349e038e3841e54d5adc8165abfdab51f4745f8bef02",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+  "seconds": 3.542,
+  "tests": [
+    {
+      "name": "tiny-to-cross-sector-file-reuse",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    }
+  ]
+}

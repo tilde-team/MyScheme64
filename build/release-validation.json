@@ -1,0 +1,94 @@
+{
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "program_bytes": 46188,
+  "compiler": "64tass 1.60.3243",
+  "target": "6510 C64 with 16 MiB REU",
+  "authored_scheme_cases": 717,
+  "independent_profile_groups": 702,
+  "independent_profile_assertion_sites": 718,
+  "reports": [
+    {
+      "report": "build/classic-final-results.json",
+      "passed": 345,
+      "total": 345,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+      "report_sha256": "c7cdb08e062e1ac99ac35160d8d73e7fcb57697796b1e41fd4367a76bc54f172"
+    },
+    {
+      "report": "build/control-final-results.json",
+      "passed": 270,
+      "total": 270,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+      "report_sha256": "fa252f2afead8fea5f738097db5257927d556902323d499d8984a8b3d14cfd1e"
+    },
+    {
+      "report": "build/macros-libraries-final-results.json",
+      "passed": 102,
+      "total": 102,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+      "report_sha256": "716dbc7ae81c7f167df6d7c3dc1f95ec259d5e4777c9956c44c3f8300da134a0"
+    },
+    {
+      "report": "build/chibi-final-results.json",
+      "passed": 702,
+      "total": 702,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+      "report_sha256": "9d5889e23f7d91aec94900d2419bf64c9f982cefb610ff4284ad56d17b7446ee"
+    },
+    {
+      "report": "build/reader-native-results.json",
+      "passed": 23,
+      "total": 23,
+      "engine": "py65 NMOS 6502 / assembled reader and graph writer / modeled 16 MiB REU",
+      "report_sha256": "5090e3937b51f77a05ffc8d9986e174eb3637293c32749dada4701b8d99e3cc4"
+    },
+    {
+      "report": "build/gc-direct/worklist-results.json",
+      "passed": 3,
+      "total": 3,
+      "engine": "py65 NMOS 6502 / assembled collector / modeled 16 MiB REU DMA",
+      "report_sha256": "ffcb10c06b3824b41c9e0e1967aba02272fe0e0418a9b83ec9300181d2ba423c"
+    },
+    {
+      "report": "build/repl-boundary-results.json",
+      "passed": 7,
+      "total": 7,
+      "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed",
+      "report_sha256": "a7b381b5584e33c30fb428a979adb2baa982bc1b1384e78cfa7b4cf1e3bc480a"
+    },
+    {
+      "report": "build/disk-includes-final-results.json",
+      "passed": 13,
+      "total": 13,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+      "report_sha256": "6be403a8d0f6f1188388d13f3f162c1a8226df4254067d830989c8c4b80cd4b9"
+    },
+    {
+      "report": "build/disk-raw-final-results.json",
+      "passed": 3,
+      "total": 3,
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+      "report_sha256": "c3f99f7c6b9297798c270e383f116f6360f7261fc948fc17b1e08132c6096efc"
+    },
+    {
+      "report": "build/vice-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU",
+      "report_sha256": "6f641a92ab34361a02722a9f80d104f2c6b43140a3e1896ef9b8b1d028e91374"
+    },
+    {
+      "report": "build/vice-smoke-results.json",
+      "passed": 1,
+      "total": 1,
+      "engine": "VICE x64sc / actual C64 ROM / 16 MiB REU",
+      "report_sha256": "fcd744ba132e52225670651e0fa645f80a08773b9d4ef33660a0c1654d946498"
+    }
+  ],
+  "rebuild_in_MyScheme_matches_tested_binary": true,
+  "disk_roundtrip_matches_tested_binary": true,
+  "notes": [
+    "Tests do not constitute formal certification.",
+    "See docs/CONFORMANCE.md for numeric, character, storage and device limits."
+  ]
+}

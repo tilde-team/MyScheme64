@@ -1,0 +1,248 @@
+[
+  {
+    "name": "letstar-dependent-bindings",
+    "source": "(let* ((x 2) (y (+ x 3))) (* x y))",
+    "expect": "10"
+  },
+  {
+    "name": "letstar-shadowed-location",
+    "source": "(let* ((x 1) (f (lambda () x)) (x 2)) (f))",
+    "expect": "1"
+  },
+  {
+    "name": "letstar-empty-bindings",
+    "source": "(let* () 3 42)",
+    "expect": "42"
+  },
+  {
+    "name": "letstar-lexical-parent",
+    "source": "(let ((x 40)) (let* ((y (+ x 2))) y))",
+    "expect": "42"
+  },
+  {
+    "name": "letstar-initializer-side-effects",
+    "source": "(define x 0) (let* ((a (begin (set! x (+ x 1)) x)) (b (begin (set! x (+ x 1)) x))) (list a b x))",
+    "expect": "(1 2 2)"
+  },
+  {
+    "name": "letstar-invalid-binding",
+    "source": "(let* ((x 1 2)) x)",
+    "error": true
+  },
+  {
+    "name": "letstar-missing-body",
+    "source": "(let* ((x 1)))",
+    "error": true
+  },
+  {
+    "name": "letrec-mutual-recursion",
+    "source": "(letrec ((even? (lambda (n) (if (= n 0) #t (odd? (- n 1))))) (odd? (lambda (n) (if (= n 0) #f (even? (- n 1)))))) (even? 20))",
+    "expect": "#t"
+  },
+  {
+    "name": "letrec-local-recursion",
+    "source": "(letrec ((fact (lambda (n) (if (= n 0) 1 (* n (fact (- n 1))))))) (fact 6))",
+    "expect": "720"
+  },
+  {
+    "name": "letrec-multiple-initializers",
+    "source": "(letrec ((x 1) (y 2) (z 3)) (list x y z))",
+    "expect": "(1 2 3)"
+  },
+  {
+    "name": "letrec-empty-bindings",
+    "source": "(letrec () 42)",
+    "expect": "42"
+  },
+  {
+    "name": "letrec-missing-body",
+    "source": "(letrec ((x 1)))",
+    "error": true
+  },
+  {
+    "name": "cond-select-clause",
+    "source": "(cond ((= 2 3) 0) ((= 2 2) 42) (else 99))",
+    "expect": "42"
+  },
+  {
+    "name": "cond-test-only-value",
+    "source": "(cond ((+ 40 2)))",
+    "expect": "42"
+  },
+  {
+    "name": "cond-else-sequence",
+    "source": "(cond (#f 0) (else 1 42))",
+    "expect": "42"
+  },
+  {
+    "name": "cond-arrow",
+    "source": "(cond ((+ 20 1) => (lambda (x) (* x 2))) (else 0))",
+    "expect": "42"
+  },
+  {
+    "name": "cond-arrow-single-evaluation",
+    "source": "(define n 0) (cond ((begin (set! n (+ n 1)) n) => (lambda (x) (+ x n))))",
+    "expect": "2"
+  },
+  {
+    "name": "cond-short-circuit",
+    "source": "(cond (#t 42) (nonexistent 0))",
+    "expect": "42"
+  },
+  {
+    "name": "cond-else-must-be-last",
+    "source": "(cond (else 1) (#t 2))",
+    "error": true
+  },
+  {
+    "name": "cond-arrow-arity",
+    "source": "(cond (#t => (lambda (x) x) 1))",
+    "error": true
+  },
+  {
+    "name": "when-true-sequence",
+    "source": "(when #t 1 42)",
+    "expect": "42"
+  },
+  {
+    "name": "when-false-short-circuit",
+    "source": "(define n 42) (when #f (set! n 0) nonexistent) n",
+    "expect": "42"
+  },
+  {
+    "name": "unless-false-sequence",
+    "source": "(unless #f 1 42)",
+    "expect": "42"
+  },
+  {
+    "name": "unless-true-short-circuit",
+    "source": "(define n 42) (unless 0 (set! n 0) nonexistent) n",
+    "expect": "42"
+  },
+  {
+    "name": "syntax-tail-mutual-recursion",
+    "source": "(letrec ((f (lambda (n) (cond ((= n 0) 42) (else (g (- n 1)))))) (g (lambda (n) (let* ((k (- n 1))) (if (< k 0) 42 (f k)))))) (f 300))",
+    "expect": "42",
+    "max_steps": 60000000
+  },
+  {
+    "name": "and-empty",
+    "source": "(and)",
+    "expect": "#t"
+  },
+  {
+    "name": "and-value",
+    "source": "(and 1 2 42)",
+    "expect": "42"
+  },
+  {
+    "name": "and-short-circuit",
+    "source": "(and #f nonexistent)",
+    "expect": "#f"
+  },
+  {
+    "name": "or-empty",
+    "source": "(or)",
+    "expect": "#f"
+  },
+  {
+    "name": "or-short-circuit",
+    "source": "(or #f 42 nonexistent)",
+    "expect": "42"
+  },
+  {
+    "name": "let-parallel-bindings",
+    "source": "(define x 10) (let ((x 20) (y x)) (+ x y))",
+    "expect": "30"
+  },
+  {
+    "name": "named-let-local-recursion",
+    "source": "(let loop ((n 10) (r 32)) (if (= n 0) r (loop (- n 1) (+ r 1))))",
+    "expect": "42"
+  },
+  {
+    "name": "apply-list",
+    "source": "(apply + '(20 22))",
+    "expect": "42"
+  },
+  {
+    "name": "apply-fixed-prefix",
+    "source": "(apply + 10 10 '(20 2))",
+    "expect": "42"
+  },
+  {
+    "name": "apply-closure",
+    "source": "(apply (lambda (a b) (+ a b)) '(20 22))",
+    "expect": "42"
+  },
+  {
+    "name": "quasiquote-ordinary",
+    "source": "`(list ,(+ 1 2) 4)",
+    "expect": "(list 3 4)"
+  },
+  {
+    "name": "quasiquote-unquote-top",
+    "source": "`,(+ 20 22)",
+    "expect": "42"
+  },
+  {
+    "name": "quasiquote-unquote-dotted-tail",
+    "source": "`(a . ,(+ 40 2))",
+    "expect": "(a . 42)"
+  },
+  {
+    "name": "quasiquote-list-splice",
+    "source": "`(a ,@'(b c) d)",
+    "expect": "(a b c d)"
+  },
+  {
+    "name": "quasiquote-empty-splice",
+    "source": "`(a ,@'() b)",
+    "expect": "(a b)"
+  },
+  {
+    "name": "quasiquote-only-splice",
+    "source": "`(,@'(1 2))",
+    "expect": "(1 2)"
+  },
+  {
+    "name": "quasiquote-nested-level",
+    "source": "`(a `(b ,(+ 1 2) ,,(+ 3 4)) ,(+ 5 6))",
+    "expect": "(a (quasiquote (b (unquote (+ 1 2)) (unquote 7))) 11)"
+  },
+  {
+    "name": "quasiquote-nested-splice",
+    "source": "`(a `(b ,@'(c d)))",
+    "expect": "(a (quasiquote (b (unquote-splicing (quote (c d))))))"
+  },
+  {
+    "name": "quasiquote-shadowed-procedures",
+    "source": "(let ((cons #f) (append #f)) `(1 ,@'(2 3) 4))",
+    "expect": "(1 2 3 4)"
+  },
+  {
+    "name": "quasiquote-unquote-side-effects",
+    "source": "(define n 0) `(,(begin (set! n (+ n 1)) n) ,(begin (set! n (+ n 1)) n))",
+    "expect": "(1 2)"
+  },
+  {
+    "name": "quasiquote-splice-not-list",
+    "source": "`(a ,@42 b)",
+    "error": true
+  },
+  {
+    "name": "quasiquote-splice-as-whole",
+    "source": "`,@'(1 2)",
+    "error": true
+  },
+  {
+    "name": "quasiquote-unquote-arity",
+    "source": "`(unquote 1 2)",
+    "error": true
+  },
+  {
+    "name": "quasiquote-circular-splice",
+    "source": "(let ((x (cons 1 '()))) (set-cdr! x x) `(,@x))",
+    "error": true
+  }
+]

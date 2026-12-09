@@ -1,0 +1,162 @@
+[
+  {
+    "name": "chibi-L2342",
+    "source": "(let ((%chibi-ok-L2342 #t)) (if (let* ((%chibi-z (read (open-input-string \"+1\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 1 (values %chibi-z)) (if (member %chibi-repr (list \"+1\" \"1\")) #t #f))) #t (set! %chibi-ok-L2342 #f)) %chibi-ok-L2342)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2342
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "1",
+      "written representation in (list \"+1\" \"1\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2356",
+    "source": "(let ((%chibi-ok-L2356 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e1.0\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 1 (values %chibi-z)) (if (member %chibi-repr (list \"#e1.0\" \"1\")) #t #f))) #t (set! %chibi-ok-L2356 #f)) %chibi-ok-L2356)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2356
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "1",
+      "written representation in (list \"#e1.0\" \"1\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2358",
+    "source": "(let ((%chibi-ok-L2358 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e-0.\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e-0.\" \"0\")) #t #f))) #t (set! %chibi-ok-L2358 #f)) %chibi-ok-L2358)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2358
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "0",
+      "written representation in (list \"#e-0.\" \"0\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2385",
+    "source": "(let ((%chibi-ok-L2385 #t)) (if (let* ((%chibi-z (read (open-input-string \"0/10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"0/10\" \"0\")) #t #f))) #t (set! %chibi-ok-L2385 #f)) %chibi-ok-L2385)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2385
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "0",
+      "written representation in (list \"0/10\" \"0\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2386",
+    "source": "(let ((%chibi-ok-L2386 #t)) (if (let* ((%chibi-z (read (open-input-string \"#e0/10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 0 (values %chibi-z)) (if (member %chibi-repr (list \"#e0/10\" \"0\")) #t #f))) #t (set! %chibi-ok-L2386 #f)) %chibi-ok-L2386)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2386
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "0",
+      "written representation in (list \"#e0/10\" \"0\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2425",
+    "source": "(let ((%chibi-ok-L2425 #t)) (if (let* ((%chibi-z (read (open-input-string \"#X11\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 17 (values %chibi-z)) (if (member %chibi-repr (list \"#X11\" \"17\")) #t #f))) #t (set! %chibi-ok-L2425 #f)) %chibi-ok-L2425)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2425
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "17",
+      "written representation in (list \"#X11\" \"17\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2427",
+    "source": "(let ((%chibi-ok-L2427 #t)) (if (let* ((%chibi-z (read (open-input-string \"#D11\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 11 (values %chibi-z)) (if (member %chibi-repr (list \"#D11\" \"11\")) #t #f))) #t (set! %chibi-ok-L2427 #f)) %chibi-ok-L2427)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2427
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "11",
+      "written representation in (list \"#D11\" \"11\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2429",
+    "source": "(let ((%chibi-ok-L2429 #t)) (if (let* ((%chibi-z (read (open-input-string \"#O11\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 9 (values %chibi-z)) (if (member %chibi-repr (list \"#O11\" \"9\")) #t #f))) #t (set! %chibi-ok-L2429 #f)) %chibi-ok-L2429)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2429
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "9",
+      "written representation in (list \"#O11\" \"9\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2431",
+    "source": "(let ((%chibi-ok-L2431 #t)) (if (let* ((%chibi-z (read (open-input-string \"#B11\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 3 (values %chibi-z)) (if (member %chibi-repr (list \"#B11\" \"3\")) #t #f))) #t (set! %chibi-ok-L2431 #f)) %chibi-ok-L2431)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2431
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "3",
+      "written representation in (list \"#B11\" \"3\")"
+    ],
+    "setup_lines": []
+  },
+  {
+    "name": "chibi-L2434",
+    "source": "(let ((%chibi-ok-L2434 #t)) (if (let* ((%chibi-z (read (open-input-string \"#xA\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 10 (values %chibi-z)) (if (member %chibi-repr (list \"#xA\" \"10\")) #t #f))) #t (set! %chibi-ok-L2434 #f)) %chibi-ok-L2434)",
+    "expect": "#t",
+    "max_steps": 500000000,
+    "upstream": "chibi/r7rs-tests.scm",
+    "upstream_lines": [
+      2434
+    ],
+    "section": "Numeric syntax",
+    "expected_expressions": [
+      "10",
+      "written representation in (list \"#xA\" \"10\")"
+    ],
+    "setup_lines": []
+  }
+]

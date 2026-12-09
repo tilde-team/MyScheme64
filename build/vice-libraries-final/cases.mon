@@ -1,0 +1,264 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/cases-monitor.log"
+log on
+break exec $cf50
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/000-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/000-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/000-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/001-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/001-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/001-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/002-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/002-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/002-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/003-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/003-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/003-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/004-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/004-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/004-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/005-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/005-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/005-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/006-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/006-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/006-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/007-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/007-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/007-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/008-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/008-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/008-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/009-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/009-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/009-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/010-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/010-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/010-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/011-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/011-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/011-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/012-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/012-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/012-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/013-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/013-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/013-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/014-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/014-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/014-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/015-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/015-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/015-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/016-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/016-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/016-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/017-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/017-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/017-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/018-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/018-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/018-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/019-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/019-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/019-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/020-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/020-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/020-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/021-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/021-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/021-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/022-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/022-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/022-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/023-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/023-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/023-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/024-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/024-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/024-output.prg" 0 $c100 $c7ff
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/initialized.vsf"
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/025-source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0c39 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $bd $7c $20 $7c $0b $ad $bb $7c $d0 $07 $a9 $00 $85 $3f $20 $56 $55 $4c $50 $cf
+r sp=$ff
+g $cf00
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/025-error.prg" 0 $7cbb $7cbb
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/025-output.prg" 0 $c100 $c7ff
+quit

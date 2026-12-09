@@ -1,0 +1,104 @@
+[
+  {
+    "name": "registered-standard-libraries",
+    "source": "(list (cons 'base (cond-expand ((library (scheme base)) #t) (else #f))) (cons 'case-lambda (cond-expand ((library (scheme case-lambda)) #t) (else #f))) (cons 'char (cond-expand ((library (scheme char)) #t) (else #f))) (cons 'complex (cond-expand ((library (scheme complex)) #t) (else #f))) (cons 'cxr (cond-expand ((library (scheme cxr)) #t) (else #f))) (cons 'eval (cond-expand ((library (scheme eval)) #t) (else #f))) (cons 'file (cond-expand ((library (scheme file)) #t) (else #f))) (cons 'inexact (cond-expand ((library (scheme inexact)) #t) (else #f))) (cons 'lazy (cond-expand ((library (scheme lazy)) #t) (else #f))) (cons 'load (cond-expand ((library (scheme load)) #t) (else #f))) (cons 'process-context (cond-expand ((library (scheme process-context)) #t) (else #f))) (cons 'r5rs (cond-expand ((library (scheme r5rs)) #t) (else #f))) (cons 'read (cond-expand ((library (scheme read)) #t) (else #f))) (cons 'repl (cond-expand ((library (scheme repl)) #t) (else #f))) (cons 'time (cond-expand ((library (scheme time)) #t) (else #f))) (cons 'write (cond-expand ((library (scheme write)) #t) (else #f))))",
+    "expect": "((base . #t) (case-lambda . #f) (char . #f) (complex . #f) (cxr . #f) (eval . #t) (file . #f) (inexact . #f) (lazy . #f) (load . #f) (process-context . #f) (r5rs . #f) (read . #t) (repl . #t) (time . #f) (write . #t))"
+  },
+  {
+    "name": "disk-include-top-level",
+    "source": "(include \"INC-EXPR\") included-answer",
+    "expect": "42",
+    "files": {
+      "INC-EXPR": "tests/fixtures/includes/expression.scm"
+    }
+  },
+  {
+    "name": "disk-include-lexical-context",
+    "source": "(let ((lexical-value 40)) (include \"INC-LOCAL\"))",
+    "expect": "42",
+    "files": {
+      "INC-LOCAL": "tests/fixtures/includes/lexical.scm"
+    }
+  },
+  {
+    "name": "disk-include-ci",
+    "source": "(include-ci \"INC-CASE\") mixed",
+    "expect": "42",
+    "files": {
+      "INC-CASE": "tests/fixtures/includes/case.scm"
+    }
+  },
+  {
+    "name": "disk-library-include",
+    "source": "(define-library (disk included) (export disk-answer) (import (scheme base)) (include \"INC-LIB\")) (import (disk included)) (disk-answer)",
+    "expect": "42",
+    "files": {
+      "INC-LIB": "tests/fixtures/includes/library.scm"
+    }
+  },
+  {
+    "name": "disk-library-include-ci",
+    "source": "(define-library (disk folded) (export mixed) (import (scheme base)) (include-ci \"INC-CASE\")) (import (disk folded)) mixed",
+    "expect": "42",
+    "files": {
+      "INC-CASE": "tests/fixtures/includes/case.scm"
+    }
+  },
+  {
+    "name": "disk-library-include-declarations",
+    "source": "(define-library (disk declarations) (include-library-declarations \"INC-DECL\")) (import (disk declarations)) answer",
+    "expect": "42",
+    "files": {
+      "INC-DECL": "tests/fixtures/includes/declarations.scm"
+    }
+  },
+  {
+    "name": "disk-include-file-order",
+    "source": "(include \"INC-FIRST\" \"INC-SECOND\") ordered-value",
+    "expect": "42",
+    "files": {
+      "INC-FIRST": "tests/fixtures/includes/first.scm",
+      "INC-SECOND": "tests/fixtures/includes/second.scm"
+    }
+  },
+  {
+    "name": "disk-include-empty-file",
+    "source": "(include \"INC-EMPTY\") 42",
+    "expect": "42",
+    "files": {
+      "INC-EMPTY": "tests/fixtures/includes/empty.scm"
+    }
+  },
+  {
+    "name": "disk-include-single-byte-file",
+    "source": "(include \"INC-ONE\")",
+    "expect": "4",
+    "files": {
+      "INC-ONE": "tests/fixtures/includes/single.scm"
+    }
+  },
+  {
+    "name": "disk-include-two-byte-file",
+    "source": "(include \"INC-TWO\")",
+    "expect": "42",
+    "files": {
+      "INC-TWO": "tests/fixtures/includes/two.scm"
+    }
+  },
+  {
+    "name": "disk-include-cross-sector-file",
+    "source": "(include \"INC-LONG\")",
+    "expect": "42",
+    "files": {
+      "INC-LONG": "tests/fixtures/includes/cross-sector.scm"
+    }
+  },
+  {
+    "name": "disk-include-literal-nul-in-string",
+    "source": "(let ((s (include \"INC-NULSTR\"))) (and (= (string-length s) 1) (= (char->integer (string-ref s 0)) 0)))",
+    "expect": "#t",
+    "files": {
+      "INC-NULSTR": "tests/fixtures/includes/nul-string.scm"
+    }
+  }
+]

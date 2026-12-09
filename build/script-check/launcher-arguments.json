@@ -1,0 +1,11 @@
+[
+  "-default",
+  "-warp",
+  "-reu",
+  "-reusize",
+  16384,
+  "-initbreak",
+  "ready",
+  "-moncommands",
+  "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\run-vice.mon"
+]

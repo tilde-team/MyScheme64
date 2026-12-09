@@ -1,0 +1,21 @@
+{
+  "passed": 0,
+  "total": 1,
+  "program_sha256": "cbbd495663919b534a6f14a1766b48a0f89106517f8a876e9400b5f663f46446",
+  "suite_sha256": {
+    "tests\\macros.json": "f6ee1acf68390aec08cc6b9e3286fa821eda3026ef9e6fd29af3f3f7f73333a3"
+  },
+  "case_selector": "syntax-rules-self-evaluating-vector-datum",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 2.055,
+  "tests": [
+    {
+      "name": "syntax-rules-self-evaluating-vector-datum",
+      "suite": "macros.json",
+      "passed": false,
+      "actual": "#f",
+      "error": 0,
+      "failure": "error=0; expected '#t', got '#f'"
+    }
+  ]
+}

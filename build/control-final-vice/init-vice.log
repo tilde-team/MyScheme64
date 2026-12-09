@@ -1,0 +1,90 @@
+Opening monitor command playback file: C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\initialize.mon
+ 
+*** VICE Version 3.10 ***
+ 
+This is the condensed log, for the full log use --verbose or --debug.
+ 
+Main: random seed was: 0x6b189f7e
+Main: command line was: C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\x64sc.exe -default -console -warp -sounddev dummy -reu -reusize 16384 -initbreak ready -logfile C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\init-vice.log -moncommands C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\initialize.mon -limitcycles 2000000000
+Main: VICE system file directory: 'C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..'.
+Main: VICE system file search path: 'C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin;C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..'.
+Sysfile: Loading `C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..\C64\kernal-901227-03.bin'.
+C64MEM: Kernal rev #3 ($03) Sum: 50954 ($C70A) SHA1: 1d503e56df85a62fee696e7618dc5b4e781df1bb.
+Sysfile: Loading `C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..\C64\basic-901226-01.bin'.
+Sysfile: Loading `C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..\C64\chargen-901225-01.bin'.
+DriveROM: Error - 2000 ROM image not found. Hardware-level 2000 emulation is not available.
+DriveROM: Error - 4000 ROM image not found. Hardware-level 4000 emulation is not available.
+DriveROM: Error - CMDHD ROM image not found. Hardware-level CMDHD emulation is not available.
+Sysfile: Loading `C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..\DRIVES\dos1541ii-251968-03.bin'.
+VIC-II: Initializing chip model "MOS8565" (63 cycles per line, 312 raster lines).
+Sound: Available sound devices: dx wmm dummy dump fs wav voc iff aiff mp3 flac ogg soundmovie
+Joystick: Initializing DirectInput8:
+Joystick: OK.
+Joystick: Obtaining devices list:
+Joystick: Warning - using minimal default mapping.
+MIDIdrv: init driver
+MIDIdrv: found 0 sources
+MIDIdrv: found 1 destinations
+MIDIdrv: destination #0: Microsoft GS Wavetable Synth
+Keymap: Loading keymap `C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\GTK3VICE-3.10-win64\bin\..\C64\gtk3_sym.vkm'.
+Main CPU: 
+Main CPU: starting at ($FFFC).
+Main CPU: RESET.
+VIC-II: VSP Bug: safe channels are: 36. Emulation of memory corruption is disabled.
+Sound: Opened device `dummy', speed 48000Hz, fragment size 2.67ms, buffer size 32.00ms
+Sound: reSID: MOS8580, filter on, sampling rate 48000Hz - resampling, pass to 21600Hz
+VSync: Sync reset
+Sound: Warning - Sound buffer overflow (cycle based)
+Unit 8: RESET.
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Sound buffer overflow (cycle based)
+Sound: Warning - Buffer overflow warning repeated 25 times, will now be ignored
+Monitor playback command: logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/init-monitor.log"
+Monitor playback command: log on
+Monitor playback command: load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/program-cbbd495663919b53.prg" 0
+Monitor playback command: > $cf00 $78 $d8 $a9 $35 $85 $01 $a2 $ff $9a $20 $db $09 $4c $50 $cf
+Monitor playback command: break exec $cf50
+Monitor playback command: g $cf00
+VSync: Sync reset
+Monitor playback command: save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/init-status.prg" 0 $82d5 $82d5
+Monitor playback command: dump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/initialized.vsf"
+Monitor playback command: quit
+
+Configure Flags:
+--enable-option-checking=fatal --enable-gtk3ui --disable-arch --disable-pdf-docs --enable-catweasel --enable-cpuhistory --enable-ethernet --enable-midi --enable-parsid --with-flac --with-gif --with-lame --with-libcurl --with-libieee1284 --with-mpg123 --with-png --with-portaudio --with-unzip-bin --with-vorbis
+
+Resources with non default values:
+LogFileName="C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\init-vice.log"
+SoundDeviceName="dummy"
+REUsize=16384
+REU=1
+MonitorLogFileName="C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/init-monitor.log"
+MonitorLogEnabled=1
+
+reconstructed commandline options (might be incomplete):
+-default -logfile "C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\init-vice.log" -monlogname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/control-final-vice/init-monitor.log" -monlog -sounddev "dummy" -reu -reusize "16384"
+
+VIC-II: VSP Bug: safe channels are: 01247. Emulation of memory corruption is disabled.
+Closed monitor command playback file: C:\Users\jtrujil1\OneDrive - Arizona State University\devel\Experimental_Stuff\Assembly_code\C64\MyScheme64\build\control-final-vice\initialize.mon

@@ -1,0 +1,1120 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/myscheme.prg' from 0801 to AB87 (A387 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/program-90aec397ac83a0e5.prg' from 0801 to AF63 (A763 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/program-42a734b532fbec0c.prg' from 0801 to B198 (A998 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+TRACE: 2  C:$0b8d  (Trace exec)
+TRACE: 3  C:$21a3  (Trace store)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/program-42a734b532fbec0c.prg' from 0801 to B198 (A998 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+TRACE: 2  C:$0b8d  (Trace exec)
+TRACE: 3  C:$21a3  (Trace store)
+#3 (Trace store 21a3)   60/$03c,  27/$1b
+.C:20a6  8D A3 21    STA $21A3      - A:00 X:3F Y:E6 SP:fb ..-B.IZ.  116760447
+#2 (Trace  exec 0b8d)   61/$03d,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:E0 X:FB Y:E6 SP:fb N.-B.I..  116760503
+#2 (Trace  exec 0b8d)  142/$08e,  24/$18
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  117315978
+#2 (Trace  exec 0b8d)   58/$03a,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  117703839
+#2 (Trace  exec 0b8d)  256/$100,  55/$37
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  118089775
+#2 (Trace  exec 0b8d)  158/$09e,  14/$0e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  118476680
+#2 (Trace  exec 0b8d)   30/$01e,  59/$3b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  118861781
+#2 (Trace  exec 0b8d)   57/$039,  24/$18
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  119256567
+#2 (Trace  exec 0b8d)   96/$060,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  119652177
+#2 (Trace  exec 0b8d)  186/$0ba,  16/$10
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120050926
+#3 (Trace store 21a3)  290/$122,  39/$27
+.C:215c  EE A3 21    INC $21A3      - A:78 X:06 Y:00 SP:f1 ..-B.I.C  120116469
+#2 (Trace  exec 0b8d)  301/$12d,  22/$16
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120451297
+#2 (Trace  exec 0b8d)   69/$045,   2/$02
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120849437
+#2 (Trace  exec 0b8d)  172/$0ac,  37/$25
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  121249081
+#2 (Trace  exec 0b8d)  295/$127,  28/$1c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  121649941
+#2 (Trace  exec 0b8d)  126/$07e,  47/$2f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  122052089
+#2 (Trace  exec 0b8d)  210/$0d2,  28/$1c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  122548762
+#3 (Trace store 21a3)   39/$027,  26/$1a
+.C:215c  EE A3 21    INC $21A3      - A:73 X:00 Y:00 SP:ed ..-B.I.C  122714891
+#2 (Trace  exec 0b8d)  303/$12f,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  123065654
+#2 (Trace  exec 0b8d)   58/$03a,  50/$32
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  123580976
+#2 (Trace  exec 0b8d)  306/$132,  30/$1e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  124107636
+#3 (Trace store 21a3)   51/$033,   3/$03
+.C:215c  EE A3 21    INC $21A3      - A:64 X:00 Y:00 SP:ed ..-B.I.C  124347072
+#2 (Trace  exec 0b8d)  181/$0b5,  35/$23
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  124709102
+#2 (Trace  exec 0b8d)  262/$106,  41/$29
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  125225267
+#2 (Trace  exec 0b8d)  304/$130,   6/$06
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  125719278
+#2 (Trace  exec 0b8d)  223/$0df,  54/$36
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  126126999
+#2 (Trace  exec 0b8d)  197/$0c5,  26/$1a
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  126715013
+#3 (Trace store 21a3)   23/$017,  43/$2b
+.C:215c  EE A3 21    INC $21A3      - A:28 X:02 Y:00 SP:f5 ..-B.I.C  126763036
+#2 (Trace  exec 0b8d)  261/$105,  19/$13
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  127210438
+#2 (Trace  exec 0b8d)   14/$00e,  29/$1d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  127725599
+#2 (Trace  exec 0b8d)  283/$11b,  48/$30
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  128214309
+#2 (Trace  exec 0b8d)   74/$04a,  19/$13
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  128633545
+#3 (Trace store 21a3)  103/$067,  24/$18
+.C:215c  EE A3 21    INC $21A3      - A:73 X:00 Y:00 SP:f1 ..-B.I.C  128792625
+#2 (Trace  exec 0b8d)   26/$01a,  35/$23
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  129200561
+#2 (Trace  exec 0b8d)   31/$01f,  29/$1d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  129633302
+#2 (Trace  exec 0b8d)   30/$01e,   2/$02
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  130065644
+#2 (Trace  exec 0b8d)   85/$055,   9/$09
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  130580172
+#3 (Trace store 21a3)   83/$053,  10/$0a
+.C:215c  EE A3 21    INC $21A3      - A:61 X:00 Y:00 SP:ef ..-B.I.C  130756951
+#2 (Trace  exec 0b8d)  121/$079,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  131152475
+#2 (Trace  exec 0b8d)  182/$0b6,  27/$1b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  131588757
+#2 (Trace  exec 0b8d)  276/$114,  15/$0f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  132027099
+#2 (Trace  exec 0b8d)  246/$0f6,  38/$26
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  132536288
+#3 (Trace store 21a3)   44/$02c,  51/$33
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:ef ..-B.I.C  132779103
+#2 (Trace  exec 0b8d)    8/$008,  10/$0a
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  133366474
+#2 (Trace  exec 0b8d)   52/$034,  50/$32
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  133841030
+#3 (Trace store 21a3)  172/$0ac,  29/$1d
+.C:215c  EE A3 21    INC $21A3      - A:73 X:0C Y:00 SP:eb ..-B.I.C  134123753
+#2 (Trace  exec 0b8d)  280/$118,  50/$32
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  134956130
+#2 (Trace  exec 0b8d)  151/$097,  40/$28
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  135400081
+#3 (Trace store 21a3)   93/$05d,  43/$2b
+.C:215c  EE A3 21    INC $21A3      - A:65 X:02 Y:00 SP:f3 ..-B.I.C  135416086
+#2 (Trace  exec 0b8d)   75/$04b,   0/$00
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  135925965
+#2 (Trace  exec 0b8d)  178/$0b2,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  136463171
+#3 (Trace store 21a3)   56/$038,  15/$0f
+.C:215c  EE A3 21    INC $21A3      - A:6C X:02 Y:00 SP:e9 ..-B.I.C  136652055
+#2 (Trace  exec 0b8d)  108/$06c,  31/$1f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  137362963
+#3 (Trace store 21a3)  163/$0a3,  10/$0a
+.C:215c  EE A3 21    INC $21A3      - A:20 X:0A Y:00 SP:ed ..-B.I.C  137621935
+#2 (Trace  exec 0b8d)  172/$0ac,   3/$03
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  138054927
+#2 (Trace  exec 0b8d)  119/$077,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  138641301
+#3 (Trace store 21a3)   76/$04c,  15/$0f
+.C:215c  EE A3 21    INC $21A3      - A:65 X:0E Y:00 SP:f1 ..-B.I.C  138815475
+#2 (Trace  exec 0b8d)  107/$06b,   9/$09
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  139249854
+#2 (Trace  exec 0b8d)  177/$0b1,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  139745660
+#2 (Trace  exec 0b8d)  299/$12b,  15/$0f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  140244756
+#2 (Trace  exec 0b8d)   23/$017,  52/$34
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  140738461
+#3 (Trace store 21a3)   59/$03b,   6/$06
+.C:215c  EE A3 21    INC $21A3      - A:69 X:02 Y:00 SP:f5 ..-B.I.C  140740683
+#2 (Trace  exec 0b8d)    6/$006,  55/$37
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  141248449
+#3 (Trace store 21a3)  128/$080,   9/$09
+.C:215c  EE A3 21    INC $21A3      - A:20 X:0C Y:00 SP:eb ..-B.I.C  141629553
+#2 (Trace  exec 0b8d)  306/$132,  37/$25
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  142250131
+#3 (Trace store 21a3)  174/$0ae,  52/$34
+.C:215c  EE A3 21    INC $21A3      - A:74 X:01 Y:00 SP:eb ..-B.I.C  142536670
+#2 (Trace  exec 0b8d)  244/$0f4,  23/$17
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  143248667
+#2 (Trace  exec 0b8d)  311/$137,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  143763926
+#3 (Trace store 21a3)  282/$11a,  26/$1a
+.C:215c  EE A3 21    INC $21A3      - A:6F X:07 Y:00 SP:f3 ..-B.I.C  143781776
+#2 (Trace  exec 0b8d)  165/$0a5,  14/$0e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  144285449
+#2 (Trace  exec 0b8d)  159/$09f,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  145032042
+#3 (Trace store 21a3)   90/$05a,  49/$31
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:f3 ..-B.I.C  145047343
+#2 (Trace  exec 0b8d)  192/$0c0,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  145957916
+#3 (Trace store 21a3)   50/$032,  11/$0b
+.C:215c  EE A3 21    INC $21A3      - A:20 X:04 Y:00 SP:f3 ..-B.I.C  146007929
+#2 (Trace  exec 0b8d)  294/$126,  17/$11
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  146809547
+#3 (Trace store 21a3)  304/$130,  54/$36
+.C:215c  EE A3 21    INC $21A3      - A:78 X:0A Y:00 SP:ed ..-B.I.C  146908494
+#2 (Trace  exec 0b8d)  239/$0ef,  11/$0b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  147729908
+#3 (Trace store 21a3)  141/$08d,  48/$30
+.C:215c  EE A3 21    INC $21A3      - A:20 X:0C Y:00 SP:eb ..-B.I.C  147841707
+#3 (Trace store 21a3)  144/$090,  32/$20
+.C:215c  EE A3 21    INC $21A3      - A:29 X:10 Y:00 SP:e9 ..-B.I.C  148470872
+#2 (Trace  exec 0b8d)  119/$077,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  148960701
+#2 (Trace  exec 0b8d)  130/$082,  19/$13
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  149590369
+#3 (Trace store 21a3)  231/$0e7,  18/$12
+.C:215c  EE A3 21    INC $21A3      - A:61 X:00 Y:00 SP:eb ..-B.I.C  149714667
+#3 (Trace store 21a3)  208/$0d0,   2/$02
+.C:215c  EE A3 21    INC $21A3      - A:29 X:14 Y:00 SP:e5 ..-B.I.C  150224258
+#2 (Trace  exec 0b8d)   46/$02e,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  150685814
+#3 (Trace store 21a3)   88/$058,  28/$1c
+.C:215c  EE A3 21    INC $21A3      - A:66 X:00 Y:00 SP:e7 ..-B.I.C  151199524
+#2 (Trace  exec 0b8d)   61/$03d,  22/$16
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  151807153
+#3 (Trace store 21a3)   78/$04e,  60/$3c
+.C:215c  EE A3 21    INC $21A3      - A:6C X:00 Y:00 SP:eb ..-B.I.C  152162070
+#2 (Trace  exec 0b8d)   42/$02a,   4/$04
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  152906674
+#3 (Trace store 21a3)   24/$018,  42/$2a
+.C:215c  EE A3 21    INC $21A3      - A:6F X:0E Y:00 SP:eb ..-B.I.C  153043170
+#3 (Trace store 21a3)  273/$111,  47/$2f
+.C:215c  EE A3 21    INC $21A3      - A:70 X:02 Y:00 SP:e7 ..-B.I.C  153628886
+#2 (Trace  exec 0b8d)  269/$10d,  62/$3e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  154080737
+#3 (Trace store 21a3)  181/$0b5,  10/$0a
+.C:215c  EE A3 21    INC $21A3      - A:29 X:0E Y:00 SP:eb ..-B.I.C  154546885
+#2 (Trace  exec 0b8d)   33/$021,  49/$31
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  155009344
+#3 (Trace store 21a3)   65/$041,  17/$11
+.C:215c  EE A3 21    INC $21A3      - A:65 X:02 Y:00 SP:e9 ..-B.I.C  155463416
+#2 (Trace  exec 0b8d)  111/$06f,  11/$0b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  155957708
+#2 (Trace  exec 0b8d)  205/$0cd,  13/$0d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  156494344
+#2 (Trace  exec 0b8d)  232/$0e8,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  157026801
+#3 (Trace store 21a3)  144/$090,  24/$18
+.C:215c  EE A3 21    INC $21A3      - A:69 X:09 Y:00 SP:f3 ..-B.I.C  157119504
+#2 (Trace  exec 0b8d)  286/$11e,  21/$15
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  157639503
+#2 (Trace  exec 0b8d)  207/$0cf,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  158243877
+#3 (Trace store 21a3)  109/$06d,  61/$3d
+.C:215c  EE A3 21    INC $21A3      - A:75 X:0C Y:00 SP:f1 ..-B.I.C  158355664
+#2 (Trace  exec 0b8d)  279/$117,  28/$1c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  158818429
+#2 (Trace  exec 0b8d)   36/$024,  16/$10
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  159353476
+#2 (Trace  exec 0b8d)  165/$0a5,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  160049567
+#3 (Trace store 21a3)   72/$048,  15/$0f
+.C:215c  EE A3 21    INC $21A3      - A:69 X:03 Y:00 SP:f5 ..-B.I.C  160083015
+#2 (Trace  exec 0b8d)  207/$0cf,  30/$1e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  160759839
+#2 (Trace  exec 0b8d)  238/$0ee,  27/$1b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  161469405
+#2 (Trace  exec 0b8d)  193/$0c1,  60/$3c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  162252843
+#2 (Trace  exec 0b8d)  282/$11a,  22/$16
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  162789124
+#3 (Trace store 21a3)  229/$0e5,  38/$26
+.C:215c  EE A3 21    INC $21A3      - A:29 X:08 Y:00 SP:f1 ..-B.I.C  163100297
+#2 (Trace  exec 0b8d)  227/$0e3,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  163552226
+#2 (Trace  exec 0b8d)   23/$017,  26/$1a
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  164089763
+#2 (Trace  exec 0b8d)  174/$0ae,   7/$07
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  164610313
+#2 (Trace  exec 0b8d)   35/$023,  37/$25
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  165191266
+#2 (Trace  exec 0b8d)  116/$074,  53/$35
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  165432257
+#3 (Trace store 21a3)  122/$07a,  48/$30
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0D Y:00 SP:f7 ..-B.I.C  165432630
+#2 (Trace  exec 0b8d)   84/$054,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  165921645
+#3 (Trace store 21a3)  309/$135,  36/$24
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0C Y:00 SP:eb ..-B.I.C  166191327
+#2 (Trace  exec 0b8d)   38/$026,  48/$30
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  166763946
+#3 (Trace store 21a3)  216/$0d8,  47/$2f
+.C:215c  EE A3 21    INC $21A3      - A:32 X:01 Y:00 SP:ed ..-B.I.C  166971719
+#2 (Trace  exec 0b8d)  217/$0d9,  35/$23
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  167777666
+#3 (Trace store 21a3)   19/$013,  41/$29
+.C:215c  EE A3 21    INC $21A3      - A:65 X:01 Y:00 SP:e9 ..-B.I.C  168079694
+#2 (Trace  exec 0b8d)   70/$046,   7/$07
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  168574273
+#2 (Trace  exec 0b8d)   38/$026,  51/$33
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  169181637
+#2 (Trace  exec 0b8d)  109/$06d,  22/$16
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  169775761
+#3 (Trace store 21a3)   92/$05c,  59/$3b
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0A Y:00 SP:ed ..-B.I.C  169931975
+#2 (Trace  exec 0b8d)  178/$0b2,  44/$2c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  170232218
+#2 (Trace  exec 0b8d)   61/$03d,  39/$27
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  170617962
+#3 (Trace store 21a3)   88/$058,  28/$1c
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:f5 ..-B.I.C  170619652
+#2 (Trace  exec 0b8d)   21/$015,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  171421319
+#2 (Trace  exec 0b8d)    7/$007,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  171636653
+#3 (Trace store 21a3)   76/$04c,  18/$12
+.C:215c  EE A3 21    INC $21A3      - A:29 X:04 Y:00 SP:f5 ..-B.I.C  171680310
+#2 (Trace  exec 0b8d)  103/$067,   1/$01
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  171839242
+#3 (Trace store 21a3)  129/$081,   6/$06
+.C:215c  EE A3 21    INC $21A3      - A:65 X:04 Y:00 SP:ed ..-B.I.C  172332285
+#2 (Trace  exec 0b8d)   73/$049,  37/$25
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  172898812
+#2 (Trace  exec 0b8d)   37/$025,  25/$19
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  173328964
+#3 (Trace store 21a3)   16/$010,  14/$0e
+.C:215c  EE A3 21    INC $21A3      - A:72 X:02 Y:00 SP:ed ..-B.I.C  173425910
+#2 (Trace  exec 0b8d)  213/$0d5,  28/$1c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  174185263
+#3 (Trace store 21a3)  140/$08c,  37/$25
+.C:215c  EE A3 21    INC $21A3      - A:73 X:0A Y:00 SP:ed ..-B.I.C  174416545
+#2 (Trace  exec 0b8d)  201/$0c9,  62/$3e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  175324589
+#3 (Trace store 21a3)  157/$09d,   1/$01
+.C:215c  EE A3 21    INC $21A3      - A:73 X:05 Y:00 SP:f3 ..-B.I.C  175400380
+#2 (Trace  exec 0b8d)  112/$070,   2/$02
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  175928258
+#2 (Trace  exec 0b8d)    4/$004,  49/$31
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  176511181
+#2 (Trace  exec 0b8d)  115/$073,   1/$01
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  177225742
+#3 (Trace store 21a3)  165/$0a5,  12/$0c
+.C:215c  EE A3 21    INC $21A3      - A:28 X:08 Y:00 SP:ef ..-B.I.C  177425463
+#2 (Trace  exec 0b8d)  227/$0e3,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  177920762
+#3 (Trace store 21a3)   12/$00c,  13/$0d
+.C:215c  EE A3 21    INC $21A3      - A:67 X:04 Y:00 SP:e7 ..-B.I.C  178496905
+#2 (Trace  exec 0b8d)  204/$0cc,   2/$02
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  179295230
+#3 (Trace store 21a3)  132/$084,  37/$25
+.C:215c  EE A3 21    INC $21A3      - A:79 X:01 Y:00 SP:f5 ..-B.I.C  179310385
+#2 (Trace  exec 0b8d)   31/$01f,  38/$26
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  179933015
+#2 (Trace  exec 0b8d)  300/$12c,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  180441381
+#2 (Trace  exec 0b8d)  182/$0b6,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  180964659
+#3 (Trace store 21a3)   18/$012,  39/$27
+.C:215c  EE A3 21    INC $21A3      - A:78 X:0E Y:00 SP:e9 ..-B.I.C  181288461
+#3 (Trace store 21a3)  233/$0e9,  54/$36
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0A Y:00 SP:ed ..-B.I.C  181891701
+#3 (Trace store 21a3)  302/$12e,  14/$0e
+.C:215c  EE A3 21    INC $21A3      - A:29 X:1A Y:00 SP:df ..-B.I.C  182485688
+#3 (Trace store 21a3)  239/$0ef,  36/$24
+.C:215c  EE A3 21    INC $21A3      - A:76 X:1E Y:00 SP:d9 ..-B.I.C  183032109
+#2 (Trace  exec 0b8d)  234/$0ea,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  183660786
+#3 (Trace store 21a3)  153/$099,   3/$03
+.C:215c  EE A3 21    INC $21A3      - A:62 X:0E Y:00 SP:e9 ..-B.I.C  184088082
+#2 (Trace  exec 0b8d)  104/$068,  57/$39
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  184556793
+#3 (Trace store 21a3)  268/$10c,  60/$3c
+.C:215c  EE A3 21    INC $21A3      - A:69 X:00 Y:00 SP:eb ..-B.I.C  185137152
+#3 (Trace store 21a3)   49/$031,  24/$18
+.C:215c  EE A3 21    INC $21A3      - A:70 X:0A Y:00 SP:ed ..-B.I.C  185712999
+#3 (Trace store 21a3)   47/$02f,  18/$12
+.C:215c  EE A3 21    INC $21A3      - A:75 X:00 Y:00 SP:e7 ..-B.I.C  186302547
+#3 (Trace store 21a3)  288/$120,  52/$34
+.C:215c  EE A3 21    INC $21A3      - A:66 X:00 Y:00 SP:eb ..-B.I.C  186887788
+#3 (Trace store 21a3)  196/$0c4,   7/$07
+.C:215c  EE A3 21    INC $21A3      - A:6E X:00 Y:00 SP:e9 ..-B.I.C  187491283
+#3 (Trace store 21a3)   54/$036,  56/$38
+.C:215c  EE A3 21    INC $21A3      - A:65 X:0A Y:00 SP:ed ..-B.I.C  188111378
+#3 (Trace store 21a3)   33/$021,  62/$3e
+.C:215c  EE A3 21    INC $21A3      - A:61 X:00 Y:00 SP:ef ..-B.I.C  188699741
+#3 (Trace store 21a3)   12/$00c,  45/$2d
+.C:215c  EE A3 21    INC $21A3      - A:6C X:02 Y:00 SP:ef ..-B.I.C  189288081
+#3 (Trace store 21a3)   21/$015,  23/$17
+.C:215c  EE A3 21    INC $21A3      - A:28 X:06 Y:00 SP:f1 ..-B.I.C  189838994
+#3 (Trace store 21a3)  221/$0dd,  47/$2f
+.C:215c  EE A3 21    INC $21A3      - A:72 X:01 Y:00 SP:df ..-B.I.C  190343018
+#3 (Trace store 21a3)  148/$094,  21/$15
+.C:215c  EE A3 21    INC $21A3      - A:64 X:08 Y:00 SP:e5 ..-B.I.C  190888761
+#3 (Trace store 21a3)  288/$120,  17/$11
+.C:215c  EE A3 21    INC $21A3      - A:65 X:04 Y:00 SP:e5 ..-B.I.C  191428289
+#3 (Trace store 21a3)  201/$0c9,  44/$2c
+.C:215c  EE A3 21    INC $21A3      - A:65 X:1A Y:00 SP:dd ..-B.I.C  192032171
+#3 (Trace store 21a3)   85/$055,  58/$3a
+.C:215c  EE A3 21    INC $21A3      - A:63 X:06 Y:00 SP:e5 ..-B.I.C  192555589
+#3 (Trace store 21a3)  259/$103,  59/$3b
+.C:215c  EE A3 21    INC $21A3      - A:20 X:0A Y:00 SP:ed ..-B.I.C  193195544
+#3 (Trace store 21a3)   76/$04c,  31/$1f
+.C:215c  EE A3 21    INC $21A3      - A:2D X:05 Y:00 SP:e3 ..-B.I.C  193793323
+#2 (Trace  exec 0b8d)  300/$12c,  24/$18
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  194456076
+#2 (Trace  exec 0b8d)  189/$0bd,  18/$12
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  194999445
+#2 (Trace  exec 0b8d)   25/$019,  49/$31
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  195539512
+#3 (Trace store 21a3)   82/$052,  60/$3c
+.C:215c  EE A3 21    INC $21A3      - A:79 X:02 Y:00 SP:f1 ..-B.I.C  195680706
+#2 (Trace  exec 0b8d)   79/$04f,  32/$20
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  196132577
+#2 (Trace  exec 0b8d)  142/$08e,  14/$0e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  196726208
+#2 (Trace  exec 0b8d)  167/$0a7,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  197297829
+#2 (Trace  exec 0b8d)  197/$0c5,  35/$23
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  197869742
+#3 (Trace store 21a3)   72/$048,  46/$2e
+.C:215c  EE A3 21    INC $21A3      - A:28 X:02 Y:00 SP:f5 ..-B.I.C  197999470
+#3 (Trace store 21a3)  285/$11d,  52/$34
+.C:215c  EE A3 21    INC $21A3      - A:64 X:00 Y:00 SP:e1 ..-B.I.C  198602575
+#3 (Trace store 21a3)  259/$103,  56/$38
+.C:215c  EE A3 21    INC $21A3      - A:28 X:08 Y:00 SP:ef ..-B.I.C  199190621
+#2 (Trace  exec 0b8d)  286/$11e,  29/$1d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  199664039
+#3 (Trace store 21a3)   56/$038,  31/$1f
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0C Y:00 SP:eb ..-B.I.C  200278543
+#3 (Trace store 21a3)  161/$0a1,  30/$1e
+.C:215c  EE A3 21    INC $21A3      - A:29 X:1A Y:00 SP:df ..-B.I.C  200855181
+#2 (Trace  exec 0b8d)   39/$027,  14/$0e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  201358535
+#3 (Trace store 21a3)   73/$049,  11/$0b
+.C:215c  EE A3 21    INC $21A3      - A:6F X:01 Y:00 SP:e9 ..-B.I.C  201891386
+#2 (Trace  exec 0b8d)  111/$06f,  36/$24
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  202581765
+#3 (Trace store 21a3)   88/$058,  18/$12
+.C:215c  EE A3 21    INC $21A3      - A:28 X:0E Y:00 SP:e9 ..-B.I.C  202973418
+#2 (Trace  exec 0b8d)  103/$067,  39/$27
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  203721312
+#3 (Trace store 21a3)   38/$026,  10/$0a
+.C:215c  EE A3 21    INC $21A3      - A:77 X:0A Y:00 SP:ed ..-B.I.C  204031684
+#2 (Trace  exec 0b8d)  239/$0ef,  45/$2d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  204830622
+#2 (Trace  exec 0b8d)  269/$10d,  55/$37
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  205481170
+#3 (Trace store 21a3)  230/$0e6,   1/$01
+.C:215c  EE A3 21    INC $21A3      - A:65 X:05 Y:00 SP:f3 ..-B.I.C  205498315
+#3 (Trace store 21a3)   85/$055,   5/$05
+.C:215c  EE A3 21    INC $21A3      - A:6F X:01 Y:00 SP:eb ..-B.I.C  206059208
+#2 (Trace  exec 0b8d)  109/$06d,  37/$25
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  206591464
+#3 (Trace store 21a3)  195/$0c3,   7/$07
+.C:215c  EE A3 21    INC $21A3      - A:73 X:02 Y:00 SP:eb ..-B.I.C  207088252
+#3 (Trace store 21a3)  228/$0e4,   9/$09
+.C:215c  EE A3 21    INC $21A3      - A:20 X:12 Y:00 SP:e5 ..-B.I.C  207719325
+#3 (Trace store 21a3)  147/$093,   9/$09
+.C:215c  EE A3 21    INC $21A3      - A:6F X:01 Y:00 SP:ed ..-B.I.C  208323558
+#2 (Trace  exec 0b8d)  242/$0f2,  30/$1e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  208978212
+#3 (Trace store 21a3)   69/$045,  10/$0a
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:e9 ..-B.I.C  209360413
+#3 (Trace store 21a3)  155/$09b,   0/$00
+.C:215c  EE A3 21    INC $21A3      - A:29 X:0C Y:00 SP:ed ..-B.I.C  209955501
+#3 (Trace store 21a3)   73/$049,  36/$24
+.C:215c  EE A3 21    INC $21A3      - A:73 X:02 Y:00 SP:e3 ..-B.I.C  210540051
+#2 (Trace  exec 0b8d)  239/$0ef,   5/$05
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  211159814
+#3 (Trace store 21a3)  132/$084,  29/$1d
+.C:215c  EE A3 21    INC $21A3      - A:6C X:06 Y:00 SP:ef ..-B.I.C  211605185
+#3 (Trace store 21a3)   97/$061,  48/$30
+.C:215c  EE A3 21    INC $21A3      - A:66 X:00 Y:00 SP:e5 ..-B.I.C  212212335
+#3 (Trace store 21a3)  274/$112,  61/$3d
+.C:215c  EE A3 21    INC $21A3      - A:74 X:02 Y:00 SP:e3 ..-B.I.C  212773867
+#3 (Trace store 21a3)  150/$096,  50/$32
+.C:215c  EE A3 21    INC $21A3      - A:6C X:1E Y:00 SP:d9 ..-B.I.C  213355724
+#2 (Trace  exec 0b8d)  260/$104,  39/$27
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  213952323
+#3 (Trace store 21a3)  233/$0e9,  37/$25
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:f1 ..-B.I.C  214442020
+#3 (Trace store 21a3)  166/$0a6,   6/$06
+.C:215c  EE A3 21    INC $21A3      - A:65 X:00 Y:00 SP:ed ..-B.I.C  215086416
+#3 (Trace store 21a3)    2/$002,  53/$35
+.C:215c  EE A3 21    INC $21A3      - A:25 X:16 Y:00 SP:e1 ..-B.I.C  215626499
+#3 (Trace store 21a3)   66/$042,   4/$04
+.C:215c  EE A3 21    INC $21A3      - A:6D X:03 Y:00 SP:e3 ..-B.I.C  216259474
+#2 (Trace  exec 0b8d)  118/$076,  33/$21
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  217186611
+#2 (Trace  exec 0b8d)  296/$128,  62/$3e
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  218141342
+#3 (Trace store 21a3)  196/$0c4,  27/$1b
+.C:215c  EE A3 21    INC $21A3      - A:62 X:0E Y:00 SP:f1 ..-B.I.C  218233287
+#2 (Trace  exec 0b8d)  257/$101,  44/$2c
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  218846483
+#2 (Trace  exec 0b8d)  244/$0f4,  23/$17
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  219415667
+#2 (Trace  exec 0b8d)  299/$12b,  35/$23
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  219989168
+#3 (Trace store 21a3)    5/$005,   1/$01
+.C:215c  EE A3 21    INC $21A3      - A:23 X:06 Y:00 SP:f1 ..-B.I.C  220147516
+#3 (Trace store 21a3)  199/$0c7,  13/$0d
+.C:215c  EE A3 21    INC $21A3      - A:6C X:16 Y:00 SP:e1 ..-B.I.C  220828054
+#2 (Trace  exec 0b8d)   45/$02d,   3/$03
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  221801142
+#3 (Trace store 21a3)   93/$05d,  34/$22
+.C:215c  EE A3 21    INC $21A3      - A:65 X:04 Y:00 SP:f5 ..-B.I.C  221804197
+#3 (Trace store 21a3)  193/$0c1,  44/$2c
+.C:215c  EE A3 21    INC $21A3      - A:25 X:0C Y:00 SP:eb ..-B.I.C  222360875
+#2 (Trace  exec 0b8d)   58/$03a,  34/$22
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  222883072
+#3 (Trace store 21a3)  233/$0e9,   1/$01
+.C:215c  EE A3 21    INC $21A3      - A:72 X:04 Y:00 SP:ed ..-B.I.C  223326496
+#2 (Trace  exec 0b8d)  212/$0d4,  19/$13
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  223875559
+#3 (Trace store 21a3)  125/$07d,  55/$37
+.C:215c  EE A3 21    INC $21A3      - A:6F X:00 Y:00 SP:e7 ..-B.I.C  224361514
+#2 (Trace  exec 0b8d)  278/$116,  21/$15
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  225000111
+#3 (Trace store 21a3)  188/$0bc,  43/$2b
+.C:215c  EE A3 21    INC $21A3      - A:61 X:01 Y:00 SP:ed ..-B.I.C  225387583
+#3 (Trace store 21a3)  121/$079,  28/$1c
+.C:215c  EE A3 21    INC $21A3      - A:27 X:14 Y:00 SP:e3 ..-B.I.C  225973027
+#3 (Trace store 21a3)  229/$0e5,  23/$17
+.C:215c  EE A3 21    INC $21A3      - A:21 X:02 Y:00 SP:db ..-B.I.C  226549850
+#3 (Trace store 21a3)  110/$06e,  38/$26
+.C:215c  EE A3 21    INC $21A3      - A:69 X:08 Y:00 SP:eb ..-B.I.C  227033768
+#3 (Trace store 21a3)  262/$106,  61/$3d
+.C:215c  EE A3 21    INC $21A3      - A:20 X:07 Y:00 SP:df ..-B.I.C  227652703
+#2 (Trace  exec 0b8d)  267/$10b,  34/$22
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  228576823
+#3 (Trace store 21a3)  180/$0b4,  15/$0f
+.C:215c  EE A3 21    INC $21A3      - A:28 X:02 Y:00 SP:f5 ..-B.I.C  228590979
+#3 (Trace store 21a3)  111/$06f,  36/$24
+.C:215c  EE A3 21    INC $21A3      - A:64 X:00 Y:00 SP:e9 ..-B.I.C  229195989
+#3 (Trace store 21a3)   82/$052,  18/$12
+.C:215c  EE A3 21    INC $21A3      - A:73 X:01 Y:00 SP:e7 ..-B.I.C  229764168
+#3 (Trace store 21a3)  277/$115,  35/$23
+.C:215c  EE A3 21    INC $21A3      - A:72 X:1C Y:00 SP:db ..-B.I.C  230307182
+#3 (Trace store 21a3)  194/$0c2,  34/$22
+.C:215c  EE A3 21    INC $21A3      - A:79 X:06 Y:00 SP:e9 ..-B.I.C  230930944
+#2 (Trace  exec 0b8d)  161/$0a1,   3/$03
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  231538170
+#3 (Trace store 21a3)   83/$053,  58/$3a
+.C:215c  EE A3 21    INC $21A3      - A:69 X:17 Y:00 SP:e9 ..-B.I.C  231847807
+#2 (Trace  exec 0b8d)  308/$134,  32/$20
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  232490948
+#3 (Trace store 21a3)  161/$0a1,  52/$34
+.C:215c  EE A3 21    INC $21A3      - A:74 X:01 Y:00 SP:f1 ..-B.I.C  232855171
+#2 (Trace  exec 0b8d)  237/$0ed,  20/$14
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  233469263
+#3 (Trace store 21a3)  175/$0af,  19/$13
+.C:215c  EE A3 21    INC $21A3      - A:63 X:0A Y:00 SP:f1 ..-B.I.C  233819164
+#3 (Trace store 21a3)  199/$0c7,   9/$09
+.C:215c  EE A3 21    INC $21A3      - A:6F X:01 Y:00 SP:f1 ..-B.I.C  234174474
+#3 (Trace store 21a3)  241/$0f1,  45/$2d
+.C:215c  EE A3 21    INC $21A3      - A:76 X:01 Y:00 SP:f1 ..-B.I.C  234511308
+#3 (Trace store 21a3)   69/$045,  47/$2f
+.C:215c  EE A3 21    INC $21A3      - A:72 X:0C Y:00 SP:f1 ..-B.I.C  234834626
+#3 (Trace store 21a3)  245/$0f5,  31/$1f
+.C:215c  EE A3 21    INC $21A3      - A:2D X:03 Y:00 SP:f1 ..-B.I.C  235219162
+#3 (Trace store 21a3)  268/$10c,  32/$20
+.C:215c  EE A3 21    INC $21A3      - A:72 X:0D Y:00 SP:f1 ..-B.I.C  235574420
+#3 (Trace store 21a3)  157/$09d,  61/$3d
+.C:215c  EE A3 21    INC $21A3      - A:2D X:03 Y:00 SP:f1 ..-B.I.C  235940920
+#3 (Trace store 21a3)  305/$131,  29/$1d
+.C:215c  EE A3 21    INC $21A3      - A:21 X:09 Y:00 SP:f1 ..-B.I.C  236264708
+#3 (Trace store 21a3)  281/$119,  60/$3c
+.C:215c  EE A3 21    INC $21A3      - A:20 X:06 Y:00 SP:f1 ..-B.I.C  236617035
+#2 (Trace  exec 0b8d)  157/$09d,  15/$0f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  237395418
+#3 (Trace store 21a3)   98/$062,  48/$30
+.C:215c  EE A3 21    INC $21A3      - A:73 X:02 Y:00 SP:f3 ..-B.I.C  237411390
+#2 (Trace  exec 0b8d)  167/$0a7,  40/$28
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  238044721
+#2 (Trace  exec 0b8d)  258/$102,  29/$1d
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  238777715
+#3 (Trace store 21a3)  274/$112,  62/$3e
+.C:215c  EE A3 21    INC $21A3      - A:72 X:00 Y:00 SP:f3 ..-B.I.C  238837724
+#3 (Trace store 21a3)  165/$0a5,  52/$34
+.C:215c  EE A3 21    INC $21A3      - A:65 X:08 Y:00 SP:ef ..-B.I.C  239282935
+#3 (Trace store 21a3)    3/$003,  22/$16
+.C:215c  EE A3 21    INC $21A3      - A:61 X:09 Y:00 SP:ef ..-B.I.C  239823067
+#3 (Trace store 21a3)  154/$09a,  28/$1c
+.C:215c  EE A3 21    INC $21A3      - A:6C X:01 Y:00 SP:ef ..-B.I.C  240323986
+#3 (Trace store 21a3)  159/$09f,  39/$27
+.C:215c  EE A3 21    INC $21A3      - A:72 X:05 Y:00 SP:ef ..-B.I.C  240678120
+#2 (Trace  exec 0b8d)  238/$0ee,  27/$1b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  241312077
+#2 (Trace  exec 0b8d)  134/$086,  47/$2f
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  241934537
+#2 (Trace  exec 0b8d)  166/$0a6,  27/$1b
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  242467245
+#3 (Trace store 21a3)  136/$088,   7/$07
+.C:215c  EE A3 21    INC $21A3      - A:69 X:07 Y:00 SP:ed N.-B.I.C  242543959
+#3 (Trace store 21a3)  199/$0c7,  60/$3c
+.C:215c  EE A3 21    INC $21A3      - A:61 X:05 Y:00 SP:e3 N.-B.I.C  243078693
+#3 (Trace store 21a3)   79/$04f,  41/$29
+.C:215c  EE A3 21    INC $21A3      - A:72 X:03 Y:00 SP:d9 N.-B.I.C  243582170
+#2 (Trace  exec 0b8d)   73/$049,  51/$33
+.C:0b8d  20 4D 4A    JSR $4A4D      - A:00 X:0D Y:00 SP:fb ..-B.IZC  244525290
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-tests/program-45197b6c6ae40007.prg' from 0801 to B42F (AC2F bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+TRACE: 2  C:$0b8d  (Trace exec)
+TRACE: 3  C:$21a4  (Trace store)
+#3 (Trace store 21a4)  124/$07c,  61/$3d
+.C:20a7  8D A4 21    STA $21A4      - A:00 X:47 Y:6D SP:fb ..-B.IZ.  100744873
+#2 (Trace  exec 0b8d)  125/$07d,  54/$36
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:E0 X:FB Y:6D SP:fb N.-B.I..  100744929
+#2 (Trace  exec 0b8d)   81/$051,  61/$3d
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  101174596
+#2 (Trace  exec 0b8d)   81/$051,  37/$25
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  101489068
+#2 (Trace  exec 0b8d)   30/$01e,   7/$07
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  101800321
+#2 (Trace  exec 0b8d)  308/$134,   9/$09
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  102112677
+#2 (Trace  exec 0b8d)  247/$0f7,  56/$38
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  102423377
+#2 (Trace  exec 0b8d)  311/$137,  20/$14
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  102741869
+#2 (Trace  exec 0b8d)   89/$059,   9/$09
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  103062024
+#2 (Trace  exec 0b8d)  240/$0f0,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  103386028
+#3 (Trace store 21a4)   88/$058,  15/$0f
+.C:215d  EE A4 21    INC $21A4      - A:78 X:06 Y:00 SP:f1 ..-B.I.C  103455087
+#2 (Trace  exec 0b8d)  111/$06f,  37/$25
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  103712086
+#2 (Trace  exec 0b8d)  261/$105,  41/$29
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  104036036
+#2 (Trace  exec 0b8d)  125/$07d,  19/$13
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  104361598
+#2 (Trace  exec 0b8d)    7/$007,   6/$06
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  104688303
+#2 (Trace  exec 0b8d)  253/$0fd,  57/$39
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  105018348
+#2 (Trace  exec 0b8d)  110/$06e,   7/$07
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  105441721
+#3 (Trace store 21a4)   87/$057,  10/$0a
+.C:215d  EE A4 21    INC $21A4      - A:73 X:00 Y:00 SP:ed ..-B.I.C  105617179
+#2 (Trace  exec 0b8d)   62/$03e,  22/$16
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  105890800
+#2 (Trace  exec 0b8d)  278/$116,  40/$28
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  106336858
+#2 (Trace  exec 0b8d)   53/$035,  55/$37
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  106794442
+#3 (Trace store 21a4)  280/$118,  22/$16
+.C:215d  EE A4 21    INC $21A4      - A:64 X:00 Y:00 SP:ed ..-B.I.C  107044582
+#2 (Trace  exec 0b8d)  185/$0b9,  52/$34
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  107333467
+#2 (Trace  exec 0b8d)   23/$017,   8/$08
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  107775305
+#2 (Trace  exec 0b8d)  200/$0c8,  58/$3a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  108199282
+#2 (Trace  exec 0b8d)  191/$0bf,  56/$38
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  108532865
+#2 (Trace  exec 0b8d)  282/$11a,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  109049601
+#3 (Trace store 21a4)  168/$0a8,  60/$3c
+.C:215d  EE A4 21    INC $21A4      - A:28 X:02 Y:00 SP:f5 ..-B.I.C  109101444
+#2 (Trace  exec 0b8d)  109/$06d,  10/$0a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  109471141
+#2 (Trace  exec 0b8d)  288/$120,  25/$19
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  109914865
+#2 (Trace  exec 0b8d)  247/$0f7,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  110325064
+#2 (Trace  exec 0b8d)   20/$014,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  110664544
+#3 (Trace store 21a4)  144/$090,   8/$08
+.C:215d  EE A4 21    INC $21A4      - A:73 X:00 Y:00 SP:f1 ..-B.I.C  110829608
+#2 (Trace  exec 0b8d)  139/$08b,   6/$06
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  111163443
+#2 (Trace  exec 0b8d)  309/$135,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  111527986
+#2 (Trace  exec 0b8d)   89/$059,  54/$36
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  111887613
+#2 (Trace  exec 0b8d)  255/$0ff,   1/$01
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  112330450
+#3 (Trace store 21a4)   70/$046,  22/$16
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:ef ..-B.I.C  112515376
+#2 (Trace  exec 0b8d)  157/$09d,  33/$21
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  112835364
+#2 (Trace  exec 0b8d)   41/$029,  27/$1b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  113201514
+#2 (Trace  exec 0b8d)  239/$0ef,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  113567792
+#2 (Trace  exec 0b8d)   37/$025,  27/$1b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  114007158
+#3 (Trace store 21a4)  219/$0db,  62/$3e
+.C:215d  EE A4 21    INC $21A4      - A:65 X:00 Y:00 SP:ef ..-B.I.C  114254531
+#2 (Trace  exec 0b8d)   86/$056,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  114776805
+#2 (Trace  exec 0b8d)  205/$0cd,  38/$26
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  115177457
+#3 (Trace store 21a4)   62/$03e,  59/$3b
+.C:215d  EE A4 21    INC $21A4      - A:73 X:0C Y:00 SP:eb ..-B.I.C  115463309
+#2 (Trace  exec 0b8d)  208/$0d0,  35/$23
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  116239067
+#2 (Trace  exec 0b8d)  149/$095,  20/$14
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  116608799
+#3 (Trace store 21a4)  143/$08f,  35/$23
+.C:215d  EE A4 21    INC $21A4      - A:65 X:02 Y:00 SP:f3 ..-B.I.C  116628092
+#2 (Trace  exec 0b8d)  210/$0d2,   0/$00
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  117064710
+#2 (Trace  exec 0b8d)   29/$01d,  37/$25
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  117525088
+#3 (Trace store 21a4)  301/$12d,  32/$20
+.C:215d  EE A4 21    INC $21A4      - A:6C X:02 Y:00 SP:e9 ..-B.I.C  117719123
+#2 (Trace  exec 0b8d)  298/$12a,  40/$28
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  118367590
+#3 (Trace store 21a4)  201/$0c9,  40/$28
+.C:215d  EE A4 21    INC $21A4      - A:20 X:0A Y:00 SP:ed ..-B.I.C  118636663
+#2 (Trace  exec 0b8d)    8/$008,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  118997959
+#2 (Trace  exec 0b8d)  160/$0a0,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  119518591
+#3 (Trace store 21a4)  196/$0c4,  12/$0c
+.C:215d  EE A4 21    INC $21A4      - A:65 X:0E Y:00 SP:f1 ..-B.I.C  119697744
+#2 (Trace  exec 0b8d)  289/$121,  15/$0f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120057414
+#2 (Trace  exec 0b8d)  115/$073,   1/$01
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120478870
+#2 (Trace  exec 0b8d)  300/$12c,  12/$0c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  120903312
+#2 (Trace  exec 0b8d)  143/$08f,   6/$06
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  121325847
+#3 (Trace store 21a4)  225/$0e1,  43/$2b
+.C:215d  EE A4 21    INC $21A4      - A:69 X:02 Y:00 SP:f5 ..-B.I.C  121331050
+#2 (Trace  exec 0b8d)  242/$0f2,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  121764514
+#3 (Trace store 21a4)  198/$0c6,  52/$34
+.C:215d  EE A4 21    INC $21A4      - A:20 X:0C Y:00 SP:eb ..-B.I.C  122154910
+#2 (Trace  exec 0b8d)  226/$0e2,  35/$23
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  122707025
+#3 (Trace store 21a4)  202/$0ca,   2/$02
+.C:215d  EE A4 21    INC $21A4      - A:74 X:01 Y:00 SP:eb ..-B.I.C  123000320
+#2 (Trace  exec 0b8d)  166/$0a6,  47/$2f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  123646745
+#2 (Trace  exec 0b8d)  234/$0ea,   0/$00
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  124083414
+#3 (Trace store 21a4)  254/$0fe,  49/$31
+.C:215d  EE A4 21    INC $21A4      - A:6F X:07 Y:00 SP:f3 ..-B.I.C  124104379
+#2 (Trace  exec 0b8d)   77/$04d,  28/$1c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  124525639
+#2 (Trace  exec 0b8d)   43/$02b,  36/$24
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  125211465
+#3 (Trace store 21a4)   28/$01c,  40/$28
+.C:215d  EE A4 21    INC $21A4      - A:65 X:00 Y:00 SP:f3 ..-B.I.C  125230180
+#2 (Trace  exec 0b8d)  207/$0cf,  60/$3c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  126086685
+#3 (Trace store 21a4)   80/$050,  24/$18
+.C:215d  EE A4 21    INC $21A4      - A:20 X:04 Y:00 SP:f3 ..-B.I.C  126137616
+#2 (Trace  exec 0b8d)    4/$004,  28/$1c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  126879760
+#3 (Trace store 21a4)   66/$042,  26/$1a
+.C:215d  EE A4 21    INC $21A4      - A:78 X:0A Y:00 SP:ed ..-B.I.C  126981944
+#2 (Trace  exec 0b8d)  259/$103,  16/$10
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  127741021
+#3 (Trace store 21a4)  249/$0f9,  24/$18
+.C:215d  EE A4 21    INC $21A4      - A:20 X:0C Y:00 SP:eb ..-B.I.C  127858335
+#3 (Trace store 21a4)  306/$132,  40/$28
+.C:215d  EE A4 21    INC $21A4      - A:29 X:10 Y:00 SP:e9 ..-B.I.C  128510590
+#2 (Trace  exec 0b8d)  306/$132,  46/$2e
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  128923372
+#2 (Trace  exec 0b8d)   12/$00c,  47/$2f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  129474875
+#3 (Trace store 21a4)  225/$0e1,  58/$3a
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:eb ..-B.I.C  129606241
+#3 (Trace store 21a4)  153/$099,  33/$21
+.C:215d  EE A4 21    INC $21A4      - A:29 X:14 Y:00 SP:e5 ..-B.I.C  130132392
+#2 (Trace  exec 0b8d)  124/$07c,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  130523656
+#3 (Trace store 21a4)  177/$0b1,  23/$17
+.C:215d  EE A4 21    INC $21A4      - A:66 X:00 Y:00 SP:e7 ..-B.I.C  131057726
+#2 (Trace  exec 0b8d)  254/$0fe,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  131593270
+#3 (Trace store 21a4)  112/$070,  17/$11
+.C:215d  EE A4 21    INC $21A4      - A:6C X:00 Y:00 SP:eb ..-B.I.C  131957801
+#2 (Trace  exec 0b8d)  229/$0e5,  50/$32
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  132633509
+#3 (Trace store 21a4)  283/$11b,  44/$2c
+.C:215d  EE A4 21    INC $21A4      - A:6F X:0E Y:00 SP:eb ..-B.I.C  132774497
+#3 (Trace store 21a4)  239/$0ef,  22/$16
+.C:215d  EE A4 21    INC $21A4      - A:70 X:02 Y:00 SP:e7 ..-B.I.C  133381039
+#2 (Trace  exec 0b8d)   41/$029,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  133761667
+#3 (Trace store 21a4)  226/$0e2,  44/$2c
+.C:215d  EE A4 21    INC $21A4      - A:29 X:0E Y:00 SP:eb ..-B.I.C  134245106
+#2 (Trace  exec 0b8d)   90/$05a,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  134629645
+#3 (Trace store 21a4)   54/$036,  51/$33
+.C:215d  EE A4 21    INC $21A4      - A:65 X:02 Y:00 SP:e9 ..-B.I.C  135099141
+#2 (Trace  exec 0b8d)  213/$0d5,  38/$26
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  135521921
+#2 (Trace  exec 0b8d)   52/$034,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  135983487
+#2 (Trace  exec 0b8d)   73/$049,  13/$0d
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  136436908
+#3 (Trace store 21a4)  283/$11b,  38/$26
+.C:215d  EE A4 21    INC $21A4      - A:69 X:09 Y:00 SP:f3 ..-B.I.C  136528787
+#2 (Trace  exec 0b8d)  166/$0a6,  59/$3b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  136973525
+#2 (Trace  exec 0b8d)  101/$065,  20/$14
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  137500103
+#3 (Trace store 21a4)   38/$026,   4/$04
+.C:215d  EE A4 21    INC $21A4      - A:75 X:0C Y:00 SP:f1 ..-B.I.C  137614054
+#2 (Trace  exec 0b8d)  192/$0c0,  51/$33
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  137997267
+#2 (Trace  exec 0b8d)  236/$0ec,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  138452080
+#2 (Trace  exec 0b8d)   32/$020,  18/$12
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  139087890
+#3 (Trace store 21a4)  305/$131,  58/$3a
+.C:215d  EE A4 21    INC $21A4      - A:69 X:03 Y:00 SP:f5 ..-B.I.C  139124785
+#2 (Trace  exec 0b8d)    4/$004,  57/$39
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  139675845
+#2 (Trace  exec 0b8d)  276/$114,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  140262971
+#2 (Trace  exec 0b8d)  159/$09f,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  140904248
+#2 (Trace  exec 0b8d)  309/$135,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  141365794
+#3 (Trace store 21a4)  124/$07c,  59/$3b
+.C:215d  EE A4 21    INC $21A4      - A:29 X:08 Y:00 SP:f1 ..-B.I.C  141688319
+#2 (Trace  exec 0b8d)  200/$0c8,  27/$1b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  142066539
+#2 (Trace  exec 0b8d)   87/$057,  53/$35
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  142531190
+#2 (Trace  exec 0b8d)  293/$125,  20/$14
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  142976567
+#2 (Trace  exec 0b8d)  213/$0d5,  28/$1c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  143482591
+#2 (Trace  exec 0b8d)  152/$098,   0/$00
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  143734248
+#3 (Trace store 21a4)  203/$0cb,   7/$07
+.C:215d  EE A4 21    INC $21A4      - A:28 X:00 Y:00 SP:f7 ..-B.I.C  143737468
+#2 (Trace  exec 0b8d)  189/$0bd,  10/$0a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  144247645
+#3 (Trace store 21a4)  202/$0ca,  31/$1f
+.C:215d  EE A4 21    INC $21A4      - A:28 X:0C Y:00 SP:eb ..-B.I.C  144523669
+#2 (Trace  exec 0b8d)    6/$006,  59/$3b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  145120685
+#3 (Trace store 21a4)  225/$0e1,   6/$06
+.C:215d  EE A4 21    INC $21A4      - A:32 X:01 Y:00 SP:ed ..-B.I.C  145330989
+#2 (Trace  exec 0b8d)   42/$02a,  27/$1b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  146066409
+#3 (Trace store 21a4)   13/$00d,  24/$18
+.C:215d  EE A4 21    INC $21A4      - A:65 X:01 Y:00 SP:e9 ..-B.I.C  146379075
+#2 (Trace  exec 0b8d)   85/$055,  28/$1c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  146796391
+#2 (Trace  exec 0b8d)  169/$0a9,  18/$12
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  147332385
+#2 (Trace  exec 0b8d)   16/$010,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  147853444
+#3 (Trace store 21a4)  152/$098,  24/$18
+.C:215d  EE A4 21    INC $21A4      - A:74 X:01 Y:00 SP:f1 ..-B.I.C  147999624
+#2 (Trace  exec 0b8d)  189/$0bd,  50/$32
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  148395101
+#3 (Trace store 21a4)  134/$086,   8/$08
+.C:215d  EE A4 21    INC $21A4      - A:65 X:00 Y:00 SP:f1 ..-B.I.C  148666778
+#2 (Trace  exec 0b8d)   20/$014,  44/$2c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  149013440
+#3 (Trace store 21a4)  105/$069,  48/$30
+.C:215d  EE A4 21    INC $21A4      - A:73 X:06 Y:00 SP:ed ..-B.I.C  149333295
+#2 (Trace  exec 0b8d)  160/$0a0,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  149749519
+#2 (Trace  exec 0b8d)  255/$0ff,  21/$15
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  149971710
+#2 (Trace  exec 0b8d)   98/$062,  36/$24
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  150178050
+#3 (Trace store 21a4)  289/$121,  24/$18
+.C:215d  EE A4 21    INC $21A4      - A:6C X:02 Y:00 SP:e9 ..-B.I.C  150406287
+#2 (Trace  exec 0b8d)   90/$05a,  56/$38
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  151180022
+#3 (Trace store 21a4)  126/$07e,  48/$30
+.C:215d  EE A4 21    INC $21A4      - A:6F X:01 Y:00 SP:f1 ..-B.I.C  151300218
+#2 (Trace  exec 0b8d)   38/$026,  37/$25
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  151628815
+#3 (Trace store 21a4)   41/$029,   9/$09
+.C:215d  EE A4 21    INC $21A4      - A:20 X:07 Y:00 SP:ef ..-B.I.C  152041752
+#2 (Trace  exec 0b8d)  100/$064,  26/$1a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  152418950
+#3 (Trace store 21a4)  216/$0d8,  38/$26
+.C:215d  EE A4 21    INC $21A4      - A:29 X:0C Y:00 SP:ed ..-B.I.C  152956982
+#2 (Trace  exec 0b8d)  154/$09a,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  153503409
+#2 (Trace  exec 0b8d)  140/$08c,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  154033240
+#3 (Trace store 21a4)   50/$032,  44/$2c
+.C:215d  EE A4 21    INC $21A4      - A:73 X:02 Y:00 SP:ef ..-B.I.C  154165202
+#2 (Trace  exec 0b8d)   64/$040,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  154539535
+#2 (Trace  exec 0b8d)  287/$11f,  42/$2a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  155143275
+#2 (Trace  exec 0b8d)   76/$04c,  54/$36
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  155758986
+#3 (Trace store 21a4)  135/$087,  50/$32
+.C:215d  EE A4 21    INC $21A4      - A:72 X:0C Y:00 SP:eb ..-B.I.C  155998571
+#3 (Trace store 21a4)   94/$05e,  42/$2a
+.C:215d  EE A4 21    INC $21A4      - A:72 X:02 Y:00 SP:e5 ..-B.I.C  156664284
+#2 (Trace  exec 0b8d)  113/$071,  40/$28
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  157137223
+#2 (Trace  exec 0b8d)   44/$02c,  47/$2f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  157683251
+#2 (Trace  exec 0b8d)   71/$047,  42/$2a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  158117379
+#2 (Trace  exec 0b8d)  283/$11b,  11/$0b
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  158563136
+#3 (Trace store 21a4)    5/$005,  18/$12
+.C:215d  EE A4 21    INC $21A4      - A:74 X:0A Y:00 SP:f3 ..-B.I.C  158584941
+#3 (Trace store 21a4)  225/$0e1,  62/$3e
+.C:215d  EE A4 21    INC $21A4      - A:74 X:02 Y:00 SP:df ..-B.I.C  159227837
+#3 (Trace store 21a4)  185/$0b9,  55/$37
+.C:215d  EE A4 21    INC $21A4      - A:73 X:12 Y:00 SP:e5 ..-B.I.C  159834646
+#3 (Trace store 21a4)  154/$09a,  52/$34
+.C:215d  EE A4 21    INC $21A4      - A:21 X:06 Y:00 SP:d7 ..-B.I.C  160422370
+#2 (Trace  exec 0b8d)  263/$107,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  161274416
+#3 (Trace store 21a4)  127/$07f,  36/$24
+.C:215d  EE A4 21    INC $21A4      - A:72 X:09 Y:00 SP:ef ..-B.I.C  161423109
+#2 (Trace  exec 0b8d)   29/$01d,   4/$04
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  162104863
+#3 (Trace store 21a4)    9/$009,  41/$29
+.C:215d  EE A4 21    INC $21A4      - A:28 X:0C Y:00 SP:eb ..-B.I.C  162398480
+#3 (Trace store 21a4)   95/$05f,  49/$31
+.C:215d  EE A4 21    INC $21A4      - A:2D X:0A Y:00 SP:eb ..-B.I.C  162993586
+#3 (Trace store 21a4)   86/$056,  38/$26
+.C:215d  EE A4 21    INC $21A4      - A:70 X:0C Y:00 SP:eb ..-B.I.C  163582688
+#3 (Trace store 21a4)   98/$062,  45/$2d
+.C:215d  EE A4 21    INC $21A4      - A:2D X:02 Y:00 SP:e9 ..-B.I.C  164232099
+#3 (Trace store 21a4)   12/$00c,   4/$04
+.C:215d  EE A4 21    INC $21A4      - A:73 X:06 Y:00 SP:e1 ..-B.I.C  164835976
+#3 (Trace store 21a4)  226/$0e2,  41/$29
+.C:215d  EE A4 21    INC $21A4      - A:70 X:0E Y:00 SP:e9 ..-B.I.C  165439175
+#3 (Trace store 21a4)   24/$018,  22/$16
+.C:215d  EE A4 21    INC $21A4      - A:67 X:05 Y:00 SP:eb ..-B.I.C  166094734
+#3 (Trace store 21a4)   18/$012,  11/$0b
+.C:215d  EE A4 21    INC $21A4      - A:63 X:08 Y:00 SP:ef ..-B.I.C  166703681
+#3 (Trace store 21a4)   18/$012,  60/$3c
+.C:215d  EE A4 21    INC $21A4      - A:64 X:0E Y:00 SP:e9 ..-B.I.C  167332722
+#3 (Trace store 21a4)  123/$07b,  61/$3d
+.C:215d  EE A4 21    INC $21A4      - A:74 X:15 Y:00 SP:eb ..-B.I.C  167791426
+#3 (Trace store 21a4)    2/$002,   6/$06
+.C:215d  EE A4 21    INC $21A4      - A:28 X:08 Y:00 SP:ef ..-B.I.C  168353772
+#3 (Trace store 21a4)  188/$0bc,  12/$0c
+.C:215d  EE A4 21    INC $21A4      - A:72 X:01 Y:00 SP:e1 ..-B.I.C  168955176
+#3 (Trace store 21a4)  261/$105,  62/$3e
+.C:215d  EE A4 21    INC $21A4      - A:6C X:08 Y:00 SP:e3 ..-B.I.C  169510193
+#3 (Trace store 21a4)   49/$031,  48/$30
+.C:215d  EE A4 21    INC $21A4      - A:63 X:01 Y:00 SP:e1 ..-B.I.C  170106159
+#3 (Trace store 21a4)  167/$0a7,  20/$14
+.C:215d  EE A4 21    INC $21A4      - A:2B X:18 Y:00 SP:df ..-B.I.C  170663933
+#3 (Trace store 21a4)  128/$080,  16/$10
+.C:215d  EE A4 21    INC $21A4      - A:69 X:01 Y:00 SP:e5 ..-B.I.C  171329776
+#2 (Trace  exec 0b8d)   43/$02b,  36/$24
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  172228617
+#3 (Trace store 21a4)   67/$043,  60/$3c
+.C:215d  EE A4 21    INC $21A4      - A:6F X:04 Y:00 SP:f3 ..-B.I.C  172269465
+#2 (Trace  exec 0b8d)  309/$135,  55/$37
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  172697482
+#2 (Trace  exec 0b8d)  136/$088,  52/$34
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  173158324
+#2 (Trace  exec 0b8d)  157/$09d,  40/$28
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  173670691
+#2 (Trace  exec 0b8d)  275/$113,   5/$05
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  174189146
+#3 (Trace store 21a4)   14/$00e,  19/$13
+.C:215d  EE A4 21    INC $21A4      - A:78 X:05 Y:00 SP:f3 ..-B.I.C  174310309
+#2 (Trace  exec 0b8d)   39/$027,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  174685352
+#2 (Trace  exec 0b8d)   19/$013,  25/$19
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  175175494
+#2 (Trace  exec 0b8d)  230/$0e6,  33/$21
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  175837443
+#3 (Trace store 21a4)  239/$0ef,  33/$21
+.C:215d  EE A4 21    INC $21A4      - A:6F X:01 Y:00 SP:ef ..-B.I.C  176034570
+#2 (Trace  exec 0b8d)  112/$070,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  176537623
+#3 (Trace store 21a4)  215/$0d7,  55/$37
+.C:215d  EE A4 21    INC $21A4      - A:28 X:0A Y:00 SP:ed ..-B.I.C  177015880
+#3 (Trace store 21a4)  152/$098,  42/$2a
+.C:215d  EE A4 21    INC $21A4      - A:74 X:17 Y:00 SP:e5 ..-B.I.C  177562266
+#2 (Trace  exec 0b8d)   33/$021,  13/$0d
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  178282012
+#3 (Trace store 21a4)  222/$0de,  32/$20
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:ed ..-B.I.C  178608434
+#3 (Trace store 21a4)  222/$0de,  13/$0d
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:e7 ..-B.I.C  179237407
+#2 (Trace  exec 0b8d)  122/$07a,  49/$31
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  179938759
+#3 (Trace store 21a4)   12/$00c,  43/$2b
+.C:215d  EE A4 21    INC $21A4      - A:28 X:06 Y:00 SP:f1 ..-B.I.C  180226663
+#2 (Trace  exec 0b8d)  115/$073,  55/$37
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  181098028
+#3 (Trace store 21a4)  307/$133,  15/$0f
+.C:215d  EE A4 21    INC $21A4      - A:66 X:08 Y:00 SP:ef ..-B.I.C  181247676
+#2 (Trace  exec 0b8d)  135/$087,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  182180336
+#3 (Trace store 21a4)  113/$071,  34/$22
+.C:215d  EE A4 21    INC $21A4      - A:25 X:04 Y:00 SP:f3 ..-B.I.C  182198617
+#3 (Trace store 21a4)  234/$0ea,  41/$29
+.C:215d  EE A4 21    INC $21A4      - A:29 X:08 Y:00 SP:f1 ..-B.I.C  182835239
+#2 (Trace  exec 0b8d)   74/$04a,  40/$28
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  183218278
+#2 (Trace  exec 0b8d)  106/$06a,  23/$17
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  183790301
+#3 (Trace store 21a4)  144/$090,  23/$17
+.C:215d  EE A4 21    INC $21A4      - A:20 X:0C Y:00 SP:eb ..-B.I.C  184146503
+#2 (Trace  exec 0b8d)  209/$0d1,  26/$1a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  184838561
+#3 (Trace store 21a4)   37/$025,  30/$1e
+.C:215d  EE A4 21    INC $21A4      - A:66 X:00 Y:00 SP:f3 ..-B.I.C  185102913
+#3 (Trace store 21a4)  289/$121,  15/$0f
+.C:215d  EE A4 21    INC $21A4      - A:67 X:14 Y:00 SP:e3 ..-B.I.C  185747766
+#3 (Trace store 21a4)  274/$112,  48/$30
+.C:215d  EE A4 21    INC $21A4      - A:66 X:00 Y:00 SP:ed ..-B.I.C  186356190
+#2 (Trace  exec 0b8d)   57/$039,  48/$30
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  187207383
+#3 (Trace store 21a4)   19/$013,   3/$03
+.C:215d  EE A4 21    INC $21A4      - A:73 X:01 Y:00 SP:ef ..-B.I.C  187322880
+#3 (Trace store 21a4)  129/$081,  45/$2d
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:e7 ..-B.I.C  187919532
+#3 (Trace store 21a4)   47/$02f,  26/$1a
+.C:215d  EE A4 21    INC $21A4      - A:28 X:14 Y:00 SP:e3 ..-B.I.C  188562995
+#2 (Trace  exec 0b8d)  296/$128,   5/$05
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  189364901
+#3 (Trace store 21a4)   47/$02f,   2/$02
+.C:215d  EE A4 21    INC $21A4      - A:61 X:00 Y:00 SP:ef ..-B.I.C  189565427
+#3 (Trace store 21a4)   39/$027,  21/$15
+.C:215d  EE A4 21    INC $21A4      - A:6E X:00 Y:00 SP:e9 ..-B.I.C  190174278
+#3 (Trace store 21a4)   44/$02c,  20/$14
+.C:215d  EE A4 21    INC $21A4      - A:72 X:01 Y:00 SP:e3 ..-B.I.C  190783928
+#3 (Trace store 21a4)   69/$045,  30/$1e
+.C:215d  EE A4 21    INC $21A4      - A:6F X:06 Y:00 SP:c9 ..-B.I.C  191335881
+#2 (Trace  exec 0b8d)  114/$072,   9/$09
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  192164247
+#3 (Trace store 21a4)  237/$0ed,  45/$2d
+.C:215d  EE A4 21    INC $21A4      - A:64 X:01 Y:00 SP:ef ..-B.I.C  192407904
+#3 (Trace store 21a4)  252/$0fc,  21/$15
+.C:215d  EE A4 21    INC $21A4      - A:65 X:03 Y:00 SP:f1 ..-B.I.C  193018161
+#3 (Trace store 21a4)  113/$071,  37/$25
+.C:215d  EE A4 21    INC $21A4      - A:20 X:12 Y:00 SP:e5 ..-B.I.C  193599100
+#3 (Trace store 21a4)  130/$082,  20/$14
+.C:215d  EE A4 21    INC $21A4      - A:27 X:14 Y:00 SP:e3 ..-B.I.C  194268458
+#3 (Trace store 21a4)   45/$02d,  28/$1c
+.C:215d  EE A4 21    INC $21A4      - A:64 X:05 Y:00 SP:d7 ..-B.I.C  194911759
+#2 (Trace  exec 0b8d)  246/$0f6,  47/$2f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  195415841
+#2 (Trace  exec 0b8d)   28/$01c,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  196207959
+#2 (Trace  exec 0b8d)  111/$06f,  26/$1a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  196842203
+#2 (Trace  exec 0b8d)  129/$081,  52/$34
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  197334763
+#3 (Trace store 21a4)  172/$0ac,  18/$12
+.C:215d  EE A4 21    INC $21A4      - A:29 X:04 Y:00 SP:f5 ..-B.I.C  197396406
+#2 (Trace  exec 0b8d)  240/$0f0,  12/$0c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  197833116
+#3 (Trace store 21a4)  154/$09a,  51/$33
+.C:215d  EE A4 21    INC $21A4      - A:29 X:0C Y:00 SP:ed ..-B.I.C  198378105
+#3 (Trace store 21a4)  183/$0b7,  27/$1b
+.C:215d  EE A4 21    INC $21A4      - A:78 X:09 Y:00 SP:e3 ..-B.I.C  199008900
+#2 (Trace  exec 0b8d)   14/$00e,  12/$0c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  199587918
+#3 (Trace store 21a4)  146/$092,  30/$1e
+.C:215d  EE A4 21    INC $21A4      - A:20 X:0C Y:00 SP:eb ..-B.I.C  199910748
+#2 (Trace  exec 0b8d)  110/$06e,  53/$35
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  200596463
+#3 (Trace store 21a4)  151/$097,   9/$09
+.C:215d  EE A4 21    INC $21A4      - A:64 X:03 Y:00 SP:f3 ..-B.I.C  200834874
+#2 (Trace  exec 0b8d)  293/$125,   3/$03
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  201512118
+#3 (Trace store 21a4)  189/$0bd,  10/$0a
+.C:215d  EE A4 21    INC $21A4      - A:69 X:0B Y:00 SP:e9 ..-B.I.C  201761101
+#2 (Trace  exec 0b8d)  122/$07a,  36/$24
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  202582458
+#3 (Trace store 21a4)  119/$077,  56/$38
+.C:215d  EE A4 21    INC $21A4      - A:28 X:04 Y:00 SP:f3 ..-B.I.C  202739537
+#3 (Trace store 21a4)  245/$0f5,  46/$2e
+.C:215d  EE A4 21    INC $21A4      - A:64 X:14 Y:00 SP:e3 ..-B.I.C  203337145
+#3 (Trace store 21a4)   16/$010,  50/$32
+.C:215d  EE A4 21    INC $21A4      - A:29 X:1C Y:00 SP:dd ..-B.I.C  203912402
+#3 (Trace store 21a4)   69/$045,  61/$3d
+.C:215d  EE A4 21    INC $21A4      - A:6F X:02 Y:00 SP:d9 ..-B.I.C  204446464
+#3 (Trace store 21a4)   52/$034,  37/$25
+.C:215d  EE A4 21    INC $21A4      - A:69 X:01 Y:00 SP:d9 ..-B.I.C  205015393
+#3 (Trace store 21a4)  119/$077,   7/$07
+.C:215d  EE A4 21    INC $21A4      - A:70 X:01 Y:00 SP:e5 ..-B.I.C  205530640
+#2 (Trace  exec 0b8d)  309/$135,  48/$30
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  206132331
+#3 (Trace store 21a4)  280/$118,  16/$10
+.C:215d  EE A4 21    INC $21A4      - A:29 X:0E Y:00 SP:eb ..-B.I.C  206425312
+#3 (Trace store 21a4)   52/$034,  43/$2b
+.C:215d  EE A4 21    INC $21A4      - A:70 X:04 Y:00 SP:eb ..-B.I.C  207079279
+#3 (Trace store 21a4)   24/$018,  39/$27
+.C:215d  EE A4 21    INC $21A4      - A:72 X:09 Y:00 SP:d9 ..-B.I.C  207608223
+#3 (Trace store 21a4)   31/$01f,   3/$03
+.C:215d  EE A4 21    INC $21A4      - A:63 X:22 Y:00 SP:d5 ..-B.I.C  208257276
+#2 (Trace  exec 0b8d)  291/$123,  12/$0c
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  209079561
+#3 (Trace store 21a4)  103/$067,  20/$14
+.C:215d  EE A4 21    INC $21A4      - A:72 X:01 Y:00 SP:ef ..-B.I.C  209185661
+#2 (Trace  exec 0b8d)   73/$049,  50/$32
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  209970041
+#3 (Trace store 21a4)  221/$0dd,  14/$0e
+.C:215d  EE A4 21    INC $21A4      - A:69 X:00 Y:00 SP:e5 ..-B.I.C  210136577
+#2 (Trace  exec 0b8d)  178/$0b2,  14/$0e
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  210880796
+#3 (Trace store 21a4)   51/$033,   8/$08
+.C:215d  EE A4 21    INC $21A4      - A:20 X:06 Y:00 SP:f1 ..-B.I.C  211089005
+#3 (Trace store 21a4)   61/$03d,  41/$29
+.C:215d  EE A4 21    INC $21A4      - A:76 X:09 Y:00 SP:f1 ..-B.I.C  211404164
+#3 (Trace store 21a4)   85/$055,  57/$39
+.C:215d  EE A4 21    INC $21A4      - A:20 X:06 Y:00 SP:f1 ..-B.I.C  211779156
+#3 (Trace store 21a4)  290/$122,  46/$2e
+.C:215d  EE A4 21    INC $21A4      - A:65 X:04 Y:00 SP:f1 ..-B.I.C  212126212
+#3 (Trace store 21a4)   23/$017,  13/$0d
+.C:215d  EE A4 21    INC $21A4      - A:73 X:09 Y:00 SP:f1 ..-B.I.C  212482822
+#3 (Trace store 21a4)   48/$030,   0/$00
+.C:215d  EE A4 21    INC $21A4      - A:3F X:03 Y:00 SP:f1 ..-B.I.C  212897160
+#3 (Trace store 21a4)  196/$0c4,  50/$32
+.C:215d  EE A4 21    INC $21A4      - A:65 X:03 Y:00 SP:f1 ..-B.I.C  213240686
+#3 (Trace store 21a4)  179/$0b3,  10/$0a
+.C:215d  EE A4 21    INC $21A4      - A:6F X:0B Y:00 SP:f1 ..-B.I.C  213593383
+#3 (Trace store 21a4)   38/$026,  14/$0e
+.C:215d  EE A4 21    INC $21A4      - A:74 X:06 Y:00 SP:f1 ..-B.I.C  213938312
+#3 (Trace store 21a4)  152/$098,  36/$24
+.C:215d  EE A4 21    INC $21A4      - A:20 X:06 Y:00 SP:f1 ..-B.I.C  214260012
+#2 (Trace  exec 0b8d)  212/$0d4,  30/$1e
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  214794498
+#2 (Trace  exec 0b8d)   38/$026,  50/$32
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  215373236
+#3 (Trace store 21a4)  256/$100,  50/$32
+.C:215d  EE A4 21    INC $21A4      - A:6E X:06 Y:00 SP:f1 ..-B.I.C  215465594
+#2 (Trace  exec 0b8d)  287/$11f,  33/$21
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  216037554
+#3 (Trace store 21a4)  146/$092,  17/$11
+.C:215d  EE A4 21    INC $21A4      - A:65 X:02 Y:00 SP:ef ..-B.I.C  216303839
+#3 (Trace store 21a4)   69/$045,  40/$28
+.C:215d  EE A4 21    INC $21A4      - A:64 X:08 Y:00 SP:ef ..-B.I.C  216770755
+#3 (Trace store 21a4)  275/$113,  44/$2c
+.C:215d  EE A4 21    INC $21A4      - A:74 X:00 Y:00 SP:ef ..-B.I.C  217314449
+#3 (Trace store 21a4)   64/$040,   9/$09
+.C:215d  EE A4 21    INC $21A4      - A:75 X:07 Y:00 SP:ef N.-B.I.C  217694241
+#2 (Trace  exec 0b8d)   80/$050,  31/$1f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  218481511
+#3 (Trace store 21a4)  223/$0df,  58/$3a
+.C:215d  EE A4 21    INC $21A4      - A:29 X:0A Y:00 SP:ef N.-B.I.C  218569171
+#2 (Trace  exec 0b8d)   65/$041,  15/$0f
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  219030918
+#2 (Trace  exec 0b8d)  135/$087,  26/$1a
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  219487427
+#3 (Trace store 21a4)   73/$049,  11/$0b
+.C:215d  EE A4 21    INC $21A4      - A:6C X:00 Y:00 SP:eb N.-B.I.C  219876626
+#3 (Trace store 21a4)  228/$0e4,  12/$0c
+.C:215d  EE A4 21    INC $21A4      - A:65 X:18 Y:00 SP:df N.-B.I.C  220358136
+#3 (Trace store 21a4)  189/$0bd,  18/$12
+.C:215d  EE A4 21    INC $21A4      - A:28 X:1E Y:00 SP:d9 N.-B.I.C  220906053
+#2 (Trace  exec 0b8d)  228/$0e4,  38/$26
+.C:0b8d  20 A5 4A    JSR $4AA5      - A:00 X:0D Y:00 SP:fb ..-B.IZC  221517866

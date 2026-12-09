@@ -1,0 +1,6 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-import-parent-probes/000-source.prg' from F000 to F065 (0066 bytes)
+#1 (Stop on  exec cf50)  235/$0eb,   4/$04
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  705665209
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-import-parent-probes/000-error.prg' from $82d5 to $82d5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-import-parent-probes/000-output.prg' from $c100 to $c7ff

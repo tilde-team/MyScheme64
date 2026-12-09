@@ -1,0 +1,170 @@
+{
+  "passed": 23,
+  "total": 23,
+  "program_sha256": "cbbd495663919b534a6f14a1766b48a0f89106517f8a876e9400b5f663f46446",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 77.761,
+  "tests": [
+    {
+      "name": "chibi-L0491",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0493",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0585",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0595",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0776",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0779",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L0782",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2158",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2296",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2297",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2298",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2299",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2300",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2301",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2302",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2303",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2356",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2357",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2358",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2383",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2385",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2386",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "chibi-L2452",
+      "suite": "chibi-failing-regressions.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    }
+  ]
+}

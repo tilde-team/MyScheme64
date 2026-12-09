@@ -1,0 +1,17 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-early/monitor.log"
+log on
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-early/program.prg" 0
+> $cf00 $a9 $35 $85 $01 $a2 $ff $9a $20 $db $09 $4c $50 $cf
+d $cf00 $cf0d
+break exec $5832
+g $cf00
+m $70 $75
+delete 1
+break exec $5855
+g
+m $70 $75
+ignore 1 1000
+g
+m $70 $75
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-early/reached.prg" 0 $0070 $0075
+quit

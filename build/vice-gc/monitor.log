@@ -1,0 +1,12 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-gc/program.prg' from 0801 to B6F0 (AEF0 bytes)
+BREAK: 1  C:$601d  (Stop on exec)
+BREAK: 2  C:$cf50  (Stop on exec)
+#1 (Stop on  exec 601d)   64/$040,  10/$0a
+.C:601d  20 D3 21    JSR $21D3      - A:00 X:04 Y:03 SP:f1 ..-B.IZC  589743010
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;601d 00 04 03 f1 2f 35 00110111 064 010  589743010
+>C:21cd  87 84                                                ‡„
+>C:6222  00 00                                                
+>C:0020  fe ff fe ff  5a 1b eb 7b  e6 ff 5a 1b  e8 5d e4 ff   þÿþÿZë{æÿZè]äÿ
+>C:0030  eb 7b 08 04  57 12 26 e0  3a 7d 02 00  00 c0 12 00   ë{W&à:}À
+>C:0040  10 63 02 00  fe ff 02 00  0e 5e e4 ff  eb 7b eb 7b   cþÿ^äÿë{ë{

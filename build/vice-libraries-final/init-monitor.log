@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/program-d3a31faaca21069c.prg' from 0801 to B7EF (AFEF bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)  105/$069,   0/$00
+.C:cf50  FF FF 20    ISB $20FF,X    - A:E3 X:00 Y:05 SP:ff N.-B.I.C  708310575
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-libraries-final/init-status.prg' from $7cbb to $7cbb

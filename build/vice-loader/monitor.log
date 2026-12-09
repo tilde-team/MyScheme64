@@ -1,0 +1,16 @@
+BREAK: 1  C:$0810  (Stop on exec)
+BREAK: 2  C:$0cdd  (Stop on exec)
+#1 (Stop on  exec 0810)   18/$012,  60/$3c
+.C:0810  78          SEI            - A:00 X:00 Y:00 SP:f6 ..-.....    3126498
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0810 00 00 00 f6 2f 37 00100000 018 060    3126498
+>C:0801  0b 08 0a 00  9e 32 30 36  34 00 00 00  00 00 00 78   
+ž2064x
+>C:0811  d8 a9 35 85  01                                      Ø©5…
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-loader/entry-stack.prg' from $0100 to $01ff
+#2 (Stop on  exec 0cdd)   53/$035,  30/$1e
+.C:0cdd  8A          TXA            - A:00 X:84 Y:00 SP:f4 ..-..IZC  689103417
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0cdd 00 84 00 f4 2f 35 00100111 053 030  689103417
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-loader/error.prg' from $83c5 to $83c5
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-loader/screen.prg' from $0400 to $07e7

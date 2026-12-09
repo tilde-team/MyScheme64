@@ -1,0 +1,9 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-resource-monitor.log"
+log on
+resourceget "Drive8TrueEmulation"
+resourceget "VirtualDevice8"
+resourceget "IECDevice8"
+resourceset "Drive8TrueEmulation" "1"
+resourceset "VirtualDevice8" "0"
+keybuf 10 open2,8,2,"one,s,r"\x0d20 get#2,a$:s=st:printasc(a$+chr$(0)),s\x0d30 get#2,a$:s=st:printasc(a$+chr$(0)),s:close2\x0drun\x0d
+x

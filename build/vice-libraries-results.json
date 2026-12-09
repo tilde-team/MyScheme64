@@ -1,0 +1,191 @@
+{
+  "passed": 26,
+  "total": 26,
+  "program_sha256": "d3a31faaca21069c94f717a58609774d67e6c60699d1906e4d5765b2dd86efd2",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 385.538,
+  "tests": [
+    {
+      "name": "library-basic",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-private-bindings",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-shared-exported-location",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-export-rename",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-only",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-except",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-prefix",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-import-rename",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-nested-import-sets",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-prefixed-core-syntax",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-exported-macro",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-once-initialization",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "library-cond-expand",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-availability-feature",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-unknown-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "library-only-missing-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "library-unbound-export-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "library-circular-import-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "library-private-not-imported",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 4
+    },
+    {
+      "name": "eval-explicit-environment",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "eval-environment-isolation",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 4
+    },
+    {
+      "name": "interaction-environment-user-definitions",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "imported-binding-is-immutable",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "record-constructor-order",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(22 20)",
+      "error": 0
+    },
+    {
+      "name": "record-wrong-type-error",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "",
+      "error": 2
+    },
+    {
+      "name": "cond-expand-features",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    }
+  ]
+}

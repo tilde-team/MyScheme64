@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/program-1a56fa76167a2f50.prg' from 0801 to BC6A (B46A bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)   88/$058,  37/$25
+.C:cf50  FF FF 00    ISB $00FF,X    - A:DF X:0D Y:05 SP:ff N.-B.I.C  687454525
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-canonical-final/init-status.prg' from $83c5 to $83c5

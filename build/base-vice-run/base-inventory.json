@@ -1,0 +1,1 @@
+[{"name": "inventory-base-exports", "source": "(%missing-base-exports)", "expect": "()"}, {"name": "standard-procedure-global-definition-isolation", "source": "(define * (lambda xs 0)) (expt 2 5)", "expect": "32"}]

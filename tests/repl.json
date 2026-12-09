@@ -1,0 +1,68 @@
+[
+  {
+    "name": "repl-simple",
+    "mode": "repl",
+    "source": "(+ 20 22)\n",
+    "expect": "\n42\n> "
+  },
+  {
+    "name": "repl-uppercase-string",
+    "mode": "repl",
+    "source": "\"Hello\"\n",
+    "expect": "\n\"Hello\"\n> "
+  },
+  {
+    "name": "repl-uppercase-escaped-symbol",
+    "mode": "repl",
+    "source": "'|Hello|\n",
+    "expect": "\nHello\n> "
+  },
+  {
+    "name": "repl-paren-character",
+    "mode": "repl",
+    "source": "#\\(\n",
+    "expect": "\n#\\(\n> "
+  },
+  {
+    "name": "repl-semicolon-character",
+    "mode": "repl",
+    "source": "#\\;\n",
+    "expect": "\n#\\;\n> "
+  },
+  {
+    "name": "repl-quote-character",
+    "mode": "repl",
+    "source": "#\\\"\n",
+    "expect": "\n#\\\"\n> "
+  },
+  {
+    "name": "repl-string-parens",
+    "mode": "repl",
+    "source": "\"a(b)c\"\n",
+    "expect": "\n\"a(b)c\"\n> "
+  },
+  {
+    "name": "repl-escaped-symbol-parens",
+    "mode": "repl",
+    "source": "'|a(b)c|\n",
+    "expect": "\n|a(b)c|\n> "
+  },
+  {
+    "name": "repl-escaped-symbol-unbalanced-paren",
+    "mode": "repl",
+    "source": "'|a(b|\n",
+    "expect": "\n|a(b|\n> "
+  },
+  {
+    "name": "repl-list-semicolon-character",
+    "mode": "repl",
+    "source": "(list #\\; 42)\n",
+    "expect": "\n(#\\; 42)\n> "
+  },
+  {
+    "name": "repl-block-comment-paren",
+    "mode": "repl",
+    "source": "#| ( |# 42\n",
+    "expect": "\n42\n> "
+  }
+]

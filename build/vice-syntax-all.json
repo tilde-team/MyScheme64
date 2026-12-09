@@ -1,0 +1,613 @@
+{
+  "passed": 64,
+  "total": 90,
+  "program_sha256": "e241d9fc463a7d7f409f1e562ed9ba86a22a6821af4860b51f4aafb44a7a38a5",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 180.629,
+  "tests": [
+    {
+      "name": "syntax-rules-basic",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-zero-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-list-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-dotted-pattern",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-nonfinal-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) 42)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-nested-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) () (3 4 5))",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-flatten-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3 4)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-hygienic-binder",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(42 1)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-definition-site-procedure",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-definition-site-value",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-definition-site-location",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-unbound-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-shadowed-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-multiple-rules",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-quoted-introduced-symbol",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-custom-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-vector-pattern",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-vector-template",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-syntax-local",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-syntax-outer-definition-context",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0
+    },
+    {
+      "name": "letrec-syntax-mutual",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "macro-value-shadowing",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "core-syntax-value-shadowing",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "macro-generating-macro",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "macro-no-matching-rule",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "macro-duplicate-pattern-variable",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "macro-mismatched-ellipsis-lengths",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "macro-variable-outside-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "syntax-datum-preserves-raw-identity",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "syntax-datum-preserves-raw-cycle",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "syntax-datum-clones-scoped-cycle",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(#t #t #f #f)",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-empty-outer-groups",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(() () ())",
+      "error": 0
+    },
+    {
+      "name": "case-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "case-evaluates-key-once",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "case-arrow",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "case-hygiene",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "do-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "do-parallel-step",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(2 1)",
+      "error": 0
+    },
+    {
+      "name": "do-omitted-step",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "letrec-star-sequential",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "letrec-star-mutual",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0
+    },
+    {
+      "name": "define-values-proper",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "define-values-rest",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(20 (21 22))",
+      "error": 0
+    },
+    {
+      "name": "define-values-symbol",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0
+    },
+    {
+      "name": "define-values-zero",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-values-proper",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-values-parallel",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-values-dotted",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(1 (2 3))",
+      "error": 0
+    },
+    {
+      "name": "let-star-values-sequential",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-values-count-error",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "guard-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "guard-normal-multiple-values",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "guard-arrow",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "guard-reraise-continuable",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameterize-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameterize-empty",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameterize-restores",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameterize-converts-once",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(42 2)",
+      "error": 0
+    },
+    {
+      "name": "parameterize-reentry-preserves-mutation",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "((42 42) 5)",
+      "error": 0
+    },
+    {
+      "name": "parameterize-multishot-outside-updates",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "((42 42 42) 6)",
+      "error": 0
+    },
+    {
+      "name": "parameterize-duplicate-order-restores",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(2 0)",
+      "error": 0
+    },
+    {
+      "name": "record-constructor-accessor",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "record-predicate-distinct-types",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(#t #f)",
+      "error": 0
+    },
+    {
+      "name": "record-mutator",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "record-constructor-order",
+      "suite": "derived.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "record-wrong-type-error",
+      "suite": "derived.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "cond-expand-features",
+      "suite": "derived.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-basic",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-private-bindings",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-shared-exported-location",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-export-rename",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-only",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-except",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-prefix",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-import-rename",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-nested-import-sets",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-prefixed-core-syntax",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-exported-macro",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-once-initialization",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-cond-expand",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-availability-feature",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-unknown-error",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-only-missing-error",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-unbound-export-error",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-circular-import-error",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "library-private-not-imported",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "eval-explicit-environment",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "eval-environment-isolation",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "interaction-environment-user-definitions",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    },
+    {
+      "name": "imported-binding-is-immutable",
+      "suite": "libraries.json",
+      "passed": false,
+      "failure": "VICE exceeded 180s; see C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\vice-new-smoke\\cases-vice.log"
+    }
+  ]
+}

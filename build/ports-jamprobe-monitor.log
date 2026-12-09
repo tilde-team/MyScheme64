@@ -1,0 +1,42 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-native.prg' from 0801 to AF63 (A763 bytes)
+BREAK: 1  C:$57b8  (Stop on exec)
+#1 (Stop on  exec 57b8)  110/$06e,   5/$05
+.C:57b8  60          RTS            - A:00 X:00 Y:03 SP:ef ..-B.IZC   70630943
+BREAK: 1  C:$0008  (Stop on exec)
+#1 (Stop on  exec 0008)   79/$04f,  24/$18
+.C:0008  22          JAM            - A:00 X:00 Y:00 SP:e4 ..-..IZ.   70687977
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;0008 00 00 00 e4 2f 35 00100110 079 024   70687977
+.C:0cac  D0 EF       BNE $0C9D      A:00 X:7e Y:00 SP:e7 ..-.....     70687884
+.C:0c9d  B5 20       LDA $20,X      A:00 X:7e Y:00 SP:e7 ..-.....     70687887
+.C:0c9f  A8          TAY            A:00 X:7e Y:00 SP:e7 ..-...Z.     70687891
+.C:0ca0  BD A8 76    LDA $76A8,X    A:00 X:7e Y:00 SP:e7 ..-...Z.     70687893
+.C:0ca3  95 20       STA $20,X      A:00 X:7e Y:00 SP:e7 ..-...Z.     70687898
+.C:0ca5  98          TYA            A:00 X:7e Y:00 SP:e7 ..-...Z.     70687902
+.C:0ca6  9D A8 76    STA $76A8,X    A:00 X:7e Y:00 SP:e7 ..-...Z.     70687904
+.C:0ca9  CA          DEX            A:00 X:7e Y:00 SP:e7 ..-...Z.     70687909
+.C:0caa  E0 FF       CPX #$FF       A:00 X:7d Y:00 SP:e7 ..-.....     70687911
+.C:0cac  D0 EF       BNE $0C9D      A:00 X:7d Y:00 SP:e7 ..-.....     70687913
+.C:0c9d  B5 20       LDA $20,X      A:00 X:7d Y:00 SP:e7 ..-.....     70687916
+.C:0c9f  A8          TAY            A:80 X:7d Y:00 SP:e7 N.-.....     70687920
+.C:0ca0  BD A8 76    LDA $76A8,X    A:80 X:7d Y:80 SP:e7 N.-.....     70687922
+.C:0ca3  95 20       STA $20,X      A:80 X:7d Y:80 SP:e7 N.-.....     70687927
+.C:0ca5  98          TYA            A:80 X:7d Y:80 SP:e7 N.-.....     70687931
+.C:0ca6  9D A8 76    STA $76A8,X    A:80 X:7d Y:80 SP:e7 N.-.....     70687933
+.C:0ca9  CA          DEX            A:80 X:7d Y:80 SP:e7 N.-.....     70687938
+.C:0caa  E0 FF       CPX #$FF       A:80 X:7c Y:80 SP:e7 ..-.....     70687940
+.C:0cac  D0 EF       BNE $0C9D      A:80 X:7c Y:80 SP:e7 ..-.....     70687942
+.C:0c9d  B5 20       LDA $20,X      A:80 X:7c Y:80 SP:e7 ..-.....     70687945
+.C:0c9f  A8          TAY            A:00 X:7c Y:80 SP:e7 ..-...Z.     70687949
+.C:ffff  FF 2F 35    ISB $352F,X    A:00 X:7c Y:00 SP:e4 ..-..IZ.     70687958
+.C:0002  49 72       EOR #$72       A:c2 X:7c Y:00 SP:e4 N.-..I..     70687965
+.C:0004  B1 91       LDA ($91),Y    A:b0 X:7c Y:00 SP:e4 N.-..I..     70687967
+.C:0006  B3 22       LAX ($22),Y    A:20 X:7c Y:00 SP:e4 ..-..I..     70687972
+>C:01c0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 00   ÿÿÿÿÿÿÿÿ
+>C:01d0  00 00 ff ff  ff ff 00 00  00 00 ff ff  ff ff 00 09   ÿÿÿÿÿÿÿÿ	
+>C:01e0  ea 7e 7d ea  00 22 a0 0c  70 0c 03 ed  2b c8 ff cd   ê~}ê" pí+ÈÿÍ
+>C:01f0  fa 09 18 08  00 0a 14 e1  64 a5 85 a4  79 a6 9c e3   ú	
+ád¥…¤y¦œã
+>C:767d  00                                                   
+>C:3d0e  00 00                                                
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/ports-jamprobe-screen.prg' from $0400 to $07e7

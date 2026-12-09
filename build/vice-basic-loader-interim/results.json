@@ -1,0 +1,26 @@
+{
+  "program_sha256": "07fd115d7fff8f3e426fe22d40ffe9eab2772efd96065ceb7d8feb988ece3d4d",
+  "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU",
+  "exit_code": 0,
+  "seconds": 42.151,
+  "first_entry": 2064,
+  "first_keyboard_request": 3293,
+  "checks": [
+    "BASIC/autostart reaches SYS 2064 entry",
+    "complete native bootstrap reaches first keyboard request",
+    "unmodified ROM output renders banner and prompt"
+  ],
+  "screen_text": "MYSCHEME64 - R7RS SMALL                 16 MB REU TARGET / TYPE EXPRESSIONS     >                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ",
+  "error_code": 0,
+  "passed": 1,
+  "total": 1,
+  "observed_entry_count": 1,
+  "observed_keyboard_count": 1,
+  "basic_sys_return_address": "0xE146",
+  "entry_stack_pointer": "0xF6",
+  "entry_rom_banking": "0x37",
+  "first_input_rom_banking": "0x35",
+  "native_entry_cycles": 3112705,
+  "first_input_cycles": 689657851,
+  "native_boot_cycles": 686545146
+}

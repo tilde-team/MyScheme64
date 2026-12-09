@@ -1,0 +1,11 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/000-source.prg' from F000 to F066 (0067 bytes)
+#1 (Stop on  exec cf50)   35/$023,  23/$17
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689711612
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/000-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/000-output.prg' from $c100 to $c7ff
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/001-source.prg' from F000 to F074 (0075 bytes)
+#1 (Stop on  exec cf50)  247/$0f7,  16/$10
+.C:cf50  FF FF 00    ISB $00FF,X    - A:00 X:02 Y:00 SP:ff ..-B.IZ.  689882209
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/001-error.prg' from $82e7 to $82e7
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/eoi-boundary/vice/001-output.prg' from $c100 to $c7ff

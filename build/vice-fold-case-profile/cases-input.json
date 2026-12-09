@@ -1,0 +1,56 @@
+[
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-latin1-uppercase",
+      "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(192 198 208 214 216 221 222)))))))))",
+      "expect": "(224 230 240 246 248 253 254)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-sharp-s-expansion",
+      "source": "(symbol->string (read (open-input-string (string-append \"#!fold-case Stra\" (string (integer->char 223)) \"e\"))))",
+      "expect": "\"strasse\"",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-latin1-uncased",
+      "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(215 247 224 255)))))))))",
+      "expect": "(215 247 224 255)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-unsupported-micro-sign",
+      "source": "(guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (string (integer->char 181))))))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-port-reset-and-character-literal",
+      "source": "(let* ((c (string (integer->char 192))) (p (open-input-string (string-append \"#!fold-case \" c \" #!no-fold-case \" c \" #\\\\\" c)))) (list (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (read p))))",
+      "expect": "(224 192 192)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-expansion-token-boundary",
+      "source": "(list (string-length (symbol->string (read (open-input-string (string-append \"#!fold-case \" (make-string 127 (integer->char 223))))))) (guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (make-string 128 (integer->char 223)))))))",
+      "expect": "(254 #t)",
+      "max_steps": 300000000
+    }
+  ]
+]

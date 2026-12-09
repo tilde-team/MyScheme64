@@ -1,0 +1,13 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-library-debug/source.prg' from F000 to F07C (007D bytes)
+BREAK: 1  C:$2993  (Stop on exec)
+BREAK: 2  C:$cf50  (Stop on exec)
+#1 (Stop on  exec 2993)  299/$12b,  57/$39
+.C:2993  8D 76 2C    STA $2C76      - A:02 X:69 Y:00 SP:f7 ..-B.I.C  727546422
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;2993 02 69 00 f7 2f 35 00110101 299 057  727546422
+>C:0020  54 dc 89 7c  89 7c 54 dc  0b 67 89 7c  c8 0f 60 dc   T‹â|â|T‹gâ|»`‹
+>C:0030  69 7c 14 04  57 12 22 e0  75 f0 2a 00  00 c0 05 00   i|W"‡u*¿
+>C:0040  c6 e3 de e3  69 7c 01 dc  89 7c 60 dc  69 7c d6 11   ∆„ﬁ„i|‹â|`‹i|÷
+#2 (Stop on  exec cf50)  223/$0df,  45/$2d
+.C:cf50  FF FF 00    ISB $00FF,X    - A:0A X:02 Y:00 SP:f7 ..-B.I..  728091990
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-library-debug/context.prg' from $c100 to $c7ff

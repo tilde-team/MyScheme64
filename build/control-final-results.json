@@ -1,0 +1,2176 @@
+{
+  "passed": 270,
+  "total": 270,
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "suite_sha256": {
+    "tests\\numeric-read.json": "5bf8e3a21c05721f0cee2ea6aa485f72dc06f36280b89bdd2437afe866e60648",
+    "tests\\conformance-audit.json": "1236fb1b671a66cc26adffd8ca0d0574ae2864e71b789ecdec52e0e792357880",
+    "tests\\control.json": "c860dd3c85686767442edecf2a05f12bcfe4d4db2f32ce8999e545288e3673e4",
+    "tests\\base-more.json": "0df58780fd86fc9d6f1afab58c0a0cd8800e7ed2a0e51d3ef96ed87338854312"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 207.583,
+  "tests": [
+    {
+      "name": "read-ratio-decimal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-negative-min",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "-16384",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-hex",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "85",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-binary",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "3",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-octal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "24",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-exact-prefix",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-unsigned-component",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-zero",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-one",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-leading-dot",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-leading-dot-value",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-trailing-dot",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-exponent-positive",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1000",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-exponent-uppercase",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1000",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-boundary",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-min",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-decimal-fraction-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-negative-exponent-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-large-mantissa-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-many-trailing-zeroes",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-zero-large-exponent",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-exponent-signnegativezero",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-radix-order",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-nonintegral",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-zero-divisor",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 8,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-negative-denominator",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-missing-denominator",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-many-slashes",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-ratio-component-overflow",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 7,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-fractional-decimal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-fractional-exponent",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-positive-overflow",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 7,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-large-exponent-overflow",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 7,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-negative-exponent-fraction",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-malformed-exponent",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "read-exact-two-dots",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "ordinary-division-name",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "ordinary-slash-symbol",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "foo/bar",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "ordinary-plus-slash-symbol",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "+foo/bar",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-decimal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-negative-min",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "-16384",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-hex",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "85",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-binary",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "3",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-octal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "24",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-exact-prefix",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-unsigned-component",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-ratio-zero",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-one",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-leading-dot",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-leading-dot-value",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-trailing-dot",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-exponent-positive",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1000",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-exponent-uppercase",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1000",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-boundary",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-min",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-decimal-fraction-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-negative-exponent-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-large-mantissa-cancel",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-many-trailing-zeroes",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-zero-large-exponent",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-exponent-signnegativezero",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-exact-radix-order",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-fractional-ratio",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-zero-divisor",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-fractional-decimal",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-malformed-exponent",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-overflow",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-comment-not-number",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-false-space-not-number",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-default-radix-ratio",
+      "suite": "numeric-read.json",
+      "passed": true,
+      "actual": "85",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-core-if-value-shadow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-core-and-value-shadow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-core-begin-value-shadow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-cond-shadowed-else",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-cond-shadowed-arrow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-case-shadowed-arrow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-guard-shadowed-else",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-guard-shadowed-arrow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-cond-test-only-value",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-renamed-core-keyword",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-literal-renamed-same-binding",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-literal-underscore-precedence",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-literal-unbound-identity",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(42 0)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-internal-definition-capture",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-internal-definition-sequential",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-library-reexport-live-location",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(42 42)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-library-two-imports-same-loading",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-standard-map-after-cons-definition",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-standard-rationalize-after-plus-definition",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "40",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-standard-gcd-after-remainder-definition",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-if-true",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-if-false",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-begin",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-let",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-let-star",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-letrec",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-letrec-star",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-and",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-or",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-cond",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-cond-arrow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-case",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-case-arrow",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-when",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-unless",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-guard-normal",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-guard-caught",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-parameterize",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-lambda",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-apply",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-continuation",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-do",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-let-values",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-values-tail-let-star-values",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-sequence-discards-any-values",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-do-discards-command-values",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-handler-restored-after-continuable",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "3",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-wind-parameter-reentry",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(((b 1) (t 1) (a 1) (b 1) (t 1) (a 1)) 0)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-wind-handler-parameter-context",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(42 1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-handler-return-parameter-context",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(#t 42)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-guard-reraise-original-parameter-env",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(43 0)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-deep-lists",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-long-bytevectors",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-long-strings",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-cycle-different-lengths",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-cycle-difference",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-vector-cycles",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-vector-copy-shallow-alias",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(#f #t #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-equal-sharing-irrelevant",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-parameterized-input-port",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-parameterized-output-port",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "\"ab\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-read-error-category-and-reset",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(#t 42)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-read-error-handler-can-read-and-write",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(42 \"x\")",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-read-char-nul",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-read-string-datum-containing-nul",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-port-peek-nul",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(0 0 0 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-read-adjacent-datums",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "((1) x)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-label-scope-per-datum",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-write-shared-cycle-roundtrip",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-write-shared-vector-roundtrip",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-renamed-cond-else-auxiliary",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-renamed-cond-arrow-auxiliary",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-latin1-uppercase",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(224 230 240 246 248 253 254)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-sharp-s-expansion",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "\"strasse\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-latin1-uncased",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(215 247 224 255)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-unsupported-micro-sign",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-port-reset-and-character-literal",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(224 192 192)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "audit-fold-case-expansion-token-boundary",
+      "suite": "conformance-audit.json",
+      "passed": true,
+      "actual": "(254 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-single",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-zero",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-many",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-ordinary-producer",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-normal-return",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-procedure-predicate",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-multishot",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-many-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-zero-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-normal-order",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-preserves-result",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-preserves-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-exit-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-reentry",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(1 2 3 1 2 3)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-escape",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-continuable",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-continuable-values",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-parent-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-system-type-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-error-properties",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(\"bad\" (20 22))",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-default",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-procedure-predicate",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-converter-initial",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-converter-set",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-raw-set",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "-42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-convert-helper",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-noncontinuable-return",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-after-handler-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "wind-before-handler-context",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-converter-once",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(42 1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "error-category-generic",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(#f #f)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-captured-data-after-gc",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(42 #\\x)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "callcc-before-thunk-continuation",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(b t a t a)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-after-thunk-continuation",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "(b t a)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-continuation-restore",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-syntax-error-is-not-read-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-tail-producer",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-after-normal-return-restored",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "values-consumer-arity-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-no-argument-error",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "parameter-too-many-arguments",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "handler-stack-restriction-is-finite",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "",
+      "error": 6,
+      "garbage_collections": 0
+    },
+    {
+      "name": "callcc-unwrapped-program-continuation",
+      "suite": "control.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "add-final-result-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "subtract-final-result-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "multiply-final-sign-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "multiply-late-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "multiply-even-min-sign",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 7,
+      "garbage_collections": 0
+    },
+    {
+      "name": "multiply-signs",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "divide-exact",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "divide-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "divide-unary-one",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "divide-nonintegral",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "divide-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 8,
+      "garbage_collections": 0
+    },
+    {
+      "name": "numeric-type-tower",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#t #t #t #t #t #f)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "numeric-type-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#f #f #f #f)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "exact-identity",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "inexact-restriction",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "fraction-parts",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-42 1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "round-integral",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-42 -42 -42 -42)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "floor-division-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-3 1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "floor-division-negative-divisor",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-3 -1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "truncate-division-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(-2 -1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "floor-quotient",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-3",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "floor-remainder-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "truncate-remainder-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-min-representable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-min-third-operand",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-min-unrepresentable",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 7,
+      "garbage_collections": 0
+    },
+    {
+      "name": "lcm-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "lcm-many",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "lcm-late-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-zero-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-min-one",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-negative-one-even-min",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-negative-one-odd",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-negative-fraction-restriction",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-negative-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 8,
+      "garbage_collections": 0
+    },
+    {
+      "name": "expt-negative-boundary",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-32768",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "integer-sqrt-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(0 0)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "integer-sqrt-perfect",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(42 0)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "integer-sqrt-max",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(181 6)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "integer-sqrt-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "rationalize-positive",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "40",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "rationalize-negative",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-40",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "rationalize-cross-zero",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "map-shortest",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(5 7)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "map-three-inputs",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(111 222)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "map-empty-shortest",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "foreach-order",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(11 22)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "boolean-variadic-true",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "boolean-variadic-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "symbol-variadic-true",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "symbol-variadic-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-list-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#\\b #\\c #\\d)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-list-empty",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-list-invalid-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-fill-bounds",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"axxxe\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-copy-overlap-right",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"aabcd\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-copy-overlap-left",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"bcdee\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-copy-capacity-error",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-map-multiple",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "\"XY\"",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-foreach-multiple",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(#\\X #\\Y)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-explicit-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-prefix-overrides-default",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-exact-before-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-exact-after-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-explicit-default-radix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-inexact-unsupported",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-malformed-prefix",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-overflow-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "string-number-invalid-false",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "#f",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "map-single-input",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(2 3 4)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "foreach-single-input",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "add-large-cancellation",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "-2",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "subtract-large-cancellation",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "gcd-extreme-coprime",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "1",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "inventory-base-exports",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "standard-procedure-global-definition-isolation",
+      "suite": "base-more.json",
+      "passed": true,
+      "actual": "32",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

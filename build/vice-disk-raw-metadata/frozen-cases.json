@@ -1,0 +1,26 @@
+[
+  {
+    "name": "raw-one-byte",
+    "source": "(let ((p (open-binary-input-file \"INC-ONE\"))) (list (read-u8 p) (read-u8 p) (read-u8 p)))",
+    "expect": "(52 #<eof> #<eof>)",
+    "files": {
+      "INC-ONE": "tests/fixtures/includes/single.scm"
+    }
+  },
+  {
+    "name": "raw-empty",
+    "source": "(let ((p (open-binary-input-file \"INC-EMPTY\"))) (list (read-u8 p) (read-u8 p)))",
+    "expect": "(#<eof> #<eof>)",
+    "files": {
+      "INC-EMPTY": "tests/fixtures/includes/empty.scm"
+    }
+  },
+  {
+    "name": "raw-single-nul",
+    "source": "(let ((p (open-binary-input-file \"INC-NUL\"))) (list (read-u8 p) (read-u8 p)))",
+    "expect": "(0 #<eof>)",
+    "files": {
+      "INC-NUL": "tests/fixtures/includes/nul.bin"
+    }
+  }
+]

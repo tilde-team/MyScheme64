@@ -1,0 +1,11 @@
+[
+  [
+    "macros.json",
+    {
+      "name": "syntax-rules-self-evaluating-vector-datum",
+      "source": "(define-syntax literal-vector (syntax-rules () ((_) #(a)))) (symbol? (vector-ref (literal-vector) 0))",
+      "expect": "#t",
+      "max_steps": 120000000
+    }
+  ]
+]

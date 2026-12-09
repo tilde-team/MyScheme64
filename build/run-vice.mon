@@ -1,0 +1,6 @@
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/myscheme.prg" 0
+break exec $0ccc
+g $0810
+delete 1
+warp off
+g

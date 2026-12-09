@@ -1,0 +1,5 @@
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/program-5684f078311db00c.prg' from 0801 to BB83 (B383 bytes)
+BREAK: 1  C:$cf50  (Stop on exec)
+#1 (Stop on  exec cf50)   11/$00b,   6/$06
+.C:cf50  FF FF 00    ISB $00FF,X    - A:DF X:0D Y:05 SP:ff N.-B.I.C  682968075
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/number-audit-vice/init-status.prg' from $82d5 to $82d5

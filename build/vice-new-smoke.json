@@ -1,0 +1,59 @@
+{
+  "passed": 6,
+  "total": 7,
+  "program_sha256": "e241d9fc463a7d7f409f1e562ed9ba86a22a6821af4860b51f4aafb44a7a38a5",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 16.077,
+  "tests": [
+    {
+      "name": "syntax-rules-basic",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "syntax-rules-list-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0
+    },
+    {
+      "name": "case-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "let-values-proper",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "parameterize-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "record-constructor-accessor",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0
+    },
+    {
+      "name": "library-basic",
+      "suite": "libraries.json",
+      "passed": false,
+      "actual": "",
+      "error": 2,
+      "failure": "error=2; expected '42', got ''"
+    }
+  ]
+}

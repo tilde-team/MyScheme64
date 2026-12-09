@@ -1,0 +1,34 @@
+{
+  "passed": 3,
+  "total": 3,
+  "program_sha256": "4f98cb45f8d2ccb5a450796cb368cd0089c1ce27215963b8988e220da4314edd",
+  "suite_sha256": "346ac98dead6db90adb5ba752ad27f8f7e603ca805a11531610d981b72bfab62",
+  "fixture_sha256": {
+    "INC-ONE": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+    "INC-EMPTY": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "INC-NUL": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  "disk_sha256": "bb2fd004e3be1e0574c966ab77d9764fec38d7450cf8e8fbf2ea1aa432de956b",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+  "seconds": 1.547,
+  "tests": [
+    {
+      "name": "raw-one-byte",
+      "passed": true,
+      "actual": "(52 #<eof> #<eof>)",
+      "error": 0
+    },
+    {
+      "name": "raw-empty",
+      "passed": true,
+      "actual": "(#<eof> #<eof>)",
+      "error": 0
+    },
+    {
+      "name": "raw-single-nul",
+      "passed": true,
+      "actual": "(0 #<eof>)",
+      "error": 0
+    }
+  ]
+}

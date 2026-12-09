@@ -1,0 +1,32 @@
+{
+  "passed": 2,
+  "total": 2,
+  "program_sha256": "1ea22809545cc0dc2ae6227f61976f51e5579fc00a29e3ec4a63ca0c432ee0de",
+  "test_suite": "core.json",
+  "tests": [
+    {
+      "name": "tail-call-2000",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "instructions": 51852009,
+      "max_vstack_bytes": 22,
+      "min_hardware_sp": 229,
+      "reu_transfers": 0,
+      "garbage_collections": 18,
+      "seconds": 38.044
+    },
+    {
+      "name": "mutual-tail-call",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "instructions": 53897362,
+      "max_vstack_bytes": 22,
+      "min_hardware_sp": 229,
+      "reu_transfers": 0,
+      "garbage_collections": 19,
+      "seconds": 30.845
+    }
+  ]
+}

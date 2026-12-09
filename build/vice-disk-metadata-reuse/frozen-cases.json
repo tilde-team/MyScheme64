@@ -1,0 +1,11 @@
+[
+  {
+    "name": "tiny-to-cross-sector-file-reuse",
+    "source": "(include \"INC-ONE\" \"INC-LONG\")",
+    "expect": "42",
+    "files": {
+      "INC-ONE": "tests/fixtures/includes/single.scm",
+      "INC-LONG": "tests/fixtures/includes/cross-sector.scm"
+    }
+  }
+]

@@ -1,0 +1,146 @@
+{
+  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "engine": "py65 NMOS 6502 / assembled reader and graph writer / modeled 16 MiB REU",
+  "passed": 23,
+  "total": 23,
+  "tests": [
+    {
+      "name": "label-shared-pair",
+      "passed": true,
+      "actual": "(#0=(a) #0#)",
+      "error": 0
+    },
+    {
+      "name": "label-circular-cdr",
+      "passed": true,
+      "actual": "#0=(a . #0#)",
+      "error": 0
+    },
+    {
+      "name": "label-circular-car",
+      "passed": true,
+      "actual": "#0=(#0#)",
+      "error": 0
+    },
+    {
+      "name": "label-circular-vector",
+      "passed": true,
+      "actual": "#0=#(#0#)",
+      "error": 0
+    },
+    {
+      "name": "label-shared-string",
+      "passed": true,
+      "actual": "(#0=\"a\" #0#)",
+      "error": 0
+    },
+    {
+      "name": "label-symbol-identity",
+      "passed": true,
+      "actual": "(hello hello)",
+      "error": 0
+    },
+    {
+      "name": "label-shared-tail",
+      "passed": true,
+      "actual": "(#0=(a b) . #0#)",
+      "error": 0
+    },
+    {
+      "name": "label-comment-isolation",
+      "passed": true,
+      "actual": "(#0=(a) #0#)",
+      "error": 0
+    },
+    {
+      "name": "label-forward-error",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "label-duplicate-error",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "label-self-error",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "vector-literal",
+      "passed": true,
+      "actual": "#(a 42)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-literal",
+      "passed": true,
+      "actual": "#u8(0 255)",
+      "error": 0
+    },
+    {
+      "name": "bytevector-invalid-range",
+      "passed": true,
+      "actual": "",
+      "error": 9
+    },
+    {
+      "name": "fold-directive",
+      "passed": true,
+      "actual": "mixed",
+      "error": 0
+    },
+    {
+      "name": "fold-directive-within-list",
+      "passed": true,
+      "actual": "(mixed MiXeD)",
+      "error": 0
+    },
+    {
+      "name": "fold-escaped-symbol",
+      "passed": true,
+      "actual": "MiXeD",
+      "error": 0
+    },
+    {
+      "name": "fold-string-preserved",
+      "passed": true,
+      "actual": "\"MiXeD\"",
+      "error": 0
+    },
+    {
+      "name": "string-continuation-lf",
+      "passed": true,
+      "actual": "\"abcd\"",
+      "error": 0
+    },
+    {
+      "name": "string-continuation-space-crlf",
+      "passed": true,
+      "actual": "\"abcd\"",
+      "error": 0
+    },
+    {
+      "name": "invalid-numeric-symbol",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    },
+    {
+      "name": "unsupported-rational-literal",
+      "passed": true,
+      "actual": "",
+      "error": 10
+    },
+    {
+      "name": "unsupported-decimal-literal",
+      "passed": true,
+      "actual": "",
+      "error": 1
+    }
+  ]
+}
