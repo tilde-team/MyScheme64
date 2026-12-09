@@ -1,0 +1,36 @@
+{
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU",
+  "passed": 1,
+  "total": 1,
+  "checks": {
+    "loader_native_entry_via_BASIC_SYS": true,
+    "full_boot_reaches_first_keyboard_request": true,
+    "ROM_banking_on_entry": true,
+    "runtime_banking_on_first_input": true,
+    "no_native_error": true,
+    "ROM_banner_and_prompt": true,
+    "screenshot_saved": true
+  },
+  "exit_code": 0,
+  "seconds": 80.732,
+  "observed_entry_count": 2,
+  "observed_keyboard_count": 1,
+  "entry": {
+    "pc": 2064,
+    "sp": 246,
+    "banking": 55,
+    "cycles": 3150863
+  },
+  "first_input": {
+    "pc": 3348,
+    "sp": 244,
+    "banking": 53,
+    "cycles": 1327567583
+  },
+  "basic_sys_return_address": 57670,
+  "error_code": 0,
+  "screen_text": "MYSCHEME64 - R7RS SMALL                 16 MB REU TARGET / TYPE EXPRESSIONS     >                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       ",
+  "work_directory": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\r4-basic-loader",
+  "native_boot_cycles": 1324416720
+}

@@ -1,0 +1,12 @@
+; A four-panel native C64 chart gallery. Press a key after display.
+(import (scheme base) (scheme inexact) (myscheme plot) (myscheme graphics))
+(let ((wave (make-plot -3.2 3.2 -1.2 1.2 '((title . "SINE") (ticks . 2))))
+      (hist (make-plot 0 10 0 6 '((title . "HISTOGRAM") (ticks . 2))))
+      (pie (make-plot -1 1 -1 1 '((title . "PIE") (axes . #f))))
+      (mesh (make-plot -2 2 -2 2 '((title . "WIRE MESH") (axes . #f)))))
+  (plot-function! wave sin -3.14 3.14 24)
+  (plot-histogram! hist '(1 1 2 2 3 4 5 5 5 7 8 9) 5)
+  (plot-pie! pie '(2 3 5))
+  (plot-wireframe! mesh (plot-grid (lambda (x y) (- (* x x) (* y y))) -2 2 -2 2 5 5))
+  (plot-multiplot! (list wave hist pie mesh) 2 2)
+  (graphics-show!))

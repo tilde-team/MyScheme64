@@ -112,8 +112,13 @@ rn_divide_next:
     bne rn_divide
     lda rn_remainder
     ora rn_remainder+1
-    bne rn_restriction
+    bne rn_nonintegral
     jmp rd_number_complete
+rn_nonintegral:
+    lda rd_flags
+    and #2
+    bne rn_restriction
+    jmp float_read_ratio
 rn_zero_divisor:
     lda #ERR_DIVZERO
     jmp sys_error

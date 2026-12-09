@@ -1,0 +1,4404 @@
+{
+  "passed": 88,
+  "total": 702,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "build\\r4-verification-input\\chibi-profile.json": "3a6abc3690c4129645e27a777d79ac73cabd95bbea4311a3263eab8313542614"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 457.368,
+  "tests": [
+    {
+      "name": "chibi-L0045",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0049",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0050",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0051",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0053",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0054",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0055",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0056",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0057",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0058",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0060",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0061",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0064",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0065",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0067",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0068",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0070",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0073",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0077",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0079",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0080",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0083",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0084",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0085",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0088",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0096",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0100",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0105",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0109",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0114",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0120",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0129",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0130",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0131",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0132",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0134",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0135",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0136",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0137",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0140",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0143",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0148",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0153",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0166",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0204",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0235",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0240",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0242",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0248",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0253",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0258",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0263",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0339",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0340",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0342",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0344",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0345",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0346",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0347",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0349",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0351",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0354",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0355",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0398",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0408",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0413",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "chibi-L0440",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "chibi-L0450",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "chibi-L0460",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "chibi-L0472",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0473",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0474",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0482",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "chibi-L0491",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "chibi-L0493",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "chibi-L0500",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0502",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0514",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0523",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0536",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0538",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0540",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0547",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0557",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0569",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0575",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0585",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0595",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0623",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0636",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0638",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0640",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0645",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0649",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0653",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0657",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0661",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0665",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0670",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0688",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0689",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0690",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0691",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0692",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0703",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0704",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0705",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0706",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0708",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0709",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0711",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0717",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0720",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0725",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0728",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0733",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0737",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0738",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0739",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0740",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0743",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0746",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0750",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0751",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0752",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0754",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0755",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0756",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0764",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0765",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0776",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0779",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0782",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0785",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0810",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0811",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0814",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0815",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0816",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0817",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0822",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0859",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0862",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0863",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0865",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0867",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0869",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0875",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0877",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0879",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0885",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0886",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0887",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0888",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0890",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0891",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0892",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0893",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0895",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0896",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0900",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0901",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0905",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0906",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0907",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0908",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0909",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0911",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0912",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0913",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0931",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0932",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0934",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0935",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0936",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0937",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0938",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0939",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0940",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0941",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0944",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0945",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0947",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0948",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0950",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0951",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0953",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0954",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0958",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0959",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0960",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0962",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0983",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L0986",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1028",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1029",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1036",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1037",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1039",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1040",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1041",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1064",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1065",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1067",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1073",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1074",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1075",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1077",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1078",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1079",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1080",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1081",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1082",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1083",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1085",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1086",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1087",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1089",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1090",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1091",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1092",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1093",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1099",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1110",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1111",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1112",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1113",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1115",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1116",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1117",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1118",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1119",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1121",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1122",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1123",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1125",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1126",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1129",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1130",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1131",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1132",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1134",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1136",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1137",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1139",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1140",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1141",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1143",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1144",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1145",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1147",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1148",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1150",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1151",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1153",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1155",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1159",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1164",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1165",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1166",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1167",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1168",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1170",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1172",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1178",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1179",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1181",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1183",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1184",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1185",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1186",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1187",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1188",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1200",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1201",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1202",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1203",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1204",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1205",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1207",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1208",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1209",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1210",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1212",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1214",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1215",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1217",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1218",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1219",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1220",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1227",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1228",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1229",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1230",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1232",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1233",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1234",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1235",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1236",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1237",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1238",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1239",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1240",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1241",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1242",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1243",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1244",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1245",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1298",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1299",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1319",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1320",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1321",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1322",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1324",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1325",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1327",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1328",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1329",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1331",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1332",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1333",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1335",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1336",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1337",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1339",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1346",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1347",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1348",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1349",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1351",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1352",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1353",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1354",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1355",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1357",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1358",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1359",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1360",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1361",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1363",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1364",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1365",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1366",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1367",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1369",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1370",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1371",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1372",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1373",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1443",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1444",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1445",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1446",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1447",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1449",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1450",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1451",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1452",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1453",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1454",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1456",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1457",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1458",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1459",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1460",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1461",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1463",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1464",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1466",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1467",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1468",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1469",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1470",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1471",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1472",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1473",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1475",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1477",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1479",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1482",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1484",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1486",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1488",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1490",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1494",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1496",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1503",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1504",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1505",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1507",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1508",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1510",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1512",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1514",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1521",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1525",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1526",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1527",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1528",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1530",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1531",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1532",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1533",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1535",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1536",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1537",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1538",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1540",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1541",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1542",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1543",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1545",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1546",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1547",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1548",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1549",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1550",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1552",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1554",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1556",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1558",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1561",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1563",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1565",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1567",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1569",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1573",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1575",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1582",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1583",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1584",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1585",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1586",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1587",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1589",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1590",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1591",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1593",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1595",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1596",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1597",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1599",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1602",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1603",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1604",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1605",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1607",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1611",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1615",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1619",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1623",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1629",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1633",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1638",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1639",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1640",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1641",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1642",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1643",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1645",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1646",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1647",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1649",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1650",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1651",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1658",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1659",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1660",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1661",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1662",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1664",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1665",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1666",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1667",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1668",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1669",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1676",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1680",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1682",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1684",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1686",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1695",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1703",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1714",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1716",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1720",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1722",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1732",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1739",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1747",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1754",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1760",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1779",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1781",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1783",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1787",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1789",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1811",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1818",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1820",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1822",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1825",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1830",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1832",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1834",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1847",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1848",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1849",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1850",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1861",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1862",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1863",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1864",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1868",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1895",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1917",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1922",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1927",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1933",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1940",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1967",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1978",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1979",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1980",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1981",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1982",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1983",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1985",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1986",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1987",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1988",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1990",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1991",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1993",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L1998",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2003",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2008",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2013",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2018",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2019",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2020",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2021",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2023",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2024",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2026",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2027",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2028",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2030",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2031",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2032",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2049",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2054",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2059",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2066",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2071",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2076",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2081",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2086",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2091",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2092",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2094",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2095",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2096",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2097",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2098",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2099",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2101",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2105",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2110",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2115",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2120",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2127",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2132",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2137",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2142",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2147",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2158",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2164",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2170",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2181",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2182",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2183",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2184",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2189",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2190",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2191",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2192",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2194",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2195",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2196",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2197",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2198",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2199",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2200",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2201",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2203",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2204",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2205",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2206",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2208",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2209",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2211",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2212",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2214",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2215",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2216",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2217",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2219",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2220",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2222",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2223",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2224",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2225",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2226",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2227",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2228",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2229",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2230",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2231",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2239",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2240",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2241",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2242",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2243",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2244",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2246",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2247",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2248",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2249",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2250",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2251",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2252",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2253",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2254",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2255",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2259",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2260",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2261",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2262",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2263",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2264",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2265",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2266",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2267",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2268",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2269",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2270",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2271",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2272",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2273",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2274",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2275",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2285",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2286",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2287",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2288",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2289",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2290",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2291",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2292",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2294",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2295",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2296",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2297",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2298",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2299",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2300",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2301",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2302",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2303",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2341",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2342",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2343",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2356",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2357",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2358",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2383",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2385",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2386",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2424",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2425",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2426",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2427",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2428",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2429",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2430",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2431",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2432",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2433",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2434",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2435",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2436",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2437",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2438",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2439",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2441",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2449",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2452",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2465",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2525",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "chibi-L2526",
+      "suite": "chibi-profile.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    }
+  ],
+  "cancelled": true,
+  "executed_prefix_cases": 88,
+  "cancellation_reason": "Sequential run replaced by six deterministic shards for remaining cases."
+}

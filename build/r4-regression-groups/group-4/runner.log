@@ -1,0 +1,209 @@
+Using matching initialized VICE/REU snapshot
+VICE completed 0/102 cases
+VICE completed 1/102 cases
+VICE completed 2/102 cases
+VICE completed 3/102 cases
+VICE completed 4/102 cases
+VICE completed 5/102 cases
+VICE running (68s); cases-vice.log
+VICE running (83s); cases-vice.log
+VICE completed 6/102 cases
+VICE running (111s); cases-vice.log
+VICE completed 7/102 cases
+VICE completed 8/102 cases
+VICE completed 9/102 cases
+VICE completed 10/102 cases
+VICE completed 11/102 cases
+VICE completed 12/102 cases
+VICE completed 13/102 cases
+VICE completed 14/102 cases
+VICE completed 15/102 cases
+VICE completed 16/102 cases
+VICE completed 17/102 cases
+VICE completed 18/102 cases
+VICE completed 19/102 cases
+VICE completed 20/102 cases
+VICE completed 23/102 cases
+VICE running (256s); cases-vice.log
+VICE completed 24/102 cases
+VICE completed 25/102 cases
+VICE completed 26/102 cases
+VICE completed 27/102 cases
+VICE completed 28/102 cases
+VICE completed 29/102 cases
+VICE completed 30/102 cases
+VICE completed 31/102 cases
+VICE completed 32/102 cases
+VICE completed 33/102 cases
+VICE completed 34/102 cases
+VICE completed 35/102 cases
+VICE completed 36/102 cases
+VICE completed 37/102 cases
+VICE completed 38/102 cases
+VICE completed 39/102 cases
+VICE completed 40/102 cases
+VICE completed 41/102 cases
+VICE completed 42/102 cases
+VICE completed 43/102 cases
+VICE completed 44/102 cases
+VICE completed 45/102 cases
+VICE completed 46/102 cases
+VICE completed 47/102 cases
+VICE completed 48/102 cases
+VICE completed 49/102 cases
+VICE completed 50/102 cases
+VICE completed 51/102 cases
+VICE completed 52/102 cases
+VICE completed 53/102 cases
+VICE completed 54/102 cases
+VICE completed 55/102 cases
+VICE completed 56/102 cases
+VICE completed 57/102 cases
+VICE completed 58/102 cases
+VICE completed 59/102 cases
+VICE completed 60/102 cases
+VICE completed 61/102 cases
+VICE completed 62/102 cases
+VICE completed 63/102 cases
+VICE completed 64/102 cases
+VICE completed 65/102 cases
+VICE completed 66/102 cases
+VICE completed 67/102 cases
+VICE completed 68/102 cases
+VICE completed 69/102 cases
+VICE completed 70/102 cases
+VICE completed 71/102 cases
+VICE completed 72/102 cases
+VICE completed 73/102 cases
+VICE completed 74/102 cases
+VICE completed 75/102 cases
+VICE completed 76/102 cases
+VICE completed 77/102 cases
+VICE completed 78/102 cases
+VICE completed 79/102 cases
+VICE completed 80/102 cases
+VICE completed 81/102 cases
+VICE completed 82/102 cases
+VICE completed 83/102 cases
+VICE completed 84/102 cases
+VICE completed 85/102 cases
+VICE completed 86/102 cases
+VICE completed 87/102 cases
+VICE completed 88/102 cases
+VICE completed 89/102 cases
+VICE completed 90/102 cases
+VICE completed 91/102 cases
+VICE completed 92/102 cases
+VICE completed 93/102 cases
+VICE completed 94/102 cases
+VICE completed 95/102 cases
+VICE completed 96/102 cases
+VICE completed 97/102 cases
+VICE completed 98/102 cases
+VICE completed 99/102 cases
+VICE completed 100/102 cases
+VICE completed 101/102 cases
+VICE completed 102/102 cases
+PASS syntax-rules-basic
+PASS syntax-rules-zero-ellipsis
+PASS syntax-rules-list-ellipsis
+PASS syntax-rules-dotted-pattern
+PASS syntax-rules-nonfinal-ellipsis
+PASS syntax-rules-nested-ellipsis
+PASS syntax-rules-flatten-ellipsis
+PASS syntax-rules-hygienic-binder
+PASS syntax-rules-definition-site-procedure
+PASS syntax-rules-definition-site-value
+PASS syntax-rules-definition-site-location
+PASS syntax-rules-unbound-literal
+PASS syntax-rules-shadowed-literal
+PASS syntax-rules-multiple-rules
+PASS syntax-rules-quoted-introduced-symbol
+PASS syntax-rules-custom-ellipsis
+PASS syntax-rules-vector-pattern
+PASS syntax-rules-vector-template
+PASS let-syntax-local
+PASS let-syntax-outer-definition-context
+PASS letrec-syntax-mutual
+PASS macro-value-shadowing
+PASS core-syntax-value-shadowing
+PASS macro-generating-macro
+PASS macro-no-matching-rule
+PASS macro-duplicate-pattern-variable
+PASS macro-mismatched-ellipsis-lengths
+PASS macro-variable-outside-ellipsis
+PASS syntax-datum-preserves-raw-identity
+PASS syntax-datum-preserves-raw-cycle
+PASS syntax-datum-clones-scoped-cycle
+PASS syntax-rules-empty-outer-groups
+PASS syntax-rules-ellipsis-listed-literal
+PASS syntax-rules-literal-ellipsis-is-not-repeat
+PASS syntax-rules-underscore-listed-literal
+PASS syntax-rules-dotted-after-repetition
+PASS syntax-rules-improper-repetition-tail
+PASS syntax-rules-repeated-prefix-suffix-dotted
+PASS syntax-rules-literal-membership-is-bound-identity
+PASS syntax-rules-self-evaluating-vector-datum
+PASS case-basic
+PASS case-evaluates-key-once
+PASS case-arrow
+PASS case-hygiene
+PASS do-basic
+PASS do-parallel-step
+PASS do-omitted-step
+PASS letrec-star-sequential
+PASS letrec-star-mutual
+PASS define-values-proper
+PASS define-values-rest
+PASS define-values-symbol
+PASS define-values-zero
+PASS let-values-proper
+PASS let-values-parallel
+PASS let-values-dotted
+PASS let-star-values-sequential
+PASS let-values-count-error
+PASS guard-basic
+PASS guard-normal-multiple-values
+PASS guard-arrow
+PASS guard-reraise-continuable
+PASS parameterize-basic
+PASS parameterize-empty
+PASS parameterize-restores
+PASS parameterize-converts-once
+PASS parameterize-reentry-preserves-mutation
+PASS parameterize-multishot-outside-updates
+PASS parameterize-duplicate-order-restores
+PASS record-constructor-accessor
+PASS record-predicate-distinct-types
+PASS record-mutator
+PASS record-constructor-order
+PASS record-wrong-type-error
+PASS cond-expand-features
+PASS library-basic
+PASS library-private-bindings
+PASS library-shared-exported-location
+PASS library-export-rename
+PASS library-only
+PASS library-except
+PASS library-prefix
+PASS library-import-rename
+PASS library-nested-import-sets
+PASS library-prefixed-core-syntax
+PASS library-exported-macro
+PASS library-once-initialization
+PASS library-cond-expand
+PASS library-availability-feature
+PASS library-unknown-error
+PASS library-only-missing-error
+PASS library-unbound-export-error
+PASS library-circular-import-error
+PASS library-private-not-imported
+PASS eval-explicit-environment
+PASS eval-environment-isolation
+PASS interaction-environment-user-definitions
+PASS imported-binding-is-immutable
+PASS library-modifier-word-is-a-name
+PASS library-modifier-word-name-components
+PASS library-import-shadows-unimported-parent
+PASS library-import-conflicts-in-same-environment
+102/102 passed under real VICE

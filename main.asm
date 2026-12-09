@@ -388,12 +388,14 @@ init_next_table:
     bne init_primitive_loop
 init_library:
     jsr ports_init
+    jsr float_init
+    jsr gfx_init
     jsr bootstrap_unpack
     lda #<library_source
     sta src
     lda #>library_source
     sta src+1
-    jsr run_source
+    jsr run_bootstrap_source
     lda #0
     sta bootstrap_source_active
     ; Standard procedures retain the bootstrap environment; user definitions
@@ -416,6 +418,7 @@ init_library:
     sta global_env
     lda val+1
     sta global_env+1
+init_runtime_done:
     rts
 
 boot_name:
@@ -445,6 +448,36 @@ boot_advance:
     bcc boot_advance_done
     inc boot_ptr+1
 boot_advance_done:
+    rts
+
+; Bootstrap modules contain definitions, not submitted user programs. Read
+; and evaluate each definition before reading the next to bound AST storage.
+run_bootstrap_source:
+    tsx
+    stx error_saved_sp
+    lda #0
+    sta error_code
+boot_eval_next:
+    jsr rd_read
+    lda val
+    cmp #<eof_value
+    bne boot_eval_form
+    lda val+1
+    cmp #>eof_value
+    beq boot_eval_done
+boot_eval_form:
+    lda val
+    sta expr
+    lda val+1
+    sta expr+1
+    lda global_env
+    sta env
+    lda global_env+1
+    sta env+1
+    jsr evaluate
+    lda error_code
+    beq boot_eval_next
+boot_eval_done:
     rts
 
 run_source:
@@ -729,28 +762,6 @@ print_z_loop:
 print_z_done:
     rts
 
-.include "evaluator.asm"
-.include "syntax_extra.asm"
-.include "bootstrap.asm"
-.include "bootstrap_stream.asm"
-.include "lookup_cache.asm"
-.include "control.asm"
-.include "data.asm"
-.include "ports.asm"
-.include "macros.asm"
-.include "base_more.asm"
-.include "reader.asm"
-.include "reader_labels.asm"
-.include "reader_extra.asm"
-.include "reader_numbers.asm"
-.include "printer.asm"
-.include "graph_writer.asm"
-.include "equality_reu.asm"
-.include "runtime.asm"
-.include "primitives.asm"
-.include "reu.asm"
-.include "heap_reu.asm"
-
 .align 2
 .fill 1,0
 nil_value: .byte T_NIL,0,0,0,0,0,0,0
@@ -768,7 +779,7 @@ global_roots_end:
 boot_ptr: .word 0
 boot_table_index: .byte 0
 boot_syntax_phase: .byte 0
-boot_primitive_tables: .word primitive_table,control_primitive_table,data_primitive_table,ports_primitive_table,macro_primitive_table,base_primitive_table,0
+boot_primitive_tables: .word primitive_table,control_primitive_table,data_primitive_table,ports_primitive_table,macro_primitive_table,base_primitive_table,float_primitive_table,numeric_fast_primitive_table,gfx_primitive_table,0
 print_ptr: .word 0
 io_char: .byte 0
 error_reporting: .byte 0
@@ -794,6 +805,32 @@ continue_prompt: .null "  "
 error_text: .null "ERROR "
 input_error_text: .null 13,"INPUT TOO LONG",13
 library_source:
-.binary "build/prelude.pack"
+    .byte 0 ; Packed source is installed in REU by the self-contained loader.
+
+.include "float.asm"
+.include "numeric_fast.asm"
+.include "graphics.asm"
+.include "evaluator.asm"
+.include "syntax_extra.asm"
+.include "bootstrap.asm"
+.include "bootstrap_stream.asm"
+.include "lookup_cache.asm"
+.include "control.asm"
+.include "data.asm"
+.include "ports.asm"
+.include "macros.asm"
+.include "base_more.asm"
+.include "reader.asm"
+.include "reader_labels.asm"
+.include "reader_extra.asm"
+.include "reader_numbers.asm"
+.include "printer.asm"
+.include "graph_writer.asm"
+.include "equality_reu.asm"
+.include "runtime.asm"
+.include "primitives.asm"
+.include "reu.asm"
+.include "heap_reu.asm"
+
 program_end:
 .cerror program_end > TOKEN_BUFFER,"Program overlaps input/work buffers"

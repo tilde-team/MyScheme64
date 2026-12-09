@@ -1,0 +1,332 @@
+Using matching initialized VICE/REU snapshot
+VICE completed 0/241 cases
+VICE completed 1/241 cases
+VICE completed 7/241 cases
+VICE completed 12/241 cases
+VICE completed 17/241 cases
+VICE completed 22/241 cases
+VICE completed 27/241 cases
+VICE completed 30/241 cases
+VICE completed 33/241 cases
+VICE completed 36/241 cases
+VICE completed 40/241 cases
+VICE completed 43/241 cases
+VICE completed 47/241 cases
+VICE completed 52/241 cases
+VICE completed 54/241 cases
+VICE running (23s); cases-vice.log
+VICE running (38s); cases-vice.log
+VICE completed 55/241 cases
+VICE running (63s); cases-vice.log
+VICE running (79s); cases-vice.log
+VICE completed 56/241 cases
+VICE completed 60/241 cases
+VICE completed 67/241 cases
+VICE completed 73/241 cases
+VICE completed 78/241 cases
+VICE completed 84/241 cases
+VICE completed 89/241 cases
+VICE completed 94/241 cases
+VICE completed 99/241 cases
+VICE completed 104/241 cases
+VICE completed 108/241 cases
+VICE completed 113/241 cases
+VICE completed 115/241 cases
+VICE completed 117/241 cases
+VICE completed 119/241 cases
+VICE completed 121/241 cases
+VICE completed 124/241 cases
+VICE completed 128/241 cases
+VICE completed 132/241 cases
+VICE completed 137/241 cases
+VICE completed 140/241 cases
+VICE completed 143/241 cases
+VICE completed 147/241 cases
+VICE completed 151/241 cases
+VICE completed 154/241 cases
+VICE completed 157/241 cases
+VICE completed 158/241 cases
+VICE completed 159/241 cases
+VICE completed 160/241 cases
+VICE completed 161/241 cases
+VICE completed 164/241 cases
+VICE completed 166/241 cases
+VICE completed 168/241 cases
+VICE completed 170/241 cases
+VICE completed 171/241 cases
+VICE completed 174/241 cases
+VICE completed 176/241 cases
+VICE completed 179/241 cases
+VICE completed 180/241 cases
+VICE completed 184/241 cases
+VICE completed 187/241 cases
+VICE completed 190/241 cases
+VICE completed 195/241 cases
+VICE completed 196/241 cases
+VICE completed 200/241 cases
+VICE completed 203/241 cases
+VICE completed 206/241 cases
+VICE completed 208/241 cases
+VICE completed 210/241 cases
+VICE completed 211/241 cases
+VICE completed 213/241 cases
+VICE completed 214/241 cases
+VICE completed 216/241 cases
+VICE completed 217/241 cases
+VICE completed 220/241 cases
+VICE completed 221/241 cases
+VICE completed 222/241 cases
+VICE completed 223/241 cases
+VICE completed 225/241 cases
+VICE completed 226/241 cases
+VICE completed 228/241 cases
+VICE completed 229/241 cases
+VICE completed 232/241 cases
+VICE completed 234/241 cases
+VICE completed 237/241 cases
+VICE completed 238/241 cases
+VICE completed 239/241 cases
+VICE completed 240/241 cases
+VICE completed 241/241 cases
+PASS integer-zero
+PASS integer-negative
+PASS integer-bound-min
+PASS integer-bound-max
+PASS true
+PASS false
+PASS quote-empty
+PASS quote-symbol
+PASS quote-list
+PASS quote-dotted-pair
+PASS string-literal
+PASS comment-reader
+PASS add-empty
+PASS add-many
+PASS add-signed
+PASS subtract
+PASS unary-minus
+PASS multiply-empty
+PASS multiply-signed
+PASS numeric-equal
+PASS numeric-not-equal
+PASS numeric-less
+PASS numeric-greater
+PASS false-only-false
+PASS zero-is-true
+PASS nil-is-true
+PASS if-does-not-eval-unselected
+PASS begin-sequencing
+PASS lambda-application
+PASS lexical-scope
+PASS closure-capture
+PASS closure-mutation
+PASS global-mutation
+PASS recursive-factorial
+PASS variadic-lambda
+PASS dotted-lambda
+PASS cons
+PASS car
+PASS cdr
+PASS set-car
+PASS set-cdr
+PASS list
+PASS null-predicate
+PASS pair-predicate
+PASS symbol-predicate
+PASS integer-predicate
+PASS number-predicate-false
+PASS boolean-predicate
+PASS procedure-predicate
+PASS not-false
+PASS not-empty-list
+PASS symbol-interning
+PASS pair-identity-distinct
+PASS pair-identity-shared
+PASS tail-call-2000
+PASS mutual-tail-call
+PASS error-unbound-variable
+PASS error-car-type
+PASS error-too-few-args
+PASS error-too-many-args
+PASS error-add-overflow
+PASS error-integer-overflow
+PASS error-unexpected-close
+PASS error-unclosed-list
+PASS read-binary
+PASS read-octal
+PASS read-decimal
+PASS read-hexadecimal
+PASS read-exact-prefix
+PASS read-exact-hex-min
+PASS read-hex-exact
+PASS read-explicit-plus
+PASS read-long-true
+PASS read-long-false
+PASS read-boolean-case
+PASS read-datum-comment
+PASS read-nested-datum-comment
+PASS read-nested-block-comment
+PASS read-escaped-symbol-number
+PASS read-escaped-symbol-space
+PASS read-escaped-symbol-empty
+PASS read-escaped-symbol-bar
+PASS read-character
+PASS read-character-space
+PASS read-character-newline
+PASS read-character-null
+PASS read-character-open-paren
+PASS read-character-hex
+PASS read-string-escapes
+PASS read-string-nul
+PASS read-string-control
+PASS read-empty-string
+PASS read-nested-dotted
+PASS print-cyclic-cdr
+PASS print-cyclic-car
+PASS error-dotted-no-head
+PASS error-dotted-no-tail
+PASS error-dotted-extra-tail
+PASS error-unclosed-string
+PASS error-unclosed-escaped-symbol
+PASS error-unclosed-block-comment
+PASS error-datum-comment-eof
+PASS error-binary-invalid
+PASS error-hex-positive-overflow
+PASS error-negative-overflow
+PASS error-nested-datum-comment-depth
+PASS mul-negative-positive
+PASS mul-negative-negative
+PASS mul-min-one
+PASS mul-min-zero
+PASS mul-overflow
+PASS mul-many
+PASS quotient-pos
+PASS quotient-negative
+PASS quotient-negative-divisor
+PASS quotient-both-negative
+PASS quotient-min
+PASS quotient-overflow
+PASS divzero
+PASS remainder-negative
+PASS remainder-negative-divisor
+PASS modulo-negative
+PASS modulo-negative-divisor
+PASS modulo-min
+PASS abs-min-error
+PASS min
+PASS max
+PASS less-boundary
+PASS le-equal
+PASS ge-equal
+PASS eqv-int
+PASS equal-structure
+PASS equal-different
+PASS reverse
+PASS append-dotted
+PASS append-empty
+PASS list-ref
+PASS list-tail
+PASS list-improper
+PASS list-cycle
+PASS string-length
+PASS string-mutation
+PASS string-ref
+PASS make-string
+PASS string-constructor
+PASS string-append
+PASS substring
+PASS string-copy-range
+PASS string-equal
+PASS symbol-string-roundtrip
+PASS char-case
+PASS char-integer
+PASS cycle-equal
+PASS string-compare
+PASS num-string-min
+PASS num-string-binary
+PASS num-string-hex
+PASS string-num-min
+PASS string-num-max
+PASS string-num-overflow
+PASS string-num-binary
+PASS string-num-invalid
+PASS memq
+PASS memv
+PASS member
+PASS member-comparator
+PASS assq
+PASS assv
+PASS assoc
+PASS make-list-derived
+PASS list-set-derived
+PASS string-list-roundtrip
+PASS letstar-dependent-bindings
+PASS letstar-shadowed-location
+PASS letstar-empty-bindings
+PASS letstar-lexical-parent
+PASS letstar-initializer-side-effects
+PASS letstar-invalid-binding
+PASS letstar-missing-body
+PASS letrec-mutual-recursion
+PASS letrec-local-recursion
+PASS letrec-multiple-initializers
+PASS letrec-empty-bindings
+PASS letrec-missing-body
+PASS cond-select-clause
+PASS cond-test-only-value
+PASS cond-else-sequence
+PASS cond-arrow
+PASS cond-arrow-single-evaluation
+PASS cond-short-circuit
+PASS cond-else-must-be-last
+PASS cond-arrow-arity
+PASS when-true-sequence
+PASS when-false-short-circuit
+PASS unless-false-sequence
+PASS unless-true-short-circuit
+PASS syntax-tail-mutual-recursion
+PASS and-empty
+PASS and-value
+PASS and-short-circuit
+PASS or-empty
+PASS or-short-circuit
+PASS let-parallel-bindings
+PASS named-let-local-recursion
+PASS apply-list
+PASS apply-fixed-prefix
+PASS apply-closure
+PASS quasiquote-ordinary
+PASS quasiquote-unquote-top
+PASS quasiquote-unquote-dotted-tail
+PASS quasiquote-list-splice
+PASS quasiquote-empty-splice
+PASS quasiquote-only-splice
+PASS quasiquote-nested-level
+PASS quasiquote-nested-splice
+PASS quasiquote-shadowed-procedures
+PASS quasiquote-unquote-side-effects
+PASS quasiquote-splice-not-list
+PASS quasiquote-splice-as-whole
+PASS quasiquote-unquote-arity
+PASS quasiquote-circular-splice
+PASS r7rs-hygienic-macro
+PASS r7rs-local-syntax
+PASS r7rs-continuation
+PASS r7rs-multiple-values
+PASS r7rs-guard-and-raise
+PASS r7rs-parameter
+PASS r7rs-dynamic-wind
+PASS r7rs-record
+PASS r7rs-vector
+PASS r7rs-bytevector
+PASS r7rs-string-port
+PASS r7rs-string-input-port
+PASS r7rs-quasiquote
+PASS r7rs-datum-comment
+PASS r7rs-nested-comment
+PASS r7rs-datum-label-identity
+PASS r7rs-equal-cyclic
+PASS r7rs-let-values
+PASS r7rs-do
+PASS r7rs-case
+241/241 passed under real VICE

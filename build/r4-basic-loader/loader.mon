@@ -1,0 +1,16 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-basic-loader/monitor.log"
+log on
+break exec $0810
+break exec $0d14
+g
+r
+m $0801 $0815
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-basic-loader/entry-stack.prg" 0 $0100 $01ff
+g
+r
+g
+r
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-basic-loader/error.prg" 0 $0dfd $0dfd
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-basic-loader/screen.prg" 0 $0400 $07e7
+screenshot "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-basic-loader/screen.png" 2
+quit

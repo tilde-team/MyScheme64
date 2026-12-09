@@ -138,10 +138,10 @@
     "max_steps": 100000000
   },
   {
-    "name": "read-ratio-nonintegral",
-    "source": "3/2",
-    "error": true,
-    "max_steps": 100000000
+    "name": "read-ratio-nonintegral-inexact",
+    "source": "(let ((v 3/2)) (and (inexact? v) (= v 1.5)))",
+    "max_steps": 100000000,
+    "expect": "#t"
   },
   {
     "name": "read-ratio-zero-divisor",
@@ -372,9 +372,9 @@
     "max_steps": 200000000
   },
   {
-    "name": "string-false-fractional-ratio",
-    "source": "(string->number \"3/2\")",
-    "expect": "#f",
+    "name": "string-inexact-fractional-ratio",
+    "source": "(let ((v (string->number \"3/2\"))) (and (inexact? v) (= v 1.5)))",
+    "expect": "#t",
     "max_steps": 200000000
   },
   {

@@ -25,8 +25,9 @@ $startAddress = Read-BuildLabel 'start'
 $inputAddress = Read-BuildLabel 'getchar'
 $programEnd = Read-BuildLabel 'program_end'
 $programBytes = [System.IO.File]::ReadAllBytes($program)
+$isWrappedProgram = $programBytes.Length -ge 17 -and $programBytes[14] -eq 77 -and $programBytes[15] -eq 83 -and $programBytes[16] -eq 50
 if ($programBytes.Length -lt 3 -or
-    ($programBytes[0] + 256 * $programBytes[1] + $programBytes.Length - 2) -ne $programEnd) {
+    (-not $isWrappedProgram -and ($programBytes[0] + 256 * $programBytes[1] + $programBytes.Length - 2) -ne $programEnd)) {
     throw 'The PRG and labels do not match; rebuild before launching VICE.'
 }
 

@@ -20,13 +20,13 @@ their protected library environment when user globals are redefined.
 ## Libraries and extensions
 
 Provided standard libraries are `(scheme base)`, `(scheme read)`,
-`(scheme write)`, `(scheme eval)`, and `(scheme repl)`. Other optional
-standard libraries are omitted. In particular, this release does not
-advertise `(scheme char)`, `(scheme inexact)`, `(scheme complex)`,
-`(scheme file)`, or `(scheme lazy)`. Optional libraries may be omitted
-under [R7RS 1.3.1](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-3.html#node_sec_1.3.1).
-The built-in registry checks that every declared export is bound; this
-interface check is separate from the semantic tests reported below.
+`(scheme write)`, `(scheme eval)`, `(scheme repl)`, and `(scheme inexact)`.
+Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`, and
+`(myscheme plot)`. Other optional standard libraries are omitted, including
+`(scheme char)`, `(scheme complex)`, `(scheme file)`, and `(scheme lazy)`.
+Optional libraries may be omitted under
+[R7RS 1.3.1](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-3.html#node_sec_1.3.1).
+Export-presence checks and semantic tests are separate validation steps.
 
 The interactive environment also provides native C64 SEQ file helpers
 and the REU extensions. `include`, `include-ci`, and library inclusion
@@ -45,22 +45,32 @@ It does not claim `exact-closed`, a full numeric tower, or full Unicode.
 
 ## Numeric and character profile
 
-All represented numbers are **exact integers from -32768 to 32767**.
-The numeric type predicates reflect the integer/rational/real/complex
-subtype relationship. Operations return the mathematically correct
-representable result or raise an implementation restriction; they do
-not silently wrap, truncate a nonintegral quotient, or relabel an exact
-number as inexact. `inexact` reports an unsupported representation.
-Radix integer forms, integral ratios, and explicit-exact decimal/exponent
-forms with representable integer values are accepted. Inexact constants,
-nonintegral rationals, and non-real complex values are outside this profile.
+Exact integers remain **-32768..32767**. Inexact finite reals use the
+C64 BASIC five-byte representation with a 32-bit significand (about nine
+decimal digits). Its nonzero magnitude range is approximately
+`2.94e-39`..`1.70e38`. Arithmetic and transcendental functions run the C64
+ROM on the 6510. Mixed operations produce inexact values; exact-only
+operations retain their checked behavior. `/` retains an exact integral
+result when representable and otherwise may produce an inexact result.
+
+The reader accepts decimal/exponent notation, explicit `#i` constants,
+inexact radix integers, and ratios. Explicit `#e` values must fit the exact
+profile. Nonintegral exact rationals, non-real complex numbers, infinities,
+and NaNs are not represented. Overflow/domain errors raise exceptions;
+underflow can yield inexact zero. `exact` on an inexact value can report a
+restriction when the exact result is unavailable.
+
+`write` and `number->string` preserve stored float bits on reading back.
+When BASIC's short decimal output cannot do that, they use legal `#iN/D`
+notation. The ratio parser normalizes large integer components before
+floating division; components are limited to 192 bits. The extension
+`number->decimal-string` supplies short human-readable display text.
+See [numeric implementation and examples](FLOATING-POINT.md).
 
 [R7RS 6.2.3](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-8.html#node_sec_6.2.3)
-allows a coherent subset of the numeric tower and restricted ranges;
+permits a coherent subset of the numeric tower and restricted ranges;
 [6.2.7](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-8.html#node_sec_6.2.7)
-describes conversion when a representation cannot be supplied. Every
-required numeric identifier is bound; numeric restrictions are distinct
-from missing procedures.
+describes conversions when a representation cannot be supplied.
 
 Characters cover **U+0000..U+00FF**, including the complete required ASCII
 repertoire. Character integers use those Unicode scalar values.
@@ -82,7 +92,7 @@ The minimum character requirements appear in
 | --- | --- |
 | REU | 16 MiB required |
 | Heap | 32767 eight-byte cells in REU `$FC0000..$FFFFFF` |
-| Public raw REU storage | 494 x 32768 bytes, `$000000..$F6FFFF` |
+| Public raw REU storage | 480 x 32768 bytes, `$000000..$EFFFFF` |
 | Exact integers and sequence indices | -32768..32767; indices nonnegative |
 | String or symbol length | 255 characters/bytes |
 | Reader nesting | 47 active container/quotation/comment frames |
@@ -102,9 +112,17 @@ Storage exhaustion reports an implementation restriction. A final
 allocation-failure fallback returns to the REPL if an exception object
 cannot itself be allocated.
 
-REU regions `$F70000..$FBFFFF` hold cyclic equality work, the collector
-worklist, environment lookup cache, and graph-writer flags/labels.
-Public REU operations reject these regions and the heap banks.
+The upper 1 MiB is private: F0/F1 contain expanded bootstrap source;
+F2 contains the graphics canvas and presentation backups; F3/F4 hold flood
+work storage; F5/F6 contain packed load assets; F7..FB hold equality, GC,
+8192 binding-cache entries, and writer work; FC..FF hold objects. Public
+REU operations reject all these banks.
+
+The self-contained PRG uses a native LZ/Huffman loader and remains below
+D000 when loaded. It stages assets in REU, expands resident code below
+C000, and streams up to 128 KiB of bootstrap source. Bootstrap definitions
+are read/evaluated individually to reduce peak storage; submitted user
+programs retain whole-sequence continuation semantics.
 
 `write` uses datum labels when cycles require them and does not label
 acyclic sharing. `write-shared` preserves all repeated pairs/vectors;
@@ -112,46 +130,45 @@ acyclic sharing. `write-shared` preserves all repeated pairs/vectors;
 data, as permitted by its specification. Opaque procedures, ports,
 continuations, and records have diagnostic printed representations.
 
-## Verified executable
+## Graphics, plotting, and turbo
 
-The final PRG is 46188 bytes, SHA-256:
+All graphics, statistics, sampling, contour construction, 3D projection, and
+rasterization run on the C64. The framebuffer is a 320x200 binary bitmap
+with two global C64 palette colors. An explicit blocking presentation saves
+and restores CC00..FFFF in REU so the live Scheme stack and continuations
+survive. A key returns to the text REPL. Ultimate turbo controls are opt-in,
+probe for exposed hardware registers, and return false on ordinary VICE.
+Physical Ultimate clock changes have not been tested.
 
-`1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e`
+See [graphics/turbo](../GRAPHICS.txt) and [plotting](PLOTTING.md). Native
+plot families cover all the specifically requested chart types and several
+additional styles. This is **not complete gnuplot compatibility**: there is
+no gnuplot command-language interpreter, terminal/plugin emulation, or full
+interactive gnuplot feature set. No host renderer is used.
 
-Reports record the executable hash and input-suite hashes. The release
-validation matrix is finalized in `build/release-validation.json`.
+## Executable and validation evidence
 
-| Validation | Cases | Report |
-| --- | ---: | --- |
-| Core, reader, runtime, REU, collection, required-feature probes, data, ports, syntax | 345 | `build/classic-final-results.json` |
-| Numeric reader, adversarial audit, control, remaining base procedures | 270 | `build/control-final-results.json` |
-| Hygienic macros, derived forms, library behavior | 102 | `build/macros-libraries-final-results.json` |
-| Independent Chibi R7RS profile | 702 | `build/chibi-final-results.json` |
-| Native isolated reader/graph writer | 23 | `build/reader-native-results.json` |
-| Direct collector graph shapes, each collected twice | 3 | `build/gc-direct/worklist-results.json` |
-| Native REPL input-buffer boundaries | 7 | `build/repl-boundary-results.json` |
-| Real 1541-II disk inclusion and library inventory | 13 | `build/disk-includes-final-results.json` |
-| Native disk-extension EOF and NUL-byte checks | 3 | `build/disk-raw-final-results.json` |
-| BASIC PRG loader through `SYS 2064` | 1 scenario | `build/vice-loader-results.json` |
-| Unmodified PRG with actual C64 ROM keyboard/screen and last public REU byte | 1 scenario | `build/vice-smoke-results.json` |
+The current packaged executable hash, byte count, compiler, and matching
+report inventory are in `build/release-validation.json`. The build's
+`myscheme-image.json` also records the packed and native image hashes.
+`SHA256SUMS.json` covers packaged source, artifacts, reports, and examples.
 
-The 717 authored Scheme cases include all 20 original required-feature
-probes. The 702 independent groups contain 718 assertion sites; some
-groups perform multiple comparisons. These counts describe test inputs,
-not a count of proven language requirements.
+Validation includes the existing authored R7RS suites, focused float
+arithmetic/reader/format/error tests, native graphics/shape tests, native
+plot tests, bitmap RAM restoration with continuation resumption, disk
+inclusion, ROM keyboard/screen, and actual BASIC loader checks. Individual
+reports carry their binary and suite hashes. Results from earlier
+candidates are not represented as final-executable results.
 
-The native VICE runner executes the assembled PRG with a real 16 MiB
-REU model and C64 ROMs, restoring a complete initialized machine snapshot
-for each case. Only its test output path is redirected to a recorder;
-reading, expansion, evaluation, ports, collection, and DMA remain native
-6510 instructions. The ROM smoke check uses the original output path.
-The isolated low-level tools use py65 NMOS 6502 instruction execution
-and immediate DMA modeling, without initializing the Scheme bootstrap.
-VICE checks expected results/errors and required collection events, with
-an emulated-cycle limit. The JSON fields `max_steps` and `max_vstack_bytes`
-are py65 harness assertions; VICE does not measure those instruction-count
-or stack-high-water bounds. Completing the long tail-call cases does
-exercise the runtime's enforced 4 KiB stack limit.
+The native VICE runner executes the assembled 6510 with real C64 ROMs and
+a 16 MiB REU, restoring an initialized snapshot before each source case.
+Only test character output is redirected to a recorder. ROM, disk, and
+presentation smoke checks separately use actual I/O. VICE uses wall-time
+watchdogs; a fixed cycle cap is inappropriate for larger native plots.
+The JSON fields `max_steps` and `max_vstack_bytes` are assertions of the
+optional py65 harness, not VICE instruction/stack measurements.
+
+Passing tests provide regression evidence, not formal certification.
 
 ## Independent upstream coverage
 
@@ -169,7 +186,11 @@ numeric/character limits before interpreter results are available.
 Expected expressions, enclosing lexical context, and needed setup are
 preserved. `tests/chibi-profile-audit.json` records source spans, reasons,
 helper provenance, and export inventory; regeneration is deterministic.
-The upstream profile conservatively uses ASCII even though this runtime
+This retained 702-group selection is the original exact16/ASCII compatibility
+baseline. Its historical omitted-library/numeric filters intentionally do
+not describe all the newly implemented inexact features; focused float and
+plot suites provide that additional coverage. The baseline uses ASCII
+even though this runtime
 also represents Latin-1 characters. Additional authored tests cover
 Latin-1 UTF-8 conversion.
 
@@ -180,10 +201,9 @@ mentions nor passing examples prove exhaustive semantic coverage.
 
 ## Practical validation limits
 
-There are no known unfinished required language features in this release.
-Passing these suites is substantial regression evidence, not formal
-certification. Physical C64/Commodore 64 Ultimate hardware has not been
-tested; machine integration was checked in VICE. Startup executes about
-686 million CPU cycles because the complete Scheme bootstrap runs on
-the 6510. This is roughly 11-12 minutes at stock 1 MHz; the supplied
-launcher temporarily enables warp for that stage.
+Physical C64/Ultimate hardware has not been tested; machine integration is
+verified in VICE. Large retained scenes and grids are bounded by the 32767
+object handles even though framebuffer and runtime work storage use REU.
+Stock-speed initialization and complex plots can be slow; VICE warp or
+Ultimate turbo is recommended. Character repertoire, text length, stack,
+and reader limits remain as documented above.

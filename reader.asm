@@ -983,11 +983,17 @@ rd_number_prefix:
     clc
     rts
 rd_number_inexact:
-    lda #ERR_UNSUPPORTED
-    jmp sys_error
+    lda rd_flags
+    and #6
+    bne rd_syntax
+    lda rd_flags
+    ora #4
+    sta rd_flags
+    inc rd_index
+    jmp rd_number_prefix
 rd_number_exact:
     lda rd_flags
-    and #2
+    and #6
     bne rd_syntax
     lda rd_flags
     ora #2
@@ -1026,6 +1032,8 @@ rd_number_minus:
     inc rd_index
     inc rd_negative
 rd_number_first_digit:
+    jsr float_read_number
+    bcs rd_number_extended_done
     jsr rd_extended_number
     bcs rd_number_extended_done
     ldx rd_index

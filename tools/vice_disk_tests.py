@@ -34,7 +34,7 @@ def main() -> int:
     labels = read_labels(args.labels)
     program = args.prg.read_bytes()
     digest = hashlib.sha256(program).hexdigest()
-    if int.from_bytes(program[:2], 'little') + len(program)-2 != labels['program_end']:
+    if int.from_bytes(program[:2], 'little') + len(program)-2 != labels['program_end'] and program[14:17] != b'MS2':
         parser.error('PRG and labels are from different builds')
     frozen = work/('program-'+digest[:16]+'.prg')
     frozen.write_bytes(program)

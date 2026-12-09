@@ -1,0 +1,831 @@
+{
+  "passed": 102,
+  "total": 102,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "build\\r4-regression-groups\\suites\\macros.json": "f6ee1acf68390aec08cc6b9e3286fa821eda3026ef9e6fd29af3f3f7f73333a3",
+    "build\\r4-regression-groups\\suites\\derived.json": "b36a0fac4f67757aa69c0f104a0cfdd2f2aed032212e3e19407ca9e8e8e54178",
+    "build\\r4-regression-groups\\suites\\libraries.json": "ced2e2decd80798b1bf54dc5b1dcf23a8c8d9f17290a5d227c14d41c53efb042"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 772.84,
+  "tests": [
+    {
+      "name": "syntax-rules-basic",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-zero-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "()",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-list-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-dotted-pattern",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-nonfinal-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) 42)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-nested-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) () (3 4 5))",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "syntax-rules-flatten-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3 4)",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "syntax-rules-hygienic-binder",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(42 1)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-definition-site-procedure",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-definition-site-value",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-definition-site-location",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-unbound-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-shadowed-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-multiple-rules",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-quoted-introduced-symbol",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-custom-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-vector-pattern",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(1 2 3)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-vector-template",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-syntax-local",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-syntax-outer-definition-context",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "0",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "letrec-syntax-mutual",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "macro-value-shadowing",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "core-syntax-value-shadowing",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "macro-generating-macro",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "macro-no-matching-rule",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "macro-duplicate-pattern-variable",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "macro-mismatched-ellipsis-lengths",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "macro-variable-outside-ellipsis",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-datum-preserves-raw-identity",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "syntax-datum-preserves-raw-cycle",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "syntax-datum-clones-scoped-cycle",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(#t #t #f #f)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-empty-outer-groups",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "(() () ())",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-ellipsis-listed-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-literal-ellipsis-is-not-repeat",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-underscore-listed-literal",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-dotted-after-repetition",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2 3) ())",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-improper-repetition-tail",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) 3)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-repeated-prefix-suffix-dotted",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "((1 2) 3 ())",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-literal-membership-is-bound-identity",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "bound-identifier=?",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "syntax-rules-self-evaluating-vector-datum",
+      "suite": "macros.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "case-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "case-evaluates-key-once",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "case-arrow",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "case-hygiene",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "do-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "do-parallel-step",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(2 1)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "do-omitted-step",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "letrec-star-sequential",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "letrec-star-mutual",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "define-values-proper",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "define-values-rest",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(20 (21 22))",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "define-values-symbol",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(20 22)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "define-values-zero",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-values-proper",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-values-parallel",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-values-dotted",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(1 (2 3))",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-star-values-sequential",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "let-values-count-error",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "guard-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "guard-normal-multiple-values",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "guard-arrow",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "guard-reraise-continuable",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-basic",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-empty",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-restores",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-converts-once",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(42 2)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-reentry-preserves-mutation",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "((42 42) 5)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-multishot-outside-updates",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "((42 42 42) 6)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "parameterize-duplicate-order-restores",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(2 0)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "record-constructor-accessor",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "record-predicate-distinct-types",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(#t #f)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "record-mutator",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "record-constructor-order",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "(22 20)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "record-wrong-type-error",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 1
+    },
+    {
+      "name": "cond-expand-features",
+      "suite": "derived.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-basic",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-private-bindings",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-shared-exported-location",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-export-rename",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-only",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-except",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-prefix",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-import-rename",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-nested-import-sets",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-prefixed-core-syntax",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-exported-macro",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-once-initialization",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-cond-expand",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-availability-feature",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-unknown-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-only-missing-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 2
+    },
+    {
+      "name": "library-unbound-export-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-circular-import-error",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-private-not-imported",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 4,
+      "garbage_collections": 1
+    },
+    {
+      "name": "eval-explicit-environment",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "eval-environment-isolation",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 4,
+      "garbage_collections": 1
+    },
+    {
+      "name": "interaction-environment-user-definitions",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "imported-binding-is-immutable",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-modifier-word-is-a-name",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-modifier-word-name-components",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-import-shadows-unimported-parent",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "library-import-conflicts-in-same-environment",
+      "suite": "libraries.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 2
+    }
+  ]
+}

@@ -1,142 +1,176 @@
 # MyScheme64
 
-A native Commodore 64 / 6510 implementation of R7RS-small, written in
-64tass assembly. A **16 MiB REU is required**. The release implements the
-complete 238-identifier `(scheme base)` interface, hygienic macros,
-reusable continuations, multiple values, dynamic winding, exceptions,
-parameters, records, libraries, and textual/binary ports.
+Native 6510 Scheme for the Commodore 64, VICE, and Commodore 64 Ultimate,
+with **16 MiB REU required**. The runtime implements the R7RS-small base
+interface, finite floating-point arithmetic, C64 graphics, and native plots.
+All calculations and rendering run on the C64; no desktop backend is used.
 
-The numeric profile is exact signed 16-bit integers; characters cover
-U+0000 through U+00FF. Unsupported numeric results and exhausted resources
-raise implementation restrictions. See [CONFORMANCE.md](docs/CONFORMANCE.md)
-for the precise profile, validation evidence, and platform limits.
+The illustrated [MyScheme Usage Guide](docs/MyScheme-Usage-Guide.pdf) covers
+startup, Scheme programming, the full base reference, floating point,
+graphics, plotting, REU access, and Ultimate turbo controls.
+
+The plotting library includes points, connected lines, function/parametric/
+polar curves, contours, 3D wire meshes and surfaces, box plots, pies, bars,
+histograms, heatmaps, error bars, vectors, steps, impulses, filled curves,
+candlesticks/OHLC, labels, bubbles, and multiplots. It is a Scheme API:
+**it does not implement the gnuplot language or complete gnuplot feature parity**.
+The canvas is a 320x200 binary bitmap with two global C64 palette colors.
 
 ## Run
 
-`myscheme.prg` and `build/myscheme.prg` are the same self-contained program.
-`myscheme.d64` contains that PRG under the name `MYSCHEME`.
+The release in `MyScheme` contains `myscheme.prg`, the same program in
+`build/myscheme.prg`, and a D64 disk with that program and examples.
+`myscheme-turbo.prg` is the optional Ultimate startup-turbo variant.
 
 ```powershell
 ./run-vice.ps1
 ```
 
-The launcher enables a 16 MiB REU and uses warp while initializing the
-Scheme libraries, then restores normal speed at the first keyboard prompt.
-The default VICE installation is `../GTK3VICE-3.10-win64/bin/x64sc.exe`;
-override it with `-Vice`. Startup executes substantial Scheme bootstrap
-code (about 686 million CPU cycles, or 11-12 minutes at stock 1 MHz).
-On a Commodore 64 Ultimate, enable the
-16 MiB REU, load the PRG, and `RUN`; turbo is recommended for startup.
-The BASIC loader invokes `SYS 2064`. Reset to leave the interpreter.
+The launcher enables the 16 MiB REU and uses VICE warp for initialization,
+then returns to normal speed at the first prompt. Its default executable is
+`../GTK3VICE-3.10-win64/bin/x64sc.exe`; override with `-Vice`.
+On the Ultimate, enable its REU, load the PRG, and `RUN` (`SYS 2064`).
+Initialization executes substantial Scheme code and is slow at stock 1 MHz;
+turbo is recommended. Reset the machine to exit.
 
-At `>` enter Scheme and press Return. A submission may span lines when
-parentheses, strings, escaped identifiers, or block comments remain open.
-The editor uses the lower/upper character set: unshifted letters enter
-lowercase Scheme text, and shifted letters enter uppercase text.
+At `>` enter complete forms and press Return. Unclosed parentheses,
+strings, escaped identifiers, and block comments continue across lines.
+
+## Floating point
 
 ```scheme
-(+ 20 22)
-(import (scheme base) (scheme read) (scheme write))
-(define-syntax swap!
-  (syntax-rules () ((_ a b) (let ((tmp a)) (set! a b) (set! b tmp)))))
-(call-with-values (lambda () (values 20 22)) +)
-(guard (e (else 'caught)) (error "example"))
-(let ((p (open-output-string))) (write '#(1 2 3) p) (get-output-string p))
-(reu-u8-set! 493 32767 42)
-(reu-u8-ref 493 32767)
+(+ 1.5 2.25)
+(/ 3 2)
+(import (scheme inexact) (myscheme numeric))
+(number->decimal-string (sqrt 2))
+(sin 0.5)
 ```
 
-The REU extensions expose **494 banks of 32768 bytes**, bank 0..493,
-offset 0..32767, byte value 0..255. `(reu-bank-count)` returns 494.
-The last public address is `$F6FFFF`; the upper 576 KiB is reserved for
-the heap and runtime tables. Reserved banks cannot be accessed through
-these extensions. Public REU bytes are raw storage, not Scheme roots.
+The first results are `3.75`, `1.5`, and `"1.41421356"`.
+Exact integers retain the range -32768..32767. Inexact reals use the C64
+BASIC five-byte format (32-bit significand, about nine decimal digits),
+with approximate nonzero magnitudes `2.94e-39`..`1.70e38`.
+Write `32768.0` or `#i32768` when an inexact large integer is intended.
+NaNs, infinities, non-real complex numbers, and nonintegral exact rationals
+are not represented. Numeric overflow and domain errors raise exceptions.
 
-`include` and `include-ci` read Commodore DOS SEQ files on device 8.
-Mount a D64 using 1541/1541-II drive emulation; the tiny-file EOF
-workaround uses that DOS's `M-R` metadata interface. Other IEC file
-backends have not been validated.
+`number->string`/`write` preserve floating-point bits on reading back,
+using a standard `#iN/D` representation when a short decimal cannot do so.
+`number->decimal-string` provides short display text for people and labels.
+See [floating-point details](docs/FLOATING-POINT.md).
 
-## Build
+## Graphics and plots
 
-Requires Python 3 (standard library only) and the requested
-`../64tass-1.60.3243/64tass.exe`:
+```scheme
+(import (myscheme graphics))
+(graphics-open)
+(graphics-clear 0)
+(graphics-color! 1 6)
+(draw-line! 0 0 319 199)
+(draw-circle! 160 100 40)
+(fill-ellipse! 80 100 30 15)
+(graphics-text! 16 16 "Scheme graphics")
+(graphics-show!)
+```
+
+`graphics-show!` displays the buffered image until a key is pressed, then
+restores the text display and interpreter RAM. Drawing is clipped to the
+canvas. See [graphics and turbo reference](GRAPHICS.txt).
+
+```scheme
+(import (scheme inexact) (myscheme plot))
+(define p (make-plot -3.2 3.2 -1.2 1.2
+  '((title . "SINE") (grid . #t))))
+(plot-function! p sin -3.14 3.14 32)
+(plot-show! p)
+```
+
+Plotting supports shared scenes, axes, labels, logarithmic transforms,
+clipping, sampling and multiple overlaid series. Modest sample counts and
+grids suit the C64 heap. See [plot API and limits](docs/PLOTTING.md) and
+[examples](examples/plot-gallery.scm). With the release disk mounted as
+device 8, `(include "plot-gallery.scm")` runs the gallery.
+
+## Ultimate turbo option
+
+Enable software control in the Ultimate's Turbo Mode menu first.
+
+```scheme
+(turbo-supported?)
+(turbo! 15)
+(turbo! 0)
+```
+
+The speed argument is a hardware index 0..15: index 15 selects 48 MHz on
+the original Ultimate64 or 64 MHz on Elite-II/C64 Ultimate models using
+that table. Ordinary VICE/C64 returns `#f` without writing turbo registers.
+Hardware clock changes have not been tested on a physical Ultimate.
+See the [official control register documentation](https://1541u-documentation.readthedocs.io/en/latest/config/turbo_mode.html).
+
+To opt in before Scheme initialization, load the supplied
+`myscheme-turbo.prg`, or rebuild with `./build.ps1 -UltimateTurboIndex 15`.
+The ordinary `myscheme.prg` leaves startup turbo unchanged. Both variants
+check for exposed Ultimate registers before any turbo write.
+
+## Build and verify
+
+Python 3 and `../64tass-1.60.3243/64tass.exe` are required.
 
 ```powershell
 ./build.ps1
-```
-
-Override `-Assembler` or `-OutputDirectory` as needed. The script packs
-the Scheme bootstrap and assembles `main.asm`, creating the PRG, labels,
-and listing. There is no host interpreter in the resulting program.
-
-## Verify
-
-```powershell
 ./build.ps1 -Test
 ./build.ps1 -Conformance
-python tools/vice_smoke.py
 python tools/vice_loader.py
-python tools/vice_disk_tests.py --json build/disk-includes-final-results.json
+python tools/vice_smoke.py
+python tools/vice_graphics_smoke.py
 ```
 
-The native VICE suites run the assembled 6510 reader, evaluator, printer,
-collector, and REU DMA. They share a clean initialized machine snapshot
-and replace only ROM character output with a test recorder. The smoke
-check separately boots the unmodified program with actual C64 ROM input
-and output, injects a keyboard expression, and checks the last public REU
-byte. It saves `build/vice-screen.png` and monitor logs.
-
-The independent profile suite is generated from the vendored Chibi R7RS
-tests by `tools/extract_chibi_tests.py`. Its audit lists all 1106 upstream
-groups and the static reasons for the 404 exclusions; interpreter results
-are never used to choose tests. The 702 retained groups contain 718
-assertion sites. Preserve the upstream source and
-[BSD license](tests/vendor/chibi/COPYING) when redistributing.
-
-Optional direct machine-code checks require `py65==1.2.0`:
+To rebuild the optional startup-turbo PRG and the example disk after the
+ordinary build:
 
 ```powershell
-python tools/test_reader_native.py
-python tools/check_gc_graphs.py
-python tools/test_repl_boundaries.py
+python tools/pack_program.py --program-name myscheme-turbo.prg --ultimate-turbo-index 15
+python tools/make_disk.py
 ```
 
-The final release reports and exact executable hash are recorded in
-[the conformance report](docs/CONFORMANCE.md). Tests are evidence of
-behavior, not an exhaustive proof of every Scheme program.
+The build assembles `myscheme-native.prg`, compresses native code and the
+Scheme bootstrap using LZ/Huffman coding, and assembles the self-contained
+`myscheme.prg`. The loader stages both assets in REU before expanding native
+code. Its PRG stays below the C64 I/O area; resident code stays below C000.
+`myscheme-native.prg` is an intermediate image; run the packed PRG.
+The expanded Scheme source streams from REU and definitions are evaluated
+one at a time during initialization. User submissions retain ordinary
+whole-program continuation semantics.
 
-## Storage and implementation
+Native VICE tests execute the actual 6510 program with BASIC/KERNAL ROMs.
+The retained 702-case Chibi suite is an **exact16/ASCII compatibility
+baseline**, not a test of every newly supported floating-point input.
+Focused floating-point, graphics and plotting suites add that coverage.
+Preserve [Chibi's source and BSD license](tests/vendor/chibi/COPYING).
+See [conformance and verification](docs/CONFORMANCE.md) and the packaged
+`build/release-validation.json` for executable hashes and matching reports.
 
-Heap objects use 16-bit handles into **32767 eight-byte REU heap cells**;
-static constants use references to C64 RAM.
-A writeback page cache serves object access. Mark/sweep collection uses
-an iterative REU worklist; closures, continuations, ports, graph labels,
-and interned symbols participate in tracing. The C64 value/continuation
-stack is 4 KiB. Tail calls reuse continuation storage.
+## Memory
 
-| C64 address | Use |
+Values are 16-bit handles into 32767 eight-byte REU heap cells; collection
+uses an iterative REU worklist. The Scheme value stack is 4 KiB. Strings
+and symbols hold at most 255 bytes; characters cover U+0000..U+00FF.
+
+Public raw REU access has **480 banks**, each 32768 bytes, bank 0..479 and
+offset 0..32767. The last public byte is `$EFFFFF`; byte values are 0..255.
+`(reu-bank-count)` returns 480. The upper 1 MiB is reserved for runtime use.
+
+| Reserved REU | Use |
 | --- | --- |
-| `$0801`..`$BC6A` | BASIC loader, native runtime, packed bootstrap |
-| `$C000`..`$C0FF` | Token buffer |
-| `$C100`..`$C7FF` | Interactive submission buffer |
-| `$C800`..`$C8FF` | REU heap cache |
-| `$C900`..`$C9FF` | Bootstrap source cache |
-| `$CA00`..`$CBFF` | Symbol hash buckets |
-| `$CC00`..`$CCFF` | Reader datum labels |
-| `$E000`..`$EFFF` | Scheme value/continuation stack |
-| `$F000`..`$FFFF` | Embedding/test source buffer |
+| F00000..F1FFFF | Expanded Scheme bootstrap |
+| F20000..F2FFFF | Framebuffer, palette, presentation backups |
+| F30000..F4FFFF | Flood-fill work storage |
+| F50000..F6FFFF | Packed Scheme/native load assets |
+| F70000..FBFFFF | Equality, collector, binding cache, graph writer |
+| FC0000..FFFFFF | Scheme object heap |
 
-BASIC and KERNAL ROM are banked out during evaluation. ROM calls restore
-banking and preserve overlapping zero-page workspace. IRQs are enabled
-while waiting for keyboard input. The REU and the reserved RAM ranges
-belong to the interpreter while it runs.
-
-`main.asm` supplies startup, the REPL, and embedding entry points;
-`evaluator.asm`, `control.asm`, and `syntax_extra.asm` implement evaluation;
-`macros.asm`/`macros.scm` and `libraries.scm` implement expansion and imports.
-`reader*.asm`, `printer.asm`, and `graph_writer.asm` handle data;
-`data.asm`/`data.scm` and `ports.asm` supply aggregate types and I/O.
-`runtime.asm`, `heap_reu.asm`, `gc_mark.asm`, `lookup_cache.asm`, and
-`reu.asm` provide memory management and DMA. `architecture.inc` describes
-the ABI; `heap_access.inc` and `heap_stubs.inc` implement cached object access.
+CPU RAM C000..CCFF contains token/input buffers, REU cache, bootstrap cache,
+symbol buckets and datum labels; E000..EFFF is the Scheme stack and
+F000..FFFF is the embedding source buffer. Display temporarily saves
+CC00..FFFF in REU, presents bitmap RAM at E000, then restores it before
+Scheme resumes. BASIC/KERNAL workspaces are preserved around ROM calls.

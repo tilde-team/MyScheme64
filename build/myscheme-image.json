@@ -1,0 +1,11 @@
+{
+  "format": "MyScheme REU loader 2",
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "native_sha256": "084fe613b1583eb6807f4d070a002f0a3a03b0509ce2ce9ad6dfbe9be901a94b",
+  "native_bytes": 42339,
+  "native_packed_bytes": 27223,
+  "prelude_packed_bytes": 23139,
+  "program_bytes": 50964,
+  "native_end": 44386,
+  "ultimate_startup_turbo_index": -1
+}

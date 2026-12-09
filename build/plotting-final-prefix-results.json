@@ -1,0 +1,259 @@
+{
+  "passed": 9,
+  "total": 38,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 267.751,
+  "tests": [
+    {
+      "name": "plot-object-and-scene-order",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-coordinate-transform",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-logarithmic-transform",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-data-bounds",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-point-marker",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-line-clipping",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-line-gaps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-lines-and-points",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-post-steps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-impulses",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-filled-bars",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-filled-curves",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-error-bars",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-vectors-with-arrowheads",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-bubble-outline",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-candlestick",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-ohlc",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-box-and-whiskers",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-pie-wedges",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-quantile-linear-interpolation",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-histogram-last-bin-inclusive",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-histogram-render",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-sampling-discontinuity",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-parametric-sampling",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-polar-sampling",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-heatmap-dither",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-contour-interpolation",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-contour-saddle-determinant",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-wiremesh-both-directions",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-surface-fill",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-multiplot-preserves-panels-and-options",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-invalid-range-error",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-invalid-pie-error",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-invalid-viewport-error",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-filled-polygon-viewport-clipping",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-filled-polygon-fully-outside",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-parametric-exception-gap",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    },
+    {
+      "name": "plot-mapping-overflow-gap",
+      "suite": "plotting.json",
+      "passed": false,
+      "failure": "VICE did not reach this result checkpoint"
+    }
+  ]
+}

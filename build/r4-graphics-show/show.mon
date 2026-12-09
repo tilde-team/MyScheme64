@@ -1,0 +1,38 @@
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-verification-input/initialized.vsf"
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/monitor.log"
+log on
+delete
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0cd3 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $ff $0d $20 $c4 $0b $ad $fd $0d $d0 $07 $a9 $00 $85 $3f $20 $d9 $84 $4c $50 $cf
+r sp=$ff
+break exec $30c0
+break exec $316e
+break exec $31b9
+break exec $cf50
+ignore 2 3
+g $cf00
+bank ram
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/ram-before.prg" 0 $cc00 $ffff
+bank cpu
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/vic-before.prg" 0 $d011 $d021
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/cia-before.prg" 0 $dd00 $dd02
+disable 1
+g
+screenshot "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/graphics.png" 2
+disable 2
+> $0277 $0d
+> $00c6 $01
+g
+bank ram
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/ram-after.prg" 0 $cc00 $ffff
+bank cpu
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/vic-after.prg" 0 $d011 $d021
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/cia-after.prg" 0 $dd00 $dd02
+disable 3
+g
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/error.prg" 0 $0dfd $0dfd
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-graphics-show/output.prg" 0 $c100 $c7ff
+quit

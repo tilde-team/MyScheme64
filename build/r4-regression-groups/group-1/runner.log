@@ -1,0 +1,436 @@
+Using matching initialized VICE/REU snapshot
+VICE completed 0/270 cases
+VICE completed 1/270 cases
+VICE completed 5/270 cases
+VICE completed 7/270 cases
+VICE completed 9/270 cases
+VICE completed 10/270 cases
+VICE completed 12/270 cases
+VICE completed 15/270 cases
+VICE completed 16/270 cases
+VICE completed 17/270 cases
+VICE completed 19/270 cases
+VICE completed 20/270 cases
+VICE completed 22/270 cases
+VICE completed 24/270 cases
+VICE completed 25/270 cases
+VICE completed 26/270 cases
+VICE completed 27/270 cases
+VICE completed 29/270 cases
+VICE completed 30/270 cases
+VICE completed 31/270 cases
+VICE completed 33/270 cases
+VICE completed 34/270 cases
+VICE completed 35/270 cases
+VICE completed 36/270 cases
+VICE completed 37/270 cases
+VICE completed 38/270 cases
+VICE completed 39/270 cases
+VICE completed 40/270 cases
+VICE completed 41/270 cases
+VICE completed 42/270 cases
+VICE completed 43/270 cases
+VICE completed 44/270 cases
+VICE completed 45/270 cases
+VICE completed 46/270 cases
+VICE completed 47/270 cases
+VICE completed 48/270 cases
+VICE completed 50/270 cases
+VICE completed 51/270 cases
+VICE completed 53/270 cases
+VICE completed 54/270 cases
+VICE completed 55/270 cases
+VICE completed 56/270 cases
+VICE completed 57/270 cases
+VICE completed 58/270 cases
+VICE completed 59/270 cases
+VICE completed 60/270 cases
+VICE completed 61/270 cases
+VICE completed 62/270 cases
+VICE completed 63/270 cases
+VICE completed 64/270 cases
+VICE completed 65/270 cases
+VICE completed 66/270 cases
+VICE completed 67/270 cases
+VICE completed 68/270 cases
+VICE completed 69/270 cases
+VICE completed 70/270 cases
+VICE completed 71/270 cases
+VICE completed 73/270 cases
+VICE completed 75/270 cases
+VICE completed 76/270 cases
+VICE running (174s); cases-vice.log
+VICE completed 77/270 cases
+VICE completed 81/270 cases
+VICE completed 83/270 cases
+VICE completed 84/270 cases
+VICE completed 85/270 cases
+VICE completed 87/270 cases
+VICE completed 88/270 cases
+VICE completed 89/270 cases
+VICE completed 90/270 cases
+VICE completed 93/270 cases
+VICE completed 94/270 cases
+VICE completed 96/270 cases
+VICE completed 97/270 cases
+VICE completed 100/270 cases
+VICE completed 102/270 cases
+VICE completed 104/270 cases
+VICE completed 107/270 cases
+VICE completed 109/270 cases
+VICE completed 110/270 cases
+VICE completed 112/270 cases
+VICE completed 113/270 cases
+VICE completed 114/270 cases
+VICE completed 115/270 cases
+VICE completed 117/270 cases
+VICE completed 119/270 cases
+VICE completed 120/270 cases
+VICE completed 121/270 cases
+VICE completed 123/270 cases
+VICE completed 124/270 cases
+VICE completed 125/270 cases
+VICE completed 126/270 cases
+VICE completed 127/270 cases
+VICE completed 128/270 cases
+VICE completed 129/270 cases
+VICE completed 130/270 cases
+VICE completed 131/270 cases
+VICE completed 134/270 cases
+VICE completed 135/270 cases
+VICE completed 137/270 cases
+VICE completed 138/270 cases
+VICE completed 139/270 cases
+VICE completed 140/270 cases
+VICE completed 143/270 cases
+VICE completed 145/270 cases
+VICE completed 147/270 cases
+VICE completed 148/270 cases
+VICE completed 149/270 cases
+VICE completed 150/270 cases
+VICE completed 151/270 cases
+VICE completed 152/270 cases
+VICE completed 153/270 cases
+VICE completed 155/270 cases
+VICE completed 158/270 cases
+VICE completed 162/270 cases
+VICE completed 166/270 cases
+VICE completed 169/270 cases
+VICE completed 172/270 cases
+VICE completed 175/270 cases
+VICE completed 179/270 cases
+VICE completed 182/270 cases
+VICE completed 185/270 cases
+VICE completed 188/270 cases
+VICE completed 190/270 cases
+VICE completed 193/270 cases
+VICE completed 197/270 cases
+VICE completed 198/270 cases
+VICE completed 203/270 cases
+VICE completed 211/270 cases
+VICE completed 220/270 cases
+VICE completed 227/270 cases
+VICE completed 236/270 cases
+VICE completed 239/270 cases
+VICE completed 240/270 cases
+VICE completed 241/270 cases
+VICE completed 242/270 cases
+VICE completed 243/270 cases
+VICE completed 244/270 cases
+VICE completed 245/270 cases
+VICE completed 246/270 cases
+VICE completed 247/270 cases
+VICE completed 248/270 cases
+VICE completed 249/270 cases
+VICE completed 250/270 cases
+VICE completed 251/270 cases
+VICE completed 252/270 cases
+VICE completed 253/270 cases
+VICE completed 254/270 cases
+VICE completed 255/270 cases
+VICE completed 256/270 cases
+VICE completed 257/270 cases
+VICE completed 258/270 cases
+VICE completed 259/270 cases
+VICE completed 260/270 cases
+VICE completed 261/270 cases
+VICE completed 262/270 cases
+VICE completed 263/270 cases
+VICE completed 264/270 cases
+VICE completed 265/270 cases
+VICE completed 266/270 cases
+VICE completed 267/270 cases
+VICE completed 268/270 cases
+VICE completed 269/270 cases
+VICE completed 270/270 cases
+PASS add-final-result-representable
+PASS subtract-final-result-representable
+PASS multiply-final-sign-representable
+PASS multiply-late-zero
+PASS multiply-even-min-sign
+PASS multiply-signs
+PASS divide-exact
+PASS divide-many
+PASS divide-unary-one
+PASS divide-nonintegral-inexact
+PASS divide-zero
+PASS numeric-type-tower
+PASS numeric-type-false
+PASS exact-identity
+PASS inexact-conversion
+PASS fraction-parts
+PASS round-integral
+PASS floor-division-negative
+PASS floor-division-negative-divisor
+PASS truncate-division-negative
+PASS floor-quotient
+PASS floor-remainder-min
+PASS truncate-remainder-min
+PASS gcd-empty
+PASS gcd-many
+PASS gcd-min-representable
+PASS gcd-min-third-operand
+PASS gcd-min-unrepresentable
+PASS lcm-empty
+PASS lcm-many
+PASS lcm-late-zero
+PASS expt-zero-zero
+PASS expt-min-one
+PASS expt-negative-one-even-min
+PASS expt-negative-one-odd
+PASS expt-negative-fraction-inexact
+PASS expt-negative-zero
+PASS expt-negative-boundary
+PASS integer-sqrt-zero
+PASS integer-sqrt-perfect
+PASS integer-sqrt-max
+PASS integer-sqrt-negative
+PASS rationalize-positive
+PASS rationalize-negative
+PASS rationalize-cross-zero
+PASS map-shortest
+PASS map-three-inputs
+PASS map-empty-shortest
+PASS foreach-order
+PASS boolean-variadic-true
+PASS boolean-variadic-false
+PASS symbol-variadic-true
+PASS symbol-variadic-false
+PASS string-list-bounds
+PASS string-list-empty
+PASS string-list-invalid-bounds
+PASS string-fill-bounds
+PASS string-copy-overlap-right
+PASS string-copy-overlap-left
+PASS string-copy-capacity-error
+PASS string-map-multiple
+PASS string-foreach-multiple
+PASS string-number-explicit-radix
+PASS string-number-prefix-overrides-default
+PASS string-number-exact-before-radix
+PASS string-number-exact-after-radix
+PASS string-number-explicit-default-radix
+PASS string-number-inexact
+PASS string-number-malformed-prefix
+PASS string-number-overflow-false
+PASS string-number-invalid-false
+PASS map-single-input
+PASS foreach-single-input
+PASS add-large-cancellation
+PASS subtract-large-cancellation
+PASS gcd-extreme-coprime
+PASS inventory-base-exports
+PASS standard-procedure-global-definition-isolation
+PASS audit-core-if-value-shadow
+PASS audit-core-and-value-shadow
+PASS audit-core-begin-value-shadow
+PASS audit-cond-shadowed-else
+PASS audit-cond-shadowed-arrow
+PASS audit-case-shadowed-arrow
+PASS audit-guard-shadowed-else
+PASS audit-guard-shadowed-arrow
+PASS audit-cond-test-only-value
+PASS audit-renamed-core-keyword
+PASS audit-literal-renamed-same-binding
+PASS audit-literal-underscore-precedence
+PASS audit-literal-unbound-identity
+PASS audit-internal-definition-capture
+PASS audit-internal-definition-sequential
+PASS audit-library-reexport-live-location
+PASS audit-library-two-imports-same-loading
+PASS audit-standard-map-after-cons-definition
+PASS audit-standard-rationalize-after-plus-definition
+PASS audit-standard-gcd-after-remainder-definition
+PASS audit-values-tail-if-true
+PASS audit-values-tail-if-false
+PASS audit-values-tail-begin
+PASS audit-values-tail-let
+PASS audit-values-tail-let-star
+PASS audit-values-tail-letrec
+PASS audit-values-tail-letrec-star
+PASS audit-values-tail-and
+PASS audit-values-tail-or
+PASS audit-values-tail-cond
+PASS audit-values-tail-cond-arrow
+PASS audit-values-tail-case
+PASS audit-values-tail-case-arrow
+PASS audit-values-tail-when
+PASS audit-values-tail-unless
+PASS audit-values-tail-guard-normal
+PASS audit-values-tail-guard-caught
+PASS audit-values-tail-parameterize
+PASS audit-values-tail-lambda
+PASS audit-values-tail-apply
+PASS audit-values-tail-continuation
+PASS audit-values-tail-do
+PASS audit-values-tail-let-values
+PASS audit-values-tail-let-star-values
+PASS audit-sequence-discards-any-values
+PASS audit-do-discards-command-values
+PASS audit-handler-restored-after-continuable
+PASS audit-wind-parameter-reentry
+PASS audit-wind-handler-parameter-context
+PASS audit-handler-return-parameter-context
+PASS audit-guard-reraise-original-parameter-env
+PASS audit-equal-deep-lists
+PASS audit-equal-long-bytevectors
+PASS audit-equal-long-strings
+PASS audit-equal-cycle-different-lengths
+PASS audit-equal-cycle-difference
+PASS audit-equal-vector-cycles
+PASS audit-vector-copy-shallow-alias
+PASS audit-equal-sharing-irrelevant
+PASS audit-parameterized-input-port
+PASS audit-parameterized-output-port
+PASS audit-read-error-category-and-reset
+PASS audit-read-error-handler-can-read-and-write
+PASS audit-read-char-nul
+PASS audit-read-string-datum-containing-nul
+PASS audit-port-peek-nul
+PASS audit-read-adjacent-datums
+PASS audit-label-scope-per-datum
+PASS audit-write-shared-cycle-roundtrip
+PASS audit-write-shared-vector-roundtrip
+PASS audit-renamed-cond-else-auxiliary
+PASS audit-renamed-cond-arrow-auxiliary
+PASS audit-fold-case-latin1-uppercase
+PASS audit-fold-case-sharp-s-expansion
+PASS audit-fold-case-latin1-uncased
+PASS audit-fold-case-unsupported-micro-sign
+PASS audit-fold-case-port-reset-and-character-literal
+PASS audit-fold-case-expansion-token-boundary
+PASS values-single
+PASS values-zero
+PASS values-many
+PASS values-ordinary-producer
+PASS callcc-escape
+PASS callcc-normal-return
+PASS callcc-procedure-predicate
+PASS callcc-multishot
+PASS callcc-many-values
+PASS callcc-zero-values
+PASS wind-normal-order
+PASS wind-preserves-result
+PASS wind-preserves-values
+PASS wind-exit-escape
+PASS wind-reentry
+PASS handler-escape
+PASS handler-continuable
+PASS handler-continuable-values
+PASS handler-parent-context
+PASS handler-system-type-error
+PASS handler-error-properties
+PASS parameter-default
+PASS parameter-procedure-predicate
+PASS parameter-converter-initial
+PASS parameter-converter-set
+PASS parameter-raw-set
+PASS parameter-convert-helper
+PASS handler-noncontinuable-return
+PASS wind-after-handler-context
+PASS wind-before-handler-context
+PASS parameter-converter-once
+PASS error-category-generic
+PASS callcc-captured-data-after-gc
+PASS callcc-before-thunk-continuation
+PASS callcc-after-thunk-continuation
+PASS handler-continuation-restore
+PASS handler-syntax-error-is-not-read-error
+PASS values-tail-producer
+PASS handler-after-normal-return-restored
+PASS values-consumer-arity-error
+PASS callcc-no-argument-error
+PASS parameter-too-many-arguments
+PASS handler-stack-restriction-is-finite
+PASS callcc-unwrapped-program-continuation
+PASS read-ratio-decimal
+PASS read-ratio-negative-min
+PASS read-ratio-hex
+PASS read-ratio-binary
+PASS read-ratio-octal
+PASS read-ratio-exact-prefix
+PASS read-ratio-unsigned-component
+PASS read-ratio-zero
+PASS read-exact-decimal-one
+PASS read-exact-decimal-leading-dot
+PASS read-exact-decimal-leading-dot-value
+PASS read-exact-decimal-trailing-dot
+PASS read-exact-exponent-positive
+PASS read-exact-exponent-uppercase
+PASS read-exact-decimal-boundary
+PASS read-exact-decimal-min
+PASS read-exact-decimal-fraction-cancel
+PASS read-exact-negative-exponent-cancel
+PASS read-exact-large-mantissa-cancel
+PASS read-exact-many-trailing-zeroes
+PASS read-exact-zero-large-exponent
+PASS read-exact-exponent-signnegativezero
+PASS read-exact-radix-order
+PASS read-ratio-nonintegral-inexact
+PASS read-ratio-zero-divisor
+PASS read-ratio-negative-denominator
+PASS read-ratio-missing-denominator
+PASS read-ratio-many-slashes
+PASS read-ratio-component-overflow
+PASS read-exact-fractional-decimal
+PASS read-exact-fractional-exponent
+PASS read-exact-positive-overflow
+PASS read-exact-large-exponent-overflow
+PASS read-exact-negative-exponent-fraction
+PASS read-exact-malformed-exponent
+PASS read-exact-two-dots
+PASS ordinary-division-name
+PASS ordinary-slash-symbol
+PASS ordinary-plus-slash-symbol
+PASS string-ratio-decimal
+PASS string-ratio-negative-min
+PASS string-ratio-hex
+PASS string-ratio-binary
+PASS string-ratio-octal
+PASS string-ratio-exact-prefix
+PASS string-ratio-unsigned-component
+PASS string-ratio-zero
+PASS string-exact-decimal-one
+PASS string-exact-decimal-leading-dot
+PASS string-exact-decimal-leading-dot-value
+PASS string-exact-decimal-trailing-dot
+PASS string-exact-exponent-positive
+PASS string-exact-exponent-uppercase
+PASS string-exact-decimal-boundary
+PASS string-exact-decimal-min
+PASS string-exact-decimal-fraction-cancel
+PASS string-exact-negative-exponent-cancel
+PASS string-exact-large-mantissa-cancel
+PASS string-exact-many-trailing-zeroes
+PASS string-exact-zero-large-exponent
+PASS string-exact-exponent-signnegativezero
+PASS string-exact-radix-order
+PASS string-inexact-fractional-ratio
+PASS string-false-zero-divisor
+PASS string-false-fractional-decimal
+PASS string-false-malformed-exponent
+PASS string-false-overflow
+PASS string-false-comment-not-number
+PASS string-false-space-not-number
+PASS string-default-radix-ratio
+270/270 passed under real VICE

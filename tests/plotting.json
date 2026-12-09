@@ -1,0 +1,230 @@
+[
+  {
+    "name": "plot-object-and-scene-order",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((1 2))) (plot-lines! p '((3 4) (5 6))) (and (plot? p) (= (length (plot-series p)) 2) (eq? (vector-ref (car (plot-series p)) 0) 'points)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-coordinate-transform",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-coordinate (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))) 5 5) '(60 60))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-logarithmic-transform",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-coordinate (make-plot 1 100 1 100 '((viewport . #(10 10 110 110)) (x-log . #t) (y-log . #t))) 10 10) '(60 60))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-data-bounds",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-bounds '((2 5) #f (8 -1) (4 3))) '(2 8 -1 5))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-point-marker",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((5 5)) '((marker . dot))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 61 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-line-clipping",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines! p '((-100 5) (100 5))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 9 60) 0) (= (graphics-pixel 111 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-line-gaps",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines! p '((0 0) #f (10 10))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-lines-and-points",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines-points! p '((2 2) (8 8)) '((marker . cross))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 29 89) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-post-steps",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-steps! p '((2 2) (8 8))) (plot-render! p) (and (= (graphics-pixel 60 90) 1) (= (graphics-pixel 90 60) 1) (= (graphics-pixel 60 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-impulses",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-impulses! p '((5 8))) (plot-render! p) (and (= (graphics-pixel 60 50) 1) (= (graphics-pixel 59 50) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-filled-bars",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-bars! p '((5 8)) '((width . 2) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 40) 1) (= (graphics-pixel 49 40) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-filled-curves",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((2 5) (8 5)) '((shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 80) 1) (= (graphics-pixel 20 80) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-error-bars",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-error-bars! p '((5 5 2))) (plot-render! p) (and (= (graphics-pixel 60 40) 1) (= (graphics-pixel 60 80) 1) (= (graphics-pixel 60 30) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-vectors-with-arrowheads",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-vectors! p '((2 2 6 6))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 90 30) 1) (= (graphics-pixel 30 30) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-bubble-outline",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-bubbles! p '((5 5 10))) (plot-render! p) (and (= (graphics-pixel 70 60) 1) (= (graphics-pixel 60 50) 1) (= (graphics-pixel 60 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-candlestick",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-candlesticks! p '((5 7 9 1 3)) '((width . 2))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 60 20) 1) (= (graphics-pixel 49 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-ohlc",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-ohlc! p '((5 3 9 1 7)) '((width . 2))) (plot-render! p) (and (= (graphics-pixel 55 80) 1) (= (graphics-pixel 65 40) 1) (= (graphics-pixel 55 40) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-box-and-whiskers",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-box! p 5 '(1 2 3 4 5 6 7 8 9)) (plot-render! p) (and (= (graphics-pixel 60 20) 1) (= (graphics-pixel 58 60) 1) (= (graphics-pixel 59 70) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-pie-wedges",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-pie! p '(1 1)) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 60 16) 1) (= (graphics-pixel 15 15) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-quantile-linear-interpolation",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (and (= (plot-quantile '(1 3 5 7) 0.25) 2.5) (equal? (plot-summary '(1 2 3 4 5)) '(1 2 3 4 5)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-histogram-last-bin-inclusive",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((h (plot-histogram-data '(0 1 2 3 4 5 6 7 8 9 10 -1 11) 2 0 10))) (and (= (caar h) 2.5) (= (cadar h) 5) (= (caadr h) 7.5) (= (cadr (cadr h)) 6)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-histogram-render",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 5 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-histogram! p '(1 1 1 7 8) 2 '((shade . 4))) (plot-render! p) (and (= (graphics-pixel 35 70) 1) (= (graphics-pixel 85 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-sampling-discontinuity",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((s (plot-sample (lambda (x) (if (= x 1) (error \"gap\") (* x x))) 0 2 3))) (and (= (length s) 3) (not (cadr s)) (= (cadr (caddr s)) 4)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-parametric-sampling",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-parametric! p (lambda (t) t) (lambda (t) (* t t)) 0 2 3) (let ((data (vector-ref (car (plot-series p)) 1))) (and (= (length data) 3) (= (cadr (caddr data)) 4))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-polar-sampling",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-polar! p (lambda (t) 1) 0 1.570796327 3) (let ((last (caddr (vector-ref (car (plot-series p)) 1)))) (and (< (abs (car last)) 0.001) (< (abs (- (cadr last) 1)) 0.001))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-heatmap-dither",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-heatmap! p (plot-grid (lambda (x y) x) 0 10 0 10 3 2)) (plot-render! p) (and (= (graphics-pixel 35 20) 1) (= (graphics-pixel 35 21) 0) (= (graphics-pixel 85 21) 1) (= (graphics-pixel 85 20) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-contour-interpolation",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-contour! p (plot-grid (lambda (x y) x) 0 10 0 10 2 2) '(5)) (plot-render! p) (and (= (graphics-pixel 60 50) 1) (= (graphics-pixel 59 50) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-contour-saddle-determinant",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot -1 1 -1 1 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-contour! p (plot-grid (lambda (x y) (* x y)) -1 1 -1 1 2 2) '(0)) (plot-render! p) (and (= (graphics-pixel 85 85) 1) (= (graphics-pixel 35 35) 1) (= (graphics-pixel 35 85) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-wiremesh-both-directions",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-wireframe! p (plot-grid (lambda (x y) 0) 0 10 0 10 3 3)) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 20 20) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-surface-fill",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-surface! p (plot-grid (lambda (x y) 0) 0 10 0 10 2 2)) (plot-render! p) (and (= (graphics-pixel 59 60) 1) (= (graphics-pixel 59 61) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-multiplot-preserves-panels-and-options",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110))))) (old (plot-options p))) (plot-multiplot! (list p p) 1 2) (and (eq? old (plot-options p)) (= (graphics-pixel 28 12) 1) (= (graphics-pixel 188 12) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-invalid-range-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (make-plot 1 1 0 1))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-invalid-pie-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (plot-pie! (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))) '(0 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-invalid-viewport-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (plot-render! (make-plot 0 1 0 1 '((viewport . #(10 10 400 100))))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-filled-polygon-viewport-clipping",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((-10 5) (20 5)) '((baseline . -10) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 80) 1) (= (graphics-pixel 60 40) 0) (= (graphics-pixel 9 80) 0) (= (graphics-pixel 111 80) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-filled-polygon-fully-outside",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((-10 15) (-5 15)) '((baseline . 12) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 20 20) 0) (= (graphics-pixel 0 0) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-parametric-exception-gap",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 2 0 2))) (plot-parametric! p (lambda (t) t) (lambda (t) (if (= t 1) (error \"gap\") t)) 0 2 3) (let ((data (vector-ref (car (plot-series p)) 1))) (and (= (length data) 3) (not (cadr data)) (= (cadr (caddr data)) 2))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-mapping-overflow-gap",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 0.01 0 1 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((1e38 0.5))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  }
+]

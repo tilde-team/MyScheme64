@@ -43,7 +43,7 @@ def run_vice(vice: Path, script: Path, log: Path, timeout: float, watch=None) ->
     args = [str(vice), '-default', '-console', '-warp', '-sounddev', 'dummy',
             '-reu', '-reusize', '16384', '-initbreak', 'ready',
             '-logfile', str(log), '-moncommands', str(script),
-            '-limitcycles', '2000000000']
+            '-limitcycles', '0']
     startupinfo = None
     if os.name == 'nt':
         startupinfo = subprocess.STARTUPINFO()
@@ -99,18 +99,22 @@ def initialize(vice: Path, program: Path, labels: dict, work: Path, timeout: flo
     status = work / 'init-status.prg'
     status.unlink(missing_ok=True)
     (work / 'init-monitor.log').unlink(missing_ok=True)
+    wrapped = program.read_bytes()[14:17] == b'MS2'
     commands = [
         'logname ' + quoted(work / 'init-monitor.log'), 'log on',
         'load ' + quoted(program) + ' 0',
-        store(STUB, [0x78, 0xD8, 0xA9, 0x35, 0x85, 1, 0xA2, 0xFF, 0x9A,
-                     0x20, *word(labels['init_runtime']), 0x4C, *word(STOP)]),
-        f'break exec ${STOP:04x}',
     ]
+    if wrapped:
+        commands.append(f'break exec ${labels["init_runtime_done"]:04x}')
+    else:
+        commands.extend([store(STUB, [0x78, 0xD8, 0xA9, 0x35, 0x85, 1, 0xA2, 0xFF, 0x9A,
+                         0x20, *word(labels['init_runtime']), 0x4C, *word(STOP)]),
+                         f'break exec ${STOP:04x}'])
     if trace:
         commands.extend([f'trace exec ${labels["run_next"]:04x}',
                          f'trace store ${labels["bs_position"]+1:04x}'])
     commands.extend([
-        f'g ${STUB:04x}',
+        f'g ${labels["start"] if wrapped else STUB:04x}',
         'save ' + quoted(status) + f' 0 ${labels["error_code"]:04x} ${labels["error_code"]:04x}',
         'dump ' + quoted(snapshot), 'quit',
     ])
@@ -163,7 +167,7 @@ def main() -> int:
     program_digest = hashlib.sha256(program_bytes).hexdigest()
     if 'program_end' in labels:
         loaded_end = int.from_bytes(program_bytes[:2], 'little') + len(program_bytes) - 2
-        if loaded_end != labels['program_end']:
+        if loaded_end != labels['program_end'] and program_bytes[14:17] != b'MS2':
             parser.error('PRG/labels are from different builds; wait for assembly to finish')
     work = options.work_dir.resolve()
     work.mkdir(parents=True, exist_ok=True)

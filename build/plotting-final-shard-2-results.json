@@ -1,0 +1,69 @@
+{
+  "passed": 7,
+  "total": 7,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-filled\\-bars|plot\\-bubble\\-outline|plot\\-pie\\-wedges|plot\\-sampling\\-discontinuity|plot\\-contour\\-interpolation|plot\\-multiplot\\-preserves\\-panels\\-and\\-options|plot\\-filled\\-polygon\\-viewport\\-clipping)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 309.665,
+  "tests": [
+    {
+      "name": "plot-filled-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-bubble-outline",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "plot-pie-wedges",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 12
+    },
+    {
+      "name": "plot-sampling-discontinuity",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-contour-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-multiplot-preserves-panels-and-options",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-filled-polygon-viewport-clipping",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    }
+  ]
+}

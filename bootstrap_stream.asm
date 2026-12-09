@@ -1,19 +1,24 @@
-; LZSS decoder: literal 0..127 => n+1 bytes; match 128..255 => n-125
-; bytes at a circular distance 1..8192 (two distance bytes).
-; History occupies RAM $E000..$FFFF before the Scheme stack is used.
+; Streaming LZSS bootstrap. Packed bytes live at REU $F50000, expanded
+; source at $F00000..$F1FFFF. History uses $E000..$FFFF before evaluation.
 BOOT_WINDOW = $c900
 bootstrap_unpack:
-    lda #<library_source
-    sta strptr
-    lda #>library_source
-    sta strptr+1
     lda #0
+    sta bootstrap_source_active
     sta bs_output_index
     sta bs_output_page
+    sta bs_output_page+1
+    sta bs_packed_position+1
+    lda #2
+    sta bs_packed_position
+    lda #$ff
+    sta bs_packed_page
     lda #<PRELUDE_SIZE
     sta bs_remaining
     lda #>PRELUDE_SIZE
     sta bs_remaining+1
+    lda #`PRELUDE_SIZE
+    sta bs_remaining+2
+    jsr bs_huffman.init
 bs_token:
     jsr bs_input
     bmi bs_match
@@ -54,6 +59,7 @@ bs_match_load:
 bs_next_token:
     lda bs_remaining
     ora bs_remaining+1
+    ora bs_remaining+2
     bne bs_token
     lda bs_output_index
     beq bs_unpack_done
@@ -65,19 +71,40 @@ bs_unpack_done:
     lda #0
     sta bs_position
     sta bs_position+1
+    sta bs_position+2
     lda #$ff
     sta bs_cached_page
+    sta bs_cached_page+1
     lda #1
     sta bootstrap_source_active
     rts
 bs_input:
-    ldy #0
-    lda (strptr),y
-    inc strptr
+    jmp bs_huffman.read_byte
+bs_raw_input:
+    lda bs_packed_position+1
+    cmp bs_packed_page
+    beq bs_input_ready
+    sta bs_packed_page
+    sta bs_dma_page
+    lda #BOOT_PACKED_BANK
+    sta bs_dma_bank
+    lda #0
+    sta bs_dma_length
+    lda #1
+    sta bs_dma_length+1
+    lda #>BOOT_WINDOW
+    sta bs_dma_c64_high
+    lda #$91
+    jsr bs_dma
+bs_input_ready:
+    ldy bs_packed_position
+    lda BOOT_WINDOW,y
+    sta bs_byte
+    inc bs_packed_position
     bne bs_input_done
-    inc strptr+1
+    inc bs_packed_position+1
 bs_input_done:
-    ora #0
+    lda bs_byte
     rts
 bs_output:
     sta bs_byte
@@ -91,6 +118,10 @@ bs_output_store:
     sta $e000,y
     lda bs_remaining
     bne bs_remaining_low
+    lda bs_remaining+1
+    bne bs_remaining_mid
+    dec bs_remaining+2
+bs_remaining_mid:
     dec bs_remaining+1
 bs_remaining_low:
     dec bs_remaining
@@ -102,6 +133,8 @@ bs_remaining_low:
     sta bs_dma_length+1
     jsr bs_store_page
     inc bs_output_page
+    bne bs_output_done
+    inc bs_output_page+1
 bs_output_done:
     rts
 bs_store_page:
@@ -110,6 +143,10 @@ bs_store_page:
     and #31
     ora #$e0
     sta bs_dma_c64_high
+    lda bs_output_page+1
+    clc
+    adc #BOOT_SOURCE_BANK
+    sta bs_dma_bank
     lda #$90
     jmp bs_dma
 
@@ -125,10 +162,24 @@ bootstrap_reader_peek:
     sta bs_index
     lda bs_position+1
     adc #0
+    sta bs_reader_page
+    lda bs_position+2
+    adc #0
+    sta bs_reader_page+1
+    cmp bs_cached_page+1
+    bne bs_read_page
+    lda bs_reader_page
     cmp bs_cached_page
     beq bs_page_ready
+bs_read_page:
+    lda bs_reader_page
     sta bs_cached_page
     sta bs_dma_page
+    lda bs_reader_page+1
+    sta bs_cached_page+1
+    clc
+    adc #BOOT_SOURCE_BANK
+    sta bs_dma_bank
     lda #0
     sta bs_dma_length
     lda #1
@@ -160,19 +211,22 @@ bootstrap_reader_get:
     inc bs_position
     bne bs_get_done
     inc bs_position+1
+    bne bs_get_done
+    inc bs_position+2
 bs_get_done:
     rts
 bs_dma:
     sta bs_command
-    lda #<BOOT_WINDOW
+    lda #0
     sta $df02
     lda bs_dma_c64_high
     sta $df03
     lda #0
     sta $df04
-    sta $df06
     sta $df09
     sta $df0a
+    lda bs_dma_bank
+    sta $df06
     lda bs_dma_page
     sta $df05
     lda bs_dma_length
@@ -184,17 +238,25 @@ bs_dma:
     rts
 bootstrap_source_active: .byte 0
 bs_output_index: .byte 0
-bs_output_page: .byte 0
+bs_output_page: .word 0
 bs_count: .byte 0
 bs_distance: .byte 0
 bs_distance_high: .byte 0
-bs_remaining: .word 0
+bs_remaining: .byte 0,0,0
 bs_dma_length: .word 0
 bs_dma_page: .byte 0
+bs_dma_bank: .byte 0
 bs_dma_c64_high: .byte 0
 bs_command: .byte 0
-bs_position: .word 0
-bs_cached_page: .byte $ff
+bs_position: .byte 0,0,0
+bs_cached_page: .word $ffff
+bs_reader_page: .word 0
+bs_packed_position: .word 0
+bs_packed_page: .byte $ff
 bs_index: .byte 0
 bs_lookahead: .byte 0
 bs_byte: .byte 0
+bs_huffman: .block
+huffman_raw = bs_raw_input
+.include "huffman.asm"
+.bend

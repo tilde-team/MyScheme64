@@ -1,0 +1,2393 @@
+[
+  [
+    "base-more.json",
+    {
+      "name": "add-final-result-representable",
+      "source": "(+ 32767 1 -1)",
+      "max_steps": 100000000,
+      "expect": "32767"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "subtract-final-result-representable",
+      "source": "(- -32768 1 -1)",
+      "max_steps": 100000000,
+      "expect": "-32768"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "multiply-final-sign-representable",
+      "source": "(* -32768 -1 -1)",
+      "max_steps": 100000000,
+      "expect": "-32768"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "multiply-late-zero",
+      "source": "(* 32767 2 0)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "multiply-even-min-sign",
+      "source": "(* -32768 -1)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "multiply-signs",
+      "source": "(* -2 -3 -7)",
+      "max_steps": 100000000,
+      "expect": "-42"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "divide-exact",
+      "source": "(/ 84 2)",
+      "max_steps": 100000000,
+      "expect": "42"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "divide-many",
+      "source": "(/ 168 2 2)",
+      "max_steps": 100000000,
+      "expect": "42"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "divide-unary-one",
+      "source": "(/ -1)",
+      "max_steps": 100000000,
+      "expect": "-1"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "divide-nonintegral-inexact",
+      "source": "(let ((v (/ 3 2))) (and (inexact? v) (= v 1.5)))",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "divide-zero",
+      "source": "(/ 1 0)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "numeric-type-tower",
+      "source": "(list (exact-integer? 42) (complex? 42) (real? 42) (rational? 42) (exact? 42) (inexact? 42))",
+      "max_steps": 100000000,
+      "expect": "(#t #t #t #t #t #f)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "numeric-type-false",
+      "source": "(list (exact-integer? 'x) (complex? 'x) (real? 'x) (rational? 'x))",
+      "max_steps": 100000000,
+      "expect": "(#f #f #f #f)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "exact-identity",
+      "source": "(exact -32768)",
+      "max_steps": 100000000,
+      "expect": "-32768"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "inexact-conversion",
+      "source": "(let ((v (inexact 42))) (and (inexact? v) (= v 42)))",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "fraction-parts",
+      "source": "(list (numerator -42) (denominator -42))",
+      "max_steps": 100000000,
+      "expect": "(-42 1)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "round-integral",
+      "source": "(list (floor -42) (ceiling -42) (truncate -42) (round -42))",
+      "max_steps": 100000000,
+      "expect": "(-42 -42 -42 -42)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "floor-division-negative",
+      "source": "(call-with-values (lambda () (floor/ -5 2)) list)",
+      "max_steps": 100000000,
+      "expect": "(-3 1)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "floor-division-negative-divisor",
+      "source": "(call-with-values (lambda () (floor/ 5 -2)) list)",
+      "max_steps": 100000000,
+      "expect": "(-3 -1)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "truncate-division-negative",
+      "source": "(call-with-values (lambda () (truncate/ -5 2)) list)",
+      "max_steps": 100000000,
+      "expect": "(-2 -1)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "floor-quotient",
+      "source": "(floor-quotient -5 2)",
+      "max_steps": 100000000,
+      "expect": "-3"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "floor-remainder-min",
+      "source": "(floor-remainder -32768 -1)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "truncate-remainder-min",
+      "source": "(truncate-remainder -32768 -1)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-empty",
+      "source": "(gcd)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-many",
+      "source": "(gcd 84 -126 210)",
+      "max_steps": 100000000,
+      "expect": "42"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-min-representable",
+      "source": "(gcd -32768 2)",
+      "max_steps": 100000000,
+      "expect": "2"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-min-third-operand",
+      "source": "(gcd 0 -32768 2)",
+      "max_steps": 100000000,
+      "expect": "2"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-min-unrepresentable",
+      "source": "(gcd -32768)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "lcm-empty",
+      "source": "(lcm)",
+      "max_steps": 100000000,
+      "expect": "1"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "lcm-many",
+      "source": "(lcm -3 6 7)",
+      "max_steps": 100000000,
+      "expect": "42"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "lcm-late-zero",
+      "source": "(lcm -32768 32767 0)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-zero-zero",
+      "source": "(expt 0 0)",
+      "max_steps": 100000000,
+      "expect": "1"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-min-one",
+      "source": "(expt -32768 1)",
+      "max_steps": 100000000,
+      "expect": "-32768"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-negative-one-even-min",
+      "source": "(expt -1 -32768)",
+      "max_steps": 100000000,
+      "expect": "1"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-negative-one-odd",
+      "source": "(expt -1 -3)",
+      "max_steps": 100000000,
+      "expect": "-1"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-negative-fraction-inexact",
+      "source": "(let ((v (expt 2 -1))) (and (inexact? v) (< (abs (- v .5)) 1e-6)))",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-negative-zero",
+      "source": "(expt 0 -1)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "expt-negative-boundary",
+      "source": "(expt -2 15)",
+      "max_steps": 100000000,
+      "expect": "-32768"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "integer-sqrt-zero",
+      "source": "(call-with-values (lambda () (exact-integer-sqrt 0)) list)",
+      "max_steps": 100000000,
+      "expect": "(0 0)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "integer-sqrt-perfect",
+      "source": "(call-with-values (lambda () (exact-integer-sqrt 1764)) list)",
+      "max_steps": 100000000,
+      "expect": "(42 0)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "integer-sqrt-max",
+      "source": "(call-with-values (lambda () (exact-integer-sqrt 32767)) list)",
+      "max_steps": 100000000,
+      "expect": "(181 6)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "integer-sqrt-negative",
+      "source": "(exact-integer-sqrt -1)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "rationalize-positive",
+      "source": "(rationalize 42 2)",
+      "max_steps": 100000000,
+      "expect": "40"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "rationalize-negative",
+      "source": "(rationalize -42 -2)",
+      "max_steps": 100000000,
+      "expect": "-40"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "rationalize-cross-zero",
+      "source": "(rationalize -42 -32768)",
+      "max_steps": 100000000,
+      "expect": "0"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "map-shortest",
+      "source": "(map + '(1 2 3) '(4 5))",
+      "max_steps": 100000000,
+      "expect": "(5 7)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "map-three-inputs",
+      "source": "(map + '(1 2) '(10 20) '(100 200))",
+      "max_steps": 100000000,
+      "expect": "(111 222)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "map-empty-shortest",
+      "source": "(map + '(1 2) '())",
+      "max_steps": 100000000,
+      "expect": "()"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "foreach-order",
+      "source": "(define xs '()) (for-each (lambda (a b) (set! xs (cons (+ a b) xs))) '(1 2 3) '(10 20)) (reverse xs)",
+      "max_steps": 100000000,
+      "expect": "(11 22)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "boolean-variadic-true",
+      "source": "(boolean=? #f #f #f #f)",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "boolean-variadic-false",
+      "source": "(boolean=? #f #f #t)",
+      "max_steps": 100000000,
+      "expect": "#f"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "symbol-variadic-true",
+      "source": "(symbol=? 'a 'a 'a)",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "symbol-variadic-false",
+      "source": "(symbol=? 'a 'a 'b)",
+      "max_steps": 100000000,
+      "expect": "#f"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-list-bounds",
+      "source": "(string->list \"abcde\" 1 4)",
+      "max_steps": 100000000,
+      "expect": "(#\\b #\\c #\\d)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-list-empty",
+      "source": "(string->list \"abc\" 2 2)",
+      "max_steps": 100000000,
+      "expect": "()"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-list-invalid-bounds",
+      "source": "(string->list \"abc\" 2 1)",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-fill-bounds",
+      "source": "(define s (string-copy \"abcde\")) (string-fill! s #\\x 1 4) s",
+      "max_steps": 100000000,
+      "expect": "\"axxxe\""
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-copy-overlap-right",
+      "source": "(define s (string-copy \"abcde\")) (string-copy! s 1 s 0 4) s",
+      "max_steps": 100000000,
+      "expect": "\"aabcd\""
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-copy-overlap-left",
+      "source": "(define s (string-copy \"abcde\")) (string-copy! s 0 s 1 5) s",
+      "max_steps": 100000000,
+      "expect": "\"bcdee\""
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-copy-capacity-error",
+      "source": "(string-copy! (make-string 2) 1 \"abc\")",
+      "max_steps": 100000000,
+      "error": true
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-map-multiple",
+      "source": "(string-map (lambda (a b) b) \"abc\" \"XY\")",
+      "max_steps": 100000000,
+      "expect": "\"XY\""
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-foreach-multiple",
+      "source": "(define xs '()) (string-for-each (lambda (a b) (set! xs (cons b xs))) \"abc\" \"XY\") (reverse xs)",
+      "max_steps": 100000000,
+      "expect": "(#\\X #\\Y)"
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-explicit-radix",
+      "source": "(string->number \"#x2a\")",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-prefix-overrides-default",
+      "source": "(string->number \"#d42\" 16)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-exact-before-radix",
+      "source": "(string->number \"#e#x2a\")",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-exact-after-radix",
+      "source": "(string->number \"#x#e2a\")",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-explicit-default-radix",
+      "source": "(string->number \"#e2a\" 16)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-inexact",
+      "source": "(let ((v (string->number \"#i42\"))) (and (inexact? v) (= v 42)))",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-malformed-prefix",
+      "source": "(string->number \"#x#x2a\")",
+      "expect": "#f",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-overflow-false",
+      "source": "(string->number \"32768\")",
+      "expect": "#f",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "string-number-invalid-false",
+      "source": "(string->number \"42junk\")",
+      "expect": "#f",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "map-single-input",
+      "source": "(map (lambda (x) (+ x 1)) '(1 2 3))",
+      "expect": "(2 3 4)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "foreach-single-input",
+      "source": "(define xs '()) (for-each (lambda (x) (set! xs (cons x xs))) '(1 2 3)) (reverse xs)",
+      "expect": "(1 2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "add-large-cancellation",
+      "source": "(+ -32768 -32768 32767 32767)",
+      "expect": "-2",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "subtract-large-cancellation",
+      "source": "(- 32767 -32768 32767 1)",
+      "expect": "32767",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "gcd-extreme-coprime",
+      "source": "(gcd 32767 -32768)",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "inventory-base-exports",
+      "source": "(%missing-base-exports)",
+      "expect": "()",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "base-more.json",
+    {
+      "name": "standard-procedure-global-definition-isolation",
+      "source": "(define * (lambda xs 0)) (expt 2 5)",
+      "expect": "32",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-core-if-value-shadow",
+      "source": "(let ((if +)) (if 10 20 12))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-core-and-value-shadow",
+      "source": "(let ((and +)) (and 20 22))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-core-begin-value-shadow",
+      "source": "(let ((begin list)) (begin 20 22))",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-cond-shadowed-else",
+      "source": "(let ((else #f)) (cond (else 'wrong) (#t 42)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-cond-shadowed-arrow",
+      "source": "(let ((=> #f)) (cond (#t => 42)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-case-shadowed-arrow",
+      "source": "(let ((=> #f)) (case 2 ((2) => 42)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-guard-shadowed-else",
+      "source": "(let ((else #f)) (guard (e (else 0) (#t 42)) (raise 1)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-guard-shadowed-arrow",
+      "source": "(let ((=> #f)) (guard (e (#t => 42)) (raise 1)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-cond-test-only-value",
+      "source": "(let ((v (list 42))) (eq? (cond (v)) v))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-renamed-core-keyword",
+      "source": "(import (rename (only (scheme base) if) (if choose))) (let ((if +)) (choose #t 42 0))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-literal-renamed-same-binding",
+      "source": "(import (rename (only (scheme base) if) (if choose))) (define-syntax m (syntax-rules (if) ((_ if) 42) ((_ other) 0))) (m choose)",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-literal-underscore-precedence",
+      "source": "(define-syntax m (syntax-rules (_) ((_ _) 42) ((_ x) 0))) (let ((_ 1)) (m _))",
+      "expect": "0",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-literal-unbound-identity",
+      "source": "(define-syntax m (syntax-rules (marker) ((_ marker) 42) ((_ x) 0))) (list (m marker) (let ((marker 1)) (m marker)))",
+      "expect": "(42 0)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-internal-definition-capture",
+      "source": "(let ((x 0)) (let () (define (get) x) (define x 42) (get)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-internal-definition-sequential",
+      "source": "(let () (define x 20) (define y (+ x 22)) y)",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-library-reexport-live-location",
+      "source": "(define-library (audit origin) (export x put) (import (scheme base)) (begin (define x 1) (define (put v) (set! x v)))) (define-library (audit relay) (export y put) (import (rename (audit origin) (x y)))) (import (prefix (audit origin) a:) (prefix (audit relay) b:)) (a:put 42) (list a:x b:y)",
+      "expect": "(42 42)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-library-two-imports-same-loading",
+      "source": "(define-library (audit once) (export x get) (import (scheme base)) (begin (define x (cons 42 0)) (define (get) x))) (import (only (audit once) x)) (import (only (audit once) get)) (eq? x (get))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-standard-map-after-cons-definition",
+      "source": "(define cons (lambda (a b) 0)) (map (lambda (x) x) '(1 2 3))",
+      "expect": "(1 2 3)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-standard-rationalize-after-plus-definition",
+      "source": "(define + (lambda args 0)) (rationalize 42 2)",
+      "expect": "40",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-standard-gcd-after-remainder-definition",
+      "source": "(define remainder (lambda args 0)) (gcd 84 126)",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-if-true",
+      "source": "(call-with-values (lambda () (if #t (values 20 22) 0)) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-if-false",
+      "source": "(call-with-values (lambda () (if #f 0 (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-begin",
+      "source": "(call-with-values (lambda () (begin 0 (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-let",
+      "source": "(call-with-values (lambda () (let ((x 20)) (values x 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-let-star",
+      "source": "(call-with-values (lambda () (let* ((x 20) (y 22)) (values x y))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-letrec",
+      "source": "(call-with-values (lambda () (letrec ((f (lambda () (values 20 22)))) (f))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-letrec-star",
+      "source": "(call-with-values (lambda () (letrec* ((x 20) (y 22)) (values x y))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-and",
+      "source": "(call-with-values (lambda () (and #t (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-or",
+      "source": "(call-with-values (lambda () (or #f (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-cond",
+      "source": "(call-with-values (lambda () (cond (#t (values 20 22)))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-cond-arrow",
+      "source": "(call-with-values (lambda () (cond (20 => (lambda (x) (values x 22))))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-case",
+      "source": "(call-with-values (lambda () (case 1 ((1) (values 20 22)))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-case-arrow",
+      "source": "(call-with-values (lambda () (case 20 ((20) => (lambda (x) (values x 22))))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-when",
+      "source": "(call-with-values (lambda () (when #t (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-unless",
+      "source": "(call-with-values (lambda () (unless #f (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-guard-normal",
+      "source": "(call-with-values (lambda () (guard (e (else 0)) (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-guard-caught",
+      "source": "(call-with-values (lambda () (guard (e (else (values 20 22))) (raise 0))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-parameterize",
+      "source": "(call-with-values (lambda () (parameterize () (values 20 22))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-lambda",
+      "source": "(call-with-values (lambda () ((lambda () (values 20 22)))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-apply",
+      "source": "(call-with-values (lambda () (apply (lambda () (values 20 22)) '())) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-continuation",
+      "source": "(call-with-values (lambda () (call/cc (lambda (k) (k 20 22)))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-do",
+      "source": "(call-with-values (lambda () (do ((n 0 (+ n 1))) ((= n 1) (values 20 22)))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-let-values",
+      "source": "(call-with-values (lambda () (let-values (((x y) (values 20 22))) (values x y))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-values-tail-let-star-values",
+      "source": "(call-with-values (lambda () (let*-values (((x) 20) ((y) 22)) (values x y))) list)",
+      "expect": "(20 22)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-sequence-discards-any-values",
+      "source": "((lambda () (values) (values 1 2 3) 42))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-do-discards-command-values",
+      "source": "(do ((n 0 (+ n 1))) ((= n 1) 42) (values 1 2))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-handler-restored-after-continuable",
+      "source": "(let ((n 0)) (with-exception-handler (lambda (e) (set! n (+ n 1)) n) (lambda () (+ (raise-continuable 0) (raise-continuable 0)))))",
+      "expect": "3",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-wind-parameter-reentry",
+      "source": "(let ((p (make-parameter 0)) (events '()) (k #f) (phase 0)) (define (add x) (set! events (cons (list x (p)) events))) (parameterize ((p 1)) (dynamic-wind (lambda () (add 'b)) (lambda () (call/cc (lambda (c) (set! k c))) (add 't)) (lambda () (add 'a)))) (if (= phase 0) (begin (set! phase 1) (parameterize ((p 2)) (k 0))) (list (reverse events) (p))))",
+      "expect": "(((b 1) (t 1) (a 1) (b 1) (t 1) (a 1)) 0)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-wind-handler-parameter-context",
+      "source": "(call/cc (lambda (finish) (let ((p (make-parameter 0)) (k #f) (again #f)) (with-exception-handler (lambda (e) (finish (list e (p)))) (lambda () (parameterize ((p 1)) (dynamic-wind (lambda () (if again (raise 42))) (lambda () (call/cc (lambda (c) (set! k c)))) (lambda () #f))))) (set! again #t) (parameterize ((p 2)) (k 0)))))",
+      "expect": "(42 1)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-handler-return-parameter-context",
+      "source": "(let ((p (make-parameter 0))) (call/cc (lambda (finish) (with-exception-handler (lambda (e) (finish (list (error-object? e) (p)))) (lambda () (parameterize ((p 42)) (with-exception-handler (lambda (e) 0) (lambda () (raise 1)))))))))",
+      "expect": "(#t 42)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-guard-reraise-original-parameter-env",
+      "source": "(let ((p (make-parameter 0))) (let ((answer (with-exception-handler (lambda (e) (p)) (lambda () (parameterize ((p 42)) (+ 1 (guard (e ((eq? e 'other) 0)) (raise-continuable 'x)))))))) (list answer (p))))",
+      "expect": "(43 0)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-deep-lists",
+      "source": "(equal? (make-list 80 1) (make-list 80 1))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-long-bytevectors",
+      "source": "(equal? (make-bytevector 80 42) (make-bytevector 80 42))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-long-strings",
+      "source": "(equal? (make-string 200 #\\a) (make-string 200 #\\a))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-cycle-different-lengths",
+      "source": "(define a (cons 1 '())) (set-cdr! a a) (define b (list 1 1)) (set-cdr! (cdr b) b) (equal? a b)",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-cycle-difference",
+      "source": "(define a (cons 1 '())) (set-cdr! a a) (define b (list 1 2)) (set-cdr! (cdr b) b) (equal? a b)",
+      "expect": "#f",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-vector-cycles",
+      "source": "(define a (make-vector 1)) (vector-set! a 0 a) (define b (make-vector 1)) (vector-set! b 0 b) (equal? a b)",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-vector-copy-shallow-alias",
+      "source": "(let ((v (make-vector 1))) (vector-set! v 0 v) (let ((w (vector-copy v))) (list (eq? w v) (eq? (vector-ref w 0) v) (equal? w v))))",
+      "expect": "(#f #t #t)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-equal-sharing-irrelevant",
+      "source": "(let ((x (list 1 2))) (equal? (list x x) (list (list 1 2) (list 1 2))))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-parameterized-input-port",
+      "source": "(parameterize ((current-input-port (open-input-string \"42\"))) (read))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-parameterized-output-port",
+      "source": "(let ((p (open-output-string))) (parameterize ((current-output-port p)) (write-char #\\a) (display \"b\")) (get-output-string p))",
+      "expect": "\"ab\"",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-read-error-category-and-reset",
+      "source": "(let ((caught (guard (e (else (read-error? e))) (read (open-input-string \"(\"))))) (list caught (read (open-input-string \"42\"))))",
+      "expect": "(#t 42)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-read-error-handler-can-read-and-write",
+      "source": "(let ((p (open-output-string))) (let ((answer (guard (e (else (begin (display \"x\" p) (read (open-input-string \"42\"))))) (read (open-input-string \"(\"))))) (list answer (get-output-string p))))",
+      "expect": "(42 \"x\")",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-read-char-nul",
+      "source": "(char->integer (read-char (open-input-string (string #\\null))))",
+      "expect": "0",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-read-string-datum-containing-nul",
+      "source": "(string=? (read (open-input-string (string #\\\" #\\a #\\null #\\b #\\\"))) (string #\\a #\\null #\\b))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-port-peek-nul",
+      "source": "(let ((p (open-input-string (string #\\null)))) (list (char->integer (peek-char p)) (char->integer (peek-char p)) (char->integer (read-char p)) (eof-object? (read-char p))))",
+      "expect": "(0 0 0 #t)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-read-adjacent-datums",
+      "source": "(let ((p (open-input-string \"(1)x\"))) (list (read p) (read p)))",
+      "expect": "((1) x)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-label-scope-per-datum",
+      "source": "(let ((p (open-input-string \"#1=(a) #1#\"))) (read p) (guard (e (else (read-error? e))) (read p)))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-write-shared-cycle-roundtrip",
+      "source": "(let ((x (cons 1 '())) (p (open-output-string))) (set-cdr! x x) (write-shared x p) (let ((r (read (open-input-string (get-output-string p))))) (and (= (car r) 1) (eq? (cdr r) r))))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-write-shared-vector-roundtrip",
+      "source": "(let ((v (make-vector 1)) (p (open-output-string))) (vector-set! v 0 v) (write-shared v p) (let ((r (read (open-input-string (get-output-string p))))) (eq? (vector-ref r 0) r)))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-renamed-cond-else-auxiliary",
+      "source": "(import (rename (only (scheme base) else) (else otherwise))) (cond (otherwise 42))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-renamed-cond-arrow-auxiliary",
+      "source": "(import (rename (only (scheme base) =>) (=> then))) (cond (42 then (lambda (v) v)))",
+      "expect": "42",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-latin1-uppercase",
+      "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(192 198 208 214 216 221 222)))))))))",
+      "expect": "(224 230 240 246 248 253 254)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-sharp-s-expansion",
+      "source": "(symbol->string (read (open-input-string (string-append \"#!fold-case Stra\" (string (integer->char 223)) \"e\"))))",
+      "expect": "\"strasse\"",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-latin1-uncased",
+      "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(215 247 224 255)))))))))",
+      "expect": "(215 247 224 255)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-unsupported-micro-sign",
+      "source": "(guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (string (integer->char 181))))))",
+      "expect": "#t",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-port-reset-and-character-literal",
+      "source": "(let* ((c (string (integer->char 192))) (p (open-input-string (string-append \"#!fold-case \" c \" #!no-fold-case \" c \" #\\\\\" c)))) (list (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (read p))))",
+      "expect": "(224 192 192)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "conformance-audit.json",
+    {
+      "name": "audit-fold-case-expansion-token-boundary",
+      "source": "(list (string-length (symbol->string (read (open-input-string (string-append \"#!fold-case \" (make-string 127 (integer->char 223))))))) (guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (make-string 128 (integer->char 223)))))))",
+      "expect": "(254 #t)",
+      "max_steps": 300000000
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-single",
+      "source": "(call-with-values (lambda () (values 42)) (lambda (x) x))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-zero",
+      "source": "(call-with-values (lambda () (values)) (lambda xs (length xs)))",
+      "expect": "0"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-many",
+      "source": "(call-with-values (lambda () (values 20 22)) +)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-ordinary-producer",
+      "source": "(call-with-values (lambda () 42) (lambda (x) x))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-escape",
+      "source": "(call/cc (lambda (escape) (+ 1 (escape 42))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-normal-return",
+      "source": "(+ 1 (call-with-current-continuation (lambda (k) 41)))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-procedure-predicate",
+      "source": "(call/cc (lambda (k) (procedure? k)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-multishot",
+      "source": "(let ((k #f) (n 0)) (let ((answer (+ 1 (call/cc (lambda (c) (set! k c) 9))))) (set! n (+ n 1)) (if (< n 3) (k 41) answer)))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-many-values",
+      "source": "(call-with-values (lambda () (call/cc (lambda (k) (k 20 22)))) +)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-zero-values",
+      "source": "(call-with-values (lambda () (call/cc (lambda (k) (k)))) (lambda xs (length xs)))",
+      "expect": "0"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-normal-order",
+      "source": "(define x '()) (define (push n) (set! x (cons n x))) (dynamic-wind (lambda () (push 1)) (lambda () (push 2)) (lambda () (push 3))) (reverse x)",
+      "expect": "(1 2 3)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-preserves-result",
+      "source": "(dynamic-wind (lambda () 1) (lambda () 42) (lambda () 2))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-preserves-values",
+      "source": "(call-with-values (lambda () (dynamic-wind (lambda () 1) (lambda () (values 20 22)) (lambda () 2))) +)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-exit-escape",
+      "source": "(define x '()) (define (push n) (set! x (cons n x))) (call/cc (lambda (out) (dynamic-wind (lambda () (push 1)) (lambda () (out 42)) (lambda () (push 2))))) (reverse x)",
+      "expect": "(1 2)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-reentry",
+      "source": "(begin (define x '()) (define k #f) (define again #t) (define (push n) (set! x (cons n x))) (dynamic-wind (lambda () (push 1)) (lambda () (call/cc (lambda (c) (set! k c))) (push 2)) (lambda () (push 3))) (if again (begin (set! again #f) (k 0)) (reverse x)))",
+      "expect": "(1 2 3 1 2 3)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-escape",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out e)) (lambda () (raise 42)))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-continuable",
+      "source": "(+ 1 (with-exception-handler (lambda (e) 41) (lambda () (raise-continuable 'test))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-continuable-values",
+      "source": "(call-with-values (lambda () (with-exception-handler (lambda (e) (values 20 22)) (lambda () (raise-continuable 'test)))) +)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-parent-context",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out 42)) (lambda () (with-exception-handler (lambda (e) (raise 'again)) (lambda () (raise 'first)))))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-system-type-error",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (error-object? e))) (lambda () (car 1)))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-error-properties",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (list (error-object-message e) (error-object-irritants e)))) (lambda () (error \"bad\" 20 22)))))",
+      "expect": "(\"bad\" (20 22))"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-default",
+      "source": "(define p (make-parameter 42)) (p)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-procedure-predicate",
+      "source": "(procedure? (make-parameter 42))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-converter-initial",
+      "source": "(define p (make-parameter -42 abs)) (p)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-converter-set",
+      "source": "(define p (make-parameter 1 abs)) (p -42) (p)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-raw-set",
+      "source": "(define p (make-parameter 1 abs)) (%parameter-set! p -42) (p)",
+      "expect": "-42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-convert-helper",
+      "source": "(define p (make-parameter 1 abs)) (%parameter-convert p -42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-noncontinuable-return",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (error-object? e))) (lambda () (with-exception-handler (lambda (e) 1) (lambda () (raise 'test)))))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-after-handler-context",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out e)) (lambda () (dynamic-wind (lambda () #f) (lambda () (with-exception-handler (lambda (e) (out 'wrong)) (lambda () (out 'escape)))) (lambda () (raise 42)))))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "wind-before-handler-context",
+      "source": "(call/cc (lambda (finish) (let ((k #f) (again #f)) (with-exception-handler (lambda (e) (finish e)) (lambda () (dynamic-wind (lambda () (if again (raise 42) #f)) (lambda () (call/cc (lambda (c) (set! k c)))) (lambda () #f)))) (set! again #t) (with-exception-handler (lambda (e) (finish 'wrong)) (lambda () (k 0))))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-converter-once",
+      "source": "(define n 0) (define p (make-parameter 21 (lambda (x) (set! n (+ n 1)) (* x 2)))) (list (p) n)",
+      "expect": "(42 1)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "error-category-generic",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (list (read-error? e) (file-error? e)))) (lambda () (error \"bad\")))))",
+      "expect": "(#f #f)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-captured-data-after-gc",
+      "source": "(let ((k #f) (again #t) (payload (make-string 200 #\\x))) (let ((answer (call/cc (lambda (c) (set! k c) 0)))) (if again (begin (set! again #f) (gc) (k 42)) (list answer (string-ref payload 199)))))",
+      "expect": "(42 #\\x)",
+      "require_gc": true,
+      "max_steps": 400000000
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-before-thunk-continuation",
+      "source": "(let ((k #f) (phase 0) (path '())) (define (add x) (set! path (cons x path))) (dynamic-wind (lambda () (add 'b) (call/cc (lambda (c) (set! k c)))) (lambda () (add 't)) (lambda () (add 'a))) (if (= phase 0) (begin (set! phase 1) (k 0)) (reverse path)))",
+      "expect": "(b t a t a)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-after-thunk-continuation",
+      "source": "(let ((k #f) (phase 0) (path '())) (define (add x) (set! path (cons x path))) (dynamic-wind (lambda () (add 'b)) (lambda () (add 't)) (lambda () (add 'a) (call/cc (lambda (c) (set! k c))))) (if (= phase 0) (begin (set! phase 1) (k 0)) (reverse path)))",
+      "expect": "(b t a)"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-continuation-restore",
+      "source": "(call/cc (lambda (finish) (let ((k #f) (again #f)) (with-exception-handler (lambda (e) (finish e)) (lambda () (call/cc (lambda (c) (set! k c))) (if again (raise 42) #f))) (set! again #t) (with-exception-handler (lambda (e) (finish 'wrong)) (lambda () (k 0))))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-syntax-error-is-not-read-error",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (read-error? e))) (lambda () (eval '(quote 1 2))))))",
+      "expect": "#f"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-tail-producer",
+      "source": "(call-with-values (lambda () (let loop ((n 100)) (if (= n 0) (values 20 22) (loop (- n 1))))) +)",
+      "expect": "42",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-after-normal-return-restored",
+      "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out 42)) (lambda () (with-exception-handler (lambda (e) (out 0)) (lambda () 1)) (raise 'outer)))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "values-consumer-arity-error",
+      "source": "(call-with-values (lambda () (values 1 2)) (lambda (x) x))",
+      "error": true
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-no-argument-error",
+      "source": "(call/cc)",
+      "error": true
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "parameter-too-many-arguments",
+      "source": "((make-parameter 1) 2 3)",
+      "error": true
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "handler-stack-restriction-is-finite",
+      "source": "(with-exception-handler (lambda (e) 42) (lambda () (let recur ((n 32767)) (+ 1 (recur (- n 1))))))",
+      "error": true,
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "control.json",
+    {
+      "name": "callcc-unwrapped-program-continuation",
+      "source": "(define k #f) (define n 0) (call/cc (lambda (c) (set! k c))) (set! n (+ n 1)) (if (< n 2) (k 0) n)",
+      "expect": "2",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-decimal",
+      "source": "6/3",
+      "expect": "2",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-negative-min",
+      "source": "-32768/2",
+      "expect": "-16384",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-hex",
+      "source": "#xFF/3",
+      "expect": "85",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-binary",
+      "source": "#b110/10",
+      "expect": "3",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-octal",
+      "source": "#o60/2",
+      "expect": "24",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-exact-prefix",
+      "source": "#e6/3",
+      "expect": "2",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-unsigned-component",
+      "source": "#xFFFF/FFFF",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-zero",
+      "source": "0/32768",
+      "expect": "0",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-one",
+      "source": "#e1.0",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-leading-dot",
+      "source": "#e.0",
+      "expect": "0",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-leading-dot-value",
+      "source": "#e.10e1",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-trailing-dot",
+      "source": "#e1.",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-exponent-positive",
+      "source": "#e1e3",
+      "expect": "1000",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-exponent-uppercase",
+      "source": "#e1E+3",
+      "expect": "1000",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-boundary",
+      "source": "#e32767.0",
+      "expect": "32767",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-min",
+      "source": "#e-32768.0",
+      "expect": "-32768",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-decimal-fraction-cancel",
+      "source": "#e0.001e3",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-negative-exponent-cancel",
+      "source": "#e100e-2",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-large-mantissa-cancel",
+      "source": "#e327670000000000e-10",
+      "expect": "32767",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-many-trailing-zeroes",
+      "source": "#e1.00000000000000000000000",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-zero-large-exponent",
+      "source": "#e0.0e65535",
+      "expect": "0",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-exponent-signnegativezero",
+      "source": "#e-0.000",
+      "expect": "0",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-radix-order",
+      "source": "#d#e1.0",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-nonintegral-inexact",
+      "source": "(let ((v 3/2)) (and (inexact? v) (= v 1.5)))",
+      "max_steps": 100000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-zero-divisor",
+      "source": "1/0",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-negative-denominator",
+      "source": "1/-2",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-missing-denominator",
+      "source": "1/",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-many-slashes",
+      "source": "1/2/3",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-ratio-component-overflow",
+      "source": "65536/2",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-fractional-decimal",
+      "source": "#e0.1",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-fractional-exponent",
+      "source": "#e1e-1",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-positive-overflow",
+      "source": "#e32768.0",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-large-exponent-overflow",
+      "source": "#e1e65535",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-negative-exponent-fraction",
+      "source": "#e1e-65535",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-malformed-exponent",
+      "source": "#e1e+",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "read-exact-two-dots",
+      "source": "#e1..0",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "ordinary-division-name",
+      "source": "(/ 84 2)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "ordinary-slash-symbol",
+      "source": "'foo/bar",
+      "expect": "foo/bar",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "ordinary-plus-slash-symbol",
+      "source": "'+foo/bar",
+      "expect": "+foo/bar",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-decimal",
+      "source": "(string->number \"6/3\")",
+      "expect": "2",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-negative-min",
+      "source": "(string->number \"-32768/2\")",
+      "expect": "-16384",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-hex",
+      "source": "(string->number \"#xFF/3\")",
+      "expect": "85",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-binary",
+      "source": "(string->number \"#b110/10\")",
+      "expect": "3",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-octal",
+      "source": "(string->number \"#o60/2\")",
+      "expect": "24",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-exact-prefix",
+      "source": "(string->number \"#e6/3\")",
+      "expect": "2",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-unsigned-component",
+      "source": "(string->number \"#xFFFF/FFFF\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-ratio-zero",
+      "source": "(string->number \"0/32768\")",
+      "expect": "0",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-one",
+      "source": "(string->number \"#e1.0\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-leading-dot",
+      "source": "(string->number \"#e.0\")",
+      "expect": "0",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-leading-dot-value",
+      "source": "(string->number \"#e.10e1\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-trailing-dot",
+      "source": "(string->number \"#e1.\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-exponent-positive",
+      "source": "(string->number \"#e1e3\")",
+      "expect": "1000",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-exponent-uppercase",
+      "source": "(string->number \"#e1E+3\")",
+      "expect": "1000",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-boundary",
+      "source": "(string->number \"#e32767.0\")",
+      "expect": "32767",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-min",
+      "source": "(string->number \"#e-32768.0\")",
+      "expect": "-32768",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-decimal-fraction-cancel",
+      "source": "(string->number \"#e0.001e3\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-negative-exponent-cancel",
+      "source": "(string->number \"#e100e-2\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-large-mantissa-cancel",
+      "source": "(string->number \"#e327670000000000e-10\")",
+      "expect": "32767",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-many-trailing-zeroes",
+      "source": "(string->number \"#e1.00000000000000000000000\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-zero-large-exponent",
+      "source": "(string->number \"#e0.0e65535\")",
+      "expect": "0",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-exponent-signnegativezero",
+      "source": "(string->number \"#e-0.000\")",
+      "expect": "0",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-exact-radix-order",
+      "source": "(string->number \"#d#e1.0\")",
+      "expect": "1",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-inexact-fractional-ratio",
+      "source": "(let ((v (string->number \"3/2\"))) (and (inexact? v) (= v 1.5)))",
+      "expect": "#t",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-zero-divisor",
+      "source": "(string->number \"1/0\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-fractional-decimal",
+      "source": "(string->number \"#e0.1\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-malformed-exponent",
+      "source": "(string->number \"#e1e+\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-overflow",
+      "source": "(string->number \"#e32768.0\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-comment-not-number",
+      "source": "(string->number \"#e1.0;ignored\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-false-space-not-number",
+      "source": "(string->number \"#e1.0 2\")",
+      "expect": "#f",
+      "max_steps": 200000000
+    }
+  ],
+  [
+    "numeric-read.json",
+    {
+      "name": "string-default-radix-ratio",
+      "source": "(string->number \"FF/3\" 16)",
+      "expect": "85",
+      "max_steps": 200000000
+    }
+  ]
+]

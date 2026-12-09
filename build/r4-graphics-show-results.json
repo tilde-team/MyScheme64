@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "screenshot": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\r4-graphics-show\\graphics.png",
+  "tests": [
+    {
+      "name": "viewer-restores-all-high-ram",
+      "passed": true,
+      "bytes": 13312,
+      "differences": 0
+    },
+    {
+      "name": "viewer-restores-vic-and-cia",
+      "passed": true
+    },
+    {
+      "name": "viewer-preserves-source-and-continuation",
+      "passed": true,
+      "actual": "(42 1 1)",
+      "error": 0
+    },
+    {
+      "name": "viewer-produced-screenshot",
+      "passed": true
+    }
+  ]
+}

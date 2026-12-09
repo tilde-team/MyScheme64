@@ -38,7 +38,8 @@ def main() -> int:
     digest = hashlib.sha256(program_bytes).hexdigest()
     labels = read_labels(options.labels)
     loaded_end = int.from_bytes(program_bytes[:2], 'little') + len(program_bytes) - 2
-    if loaded_end != labels['program_end']:
+    wrapped = program_bytes[14:17] == b'MS2'
+    if loaded_end != labels['program_end'] and not wrapped:
         parser.error('PRG and labels do not match; rebuild before checking the loader')
     frozen = work / ('program-' + digest[:16] + '.prg')
     frozen.write_bytes(program_bytes)
@@ -61,6 +62,12 @@ def main() -> int:
         'save ' + quoted(work / 'screen.prg') + ' 0 $0400 $07e7',
         'screenshot ' + quoted(work / 'screen.png') + ' 2', 'quit',
     ]
+    if wrapped:
+        # One entry executes the loader; its final jump enters the native
+        # program at the same SYS address after decompression.
+        offset = commands.index('save ' + quoted(work / 'error.prg') +
+                                f' 0 ${labels["error_code"]:04x} ${labels["error_code"]:04x}')
+        commands[offset:offset] = ['g', 'r']
     script = work / 'loader.mon'
     script.write_text('\n'.join(commands) + '\n', encoding='ascii')
     args = [str(options.vice.resolve()), '-default', '-console', '-warp',
@@ -107,7 +114,7 @@ def main() -> int:
     screen_text = ''.join(chr((c & 63) + 64) if (c & 63) < 32 else chr(c & 127)
                           for c in screen)
     checks = {
-        'single_native_entry_via_BASIC_SYS': entry_count == 1 and sys_return == 0xE146,
+        'loader_native_entry_via_BASIC_SYS': entry_count == (2 if wrapped else 1) and sys_return == 0xE146,
         'full_boot_reaches_first_keyboard_request': keyboard_count == 1 and keyboard is not None,
         'ROM_banking_on_entry': entry is not None and entry['banking'] == 0x37,
         'runtime_banking_on_first_input': keyboard is not None and keyboard['banking'] == 0x35,

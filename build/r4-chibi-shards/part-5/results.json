@@ -1,0 +1,829 @@
+{
+  "passed": 102,
+  "total": 102,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "build\\r4-chibi-shards\\chibi-profile.json": "3a6abc3690c4129645e27a777d79ac73cabd95bbea4311a3263eab8313542614"
+  },
+  "case_selector": "^(?:chibi\\-L0645|chibi\\-L0670|chibi\\-L0703|chibi\\-L0711|chibi\\-L0737|chibi\\-L0750|chibi\\-L0764|chibi\\-L0810|chibi\\-L0822|chibi\\-L0869|chibi\\-L0887|chibi\\-L0895|chibi\\-L0907|chibi\\-L0931|chibi\\-L0938|chibi\\-L0947|chibi\\-L0958|chibi\\-L1028|chibi\\-L1041|chibi\\-L1075|chibi\\-L1082|chibi\\-L1090|chibi\\-L1111|chibi\\-L1118|chibi\\-L1126|chibi\\-L1136|chibi\\-L1144|chibi\\-L1153|chibi\\-L1167|chibi\\-L1181|chibi\\-L1188|chibi\\-L1205|chibi\\-L1214|chibi\\-L1227|chibi\\-L1234|chibi\\-L1240|chibi\\-L1298|chibi\\-L1324|chibi\\-L1332|chibi\\-L1346|chibi\\-L1353|chibi\\-L1360|chibi\\-L1367|chibi\\-L1443|chibi\\-L1450|chibi\\-L1457|chibi\\-L1464|chibi\\-L1471|chibi\\-L1482|chibi\\-L1496|chibi\\-L1510|chibi\\-L1527|chibi\\-L1535|chibi\\-L1542|chibi\\-L1549|chibi\\-L1561|chibi\\-L1575|chibi\\-L1587|chibi\\-L1596|chibi\\-L1605|chibi\\-L1629|chibi\\-L1642|chibi\\-L1650|chibi\\-L1662|chibi\\-L1669|chibi\\-L1695|chibi\\-L1732|chibi\\-L1781|chibi\\-L1820|chibi\\-L1847|chibi\\-L1863|chibi\\-L1927|chibi\\-L1980|chibi\\-L1987|chibi\\-L2003|chibi\\-L2021|chibi\\-L2030|chibi\\-L2066|chibi\\-L2092|chibi\\-L2099|chibi\\-L2127|chibi\\-L2164|chibi\\-L2189|chibi\\-L2196|chibi\\-L2203|chibi\\-L2211|chibi\\-L2219|chibi\\-L2226|chibi\\-L2239|chibi\\-L2246|chibi\\-L2252|chibi\\-L2261|chibi\\-L2267|chibi\\-L2273|chibi\\-L2288|chibi\\-L2295|chibi\\-L2301|chibi\\-L2356|chibi\\-L2424|chibi\\-L2430|chibi\\-L2436|chibi\\-L2452)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 103.963,
+  "tests": [
+    {
+      "name": "chibi-L0645",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0670",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L0703",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0711",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0737",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0750",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0764",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0810",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0822",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0869",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0887",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0895",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0907",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0931",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0938",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0947",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L0958",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1028",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1041",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1075",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1082",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1090",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1111",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1118",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1126",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1136",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1144",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1153",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1167",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1181",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1188",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1205",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1214",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1227",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1234",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1240",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1298",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1324",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1332",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1346",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1353",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1360",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1367",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1443",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1450",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1457",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1464",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1471",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1482",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1496",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1510",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1527",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1535",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1542",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1549",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1561",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1575",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1587",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1596",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1605",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1629",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1642",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1650",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1662",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1669",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1695",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1732",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1781",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1820",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1847",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1863",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1927",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L1980",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L1987",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2003",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2021",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2030",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2066",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2092",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2099",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2127",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2164",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2189",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2196",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2203",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2211",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2219",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2226",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2239",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "chibi-L2246",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2252",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2261",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2267",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2273",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2288",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2295",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2301",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2356",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2424",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2430",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2436",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "chibi-L2452",
+      "suite": "chibi-profile.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

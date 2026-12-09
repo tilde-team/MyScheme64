@@ -2,7 +2,7 @@
   {
     "name": "registered-standard-libraries",
     "source": "(list (cons 'base (cond-expand ((library (scheme base)) #t) (else #f))) (cons 'case-lambda (cond-expand ((library (scheme case-lambda)) #t) (else #f))) (cons 'char (cond-expand ((library (scheme char)) #t) (else #f))) (cons 'complex (cond-expand ((library (scheme complex)) #t) (else #f))) (cons 'cxr (cond-expand ((library (scheme cxr)) #t) (else #f))) (cons 'eval (cond-expand ((library (scheme eval)) #t) (else #f))) (cons 'file (cond-expand ((library (scheme file)) #t) (else #f))) (cons 'inexact (cond-expand ((library (scheme inexact)) #t) (else #f))) (cons 'lazy (cond-expand ((library (scheme lazy)) #t) (else #f))) (cons 'load (cond-expand ((library (scheme load)) #t) (else #f))) (cons 'process-context (cond-expand ((library (scheme process-context)) #t) (else #f))) (cons 'r5rs (cond-expand ((library (scheme r5rs)) #t) (else #f))) (cons 'read (cond-expand ((library (scheme read)) #t) (else #f))) (cons 'repl (cond-expand ((library (scheme repl)) #t) (else #f))) (cons 'time (cond-expand ((library (scheme time)) #t) (else #f))) (cons 'write (cond-expand ((library (scheme write)) #t) (else #f))))",
-    "expect": "((base . #t) (case-lambda . #f) (char . #f) (complex . #f) (cxr . #f) (eval . #t) (file . #f) (inexact . #f) (lazy . #f) (load . #f) (process-context . #f) (r5rs . #f) (read . #t) (repl . #t) (time . #f) (write . #t))"
+    "expect": "((base . #t) (case-lambda . #f) (char . #f) (complex . #f) (cxr . #f) (eval . #t) (file . #f) (inexact . #t) (lazy . #f) (load . #f) (process-context . #f) (r5rs . #f) (read . #t) (repl . #t) (time . #f) (write . #t))"
   },
   {
     "name": "disk-include-top-level",

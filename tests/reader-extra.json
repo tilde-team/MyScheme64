@@ -20,6 +20,6 @@
  {"name":"string-continuation-lf","source":"\"ab\\\n   cd\"","expect":"\"abcd\""},
  {"name":"string-continuation-space-crlf","source":"\"ab\\  \r\n\tcd\"","expect":"\"abcd\""},
  {"name":"invalid-numeric-symbol","source":"42junk","error":true},
- {"name":"unsupported-rational-literal","source":"1/2","error":true},
- {"name":"unsupported-decimal-literal","source":".5","error":true}
+ {"name":"unsupported-exact-rational-literal","source":"#e1/2","error":true},
+ {"name":"unsupported-exact-decimal-literal","source":"#e.5","error":true}
 ]

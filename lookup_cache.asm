@@ -1,4 +1,4 @@
-; Direct-mapped frame-local binding cache in REU $F90000. A frame cannot
+; 8192-entry direct-mapped frame-local cache in REU $F90000. A frame cannot
 ; gain a second binding for an existing identifier; updates preserve the
 ; binding cell. Clear at every GC before any frame handle can be reused.
 lookup_cache_init:
@@ -61,22 +61,28 @@ lookup_store:
     lda #$90
     jmp lookup_dma
 lookup_address:
-    lda obj
+    ; Use the full reserved 64 KiB, rather than folding every frame and
+    ; identifier into just 256 slots. Full tags still validate every hit.
+    lda obj+1
     lsr a
+    sta lookup_hash+1
+    lda obj
+    ror a
     eor obj+1
     eor ev4
-    eor ev4+1
     sta lookup_hash
-    asl a
-    asl a
-    asl a
-    sta lookup_low
+    lda lookup_hash+1
+    eor ev4+1
+    sta lookup_hash+1
+    asl lookup_hash
+    rol lookup_hash+1
+    asl lookup_hash
+    rol lookup_hash+1
+    asl lookup_hash
+    rol lookup_hash+1
     lda lookup_hash
-    lsr a
-    lsr a
-    lsr a
-    lsr a
-    lsr a
+    sta lookup_low
+    lda lookup_hash+1
     sta lookup_high
     rts
 lookup_dma:
@@ -101,7 +107,7 @@ lookup_dma:
     sta $df01
     rts
 lookup_zero: .byte 0
-lookup_hash: .byte 0
+lookup_hash: .word 0
 lookup_low: .byte 0
 lookup_high: .byte 0
 lookup_command: .byte 0

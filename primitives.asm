@@ -731,6 +731,8 @@ pm_eqv_values:
     bne pm_equal_no
     cmp #T_INT
     beq pm_equal_payload
+    cmp #T_FLOAT
+    beq pm_equal_float
     cmp #T_CHAR
     bne pm_equal_no
 pm_equal_payload:
@@ -745,6 +747,16 @@ pm_equal_payload:
 pm_equal_yes:
     lda #1
     rts
+pm_equal_float:
+    ldy #2
+pm_equal_float_loop:
+    #hlda pm_a
+    #hcmp pm_b
+    bne pm_equal_no
+    iny
+    cpy #7
+    bne pm_equal_float_loop
+    jmp pm_equal_yes
 pm_equal_no:
     lda #0
     rts

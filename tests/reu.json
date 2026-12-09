@@ -1,19 +1,87 @@
 [
-  {"name": "reu-bank-count", "source": "(reu-bank-count)", "expect": "494"},
-  {"name": "reu-first-byte", "source": "(reu-u8-set! 0 0 42) (reu-u8-ref 0 0)", "expect": "42"},
-  {"name": "reu-last-byte", "source": "(reu-u8-set! 493 32767 255) (reu-u8-ref 493 32767)", "expect": "255"},
-  {"name": "reu-even-odd-banks", "source": "(reu-u8-set! 0 0 20) (reu-u8-set! 1 0 42) (list (reu-u8-ref 0 0) (reu-u8-ref 1 0))", "expect": "(20 42)"},
-  {"name": "reu-low-high-banks", "source": "(reu-u8-set! 0 1 20) (reu-u8-set! 256 1 42) (list (reu-u8-ref 0 1) (reu-u8-ref 256 1))", "expect": "(20 42)"},
-  {"name": "reu-bank-boundary", "source": "(reu-u8-set! 2 32767 20) (reu-u8-set! 3 0 42) (list (reu-u8-ref 2 32767) (reu-u8-ref 3 0))", "expect": "(20 42)"},
-  {"name": "reu-byte-boundaries", "source": "(reu-u8-set! 2 0 0) (reu-u8-set! 2 1 255) (list (reu-u8-ref 2 0) (reu-u8-ref 2 1))", "expect": "(0 255)"},
-  {"name": "reu-error-negative-bank", "source": "(reu-u8-ref -1 0)", "error": true},
-  {"name": "reu-error-bank-too-large", "source": "(reu-u8-ref 494 0)", "error": true},
-  {"name": "reu-error-negative-offset", "source": "(reu-u8-ref 0 -1)", "error": true},
-  {"name": "reu-error-negative-byte", "source": "(reu-u8-set! 0 0 -1)", "error": true},
-  {"name": "reu-error-byte-too-large", "source": "(reu-u8-set! 0 0 256)", "error": true},
-  {"name": "reu-error-bank-type", "source": "(reu-u8-ref #t 0)", "error": true},
-  {"name": "reu-error-offset-type", "source": "(reu-u8-ref 0 #t)", "error": true},
-  {"name": "reu-error-byte-type", "source": "(reu-u8-set! 0 0 #t)", "error": true},
-  {"name": "reu-error-too-few-args", "source": "(reu-u8-ref 0)", "error": true},
-  {"name": "reu-error-too-many-args", "source": "(reu-u8-ref 0 0 0)", "error": true}
+  {
+    "name": "reu-bank-count",
+    "source": "(reu-bank-count)",
+    "expect": "480"
+  },
+  {
+    "name": "reu-first-byte",
+    "source": "(reu-u8-set! 0 0 42) (reu-u8-ref 0 0)",
+    "expect": "42"
+  },
+  {
+    "name": "reu-last-byte",
+    "source": "(reu-u8-set! 479 32767 255) (reu-u8-ref 479 32767)",
+    "expect": "255"
+  },
+  {
+    "name": "reu-even-odd-banks",
+    "source": "(reu-u8-set! 0 0 20) (reu-u8-set! 1 0 42) (list (reu-u8-ref 0 0) (reu-u8-ref 1 0))",
+    "expect": "(20 42)"
+  },
+  {
+    "name": "reu-low-high-banks",
+    "source": "(reu-u8-set! 0 1 20) (reu-u8-set! 256 1 42) (list (reu-u8-ref 0 1) (reu-u8-ref 256 1))",
+    "expect": "(20 42)"
+  },
+  {
+    "name": "reu-bank-boundary",
+    "source": "(reu-u8-set! 2 32767 20) (reu-u8-set! 3 0 42) (list (reu-u8-ref 2 32767) (reu-u8-ref 3 0))",
+    "expect": "(20 42)"
+  },
+  {
+    "name": "reu-byte-boundaries",
+    "source": "(reu-u8-set! 2 0 0) (reu-u8-set! 2 1 255) (list (reu-u8-ref 2 0) (reu-u8-ref 2 1))",
+    "expect": "(0 255)"
+  },
+  {
+    "name": "reu-error-negative-bank",
+    "source": "(reu-u8-ref -1 0)",
+    "error": true
+  },
+  {
+    "name": "reu-error-bank-too-large",
+    "source": "(reu-u8-ref 480 0)",
+    "error": true
+  },
+  {
+    "name": "reu-error-negative-offset",
+    "source": "(reu-u8-ref 0 -1)",
+    "error": true
+  },
+  {
+    "name": "reu-error-negative-byte",
+    "source": "(reu-u8-set! 0 0 -1)",
+    "error": true
+  },
+  {
+    "name": "reu-error-byte-too-large",
+    "source": "(reu-u8-set! 0 0 256)",
+    "error": true
+  },
+  {
+    "name": "reu-error-bank-type",
+    "source": "(reu-u8-ref #t 0)",
+    "error": true
+  },
+  {
+    "name": "reu-error-offset-type",
+    "source": "(reu-u8-ref 0 #t)",
+    "error": true
+  },
+  {
+    "name": "reu-error-byte-type",
+    "source": "(reu-u8-set! 0 0 #t)",
+    "error": true
+  },
+  {
+    "name": "reu-error-too-few-args",
+    "source": "(reu-u8-ref 0)",
+    "error": true
+  },
+  {
+    "name": "reu-error-too-many-args",
+    "source": "(reu-u8-ref 0 0 0)",
+    "error": true
+  }
 ]

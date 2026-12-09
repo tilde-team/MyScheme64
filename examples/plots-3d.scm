@@ -1,0 +1,13 @@
+(import (scheme base) (scheme inexact) (myscheme plot))
+; Reuse one small grid for contours, a wire mesh, and a filled surface.
+(let ((g (plot-grid (lambda (x y) (* (sin x) (cos y))) -3 3 -3 3 8 8)))
+  (let ((p (make-plot -3 3 -3 3 '((title . "HEATMAP AND CONTOURS")))))
+    (plot-heatmap! p g)
+    (plot-contour! p g '(-0.75 -0.5 -0.25 0 0.25 0.5 0.75))
+    (plot-show! p))
+  (let ((p (make-plot -3 3 -3 3 '((title . "WIRE MESH") (axes . #f)))))
+    (plot-wireframe! p g '((azimuth . 40) (elevation . 25)))
+    (plot-show! p))
+  (let ((p (make-plot -3 3 -3 3 '((title . "FILLED SURFACE") (axes . #f)))))
+    (plot-surface! p g '((azimuth . 40) (elevation . 25)))
+    (plot-show! p)))

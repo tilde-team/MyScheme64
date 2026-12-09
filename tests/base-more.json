@@ -54,10 +54,10 @@
     "expect": "-1"
   },
   {
-    "name": "divide-nonintegral",
-    "source": "(/ 3 2)",
+    "name": "divide-nonintegral-inexact",
+    "source": "(let ((v (/ 3 2))) (and (inexact? v) (= v 1.5)))",
     "max_steps": 100000000,
-    "error": true
+    "expect": "#t"
   },
   {
     "name": "divide-zero",
@@ -84,10 +84,10 @@
     "expect": "-32768"
   },
   {
-    "name": "inexact-restriction",
-    "source": "(inexact 42)",
+    "name": "inexact-conversion",
+    "source": "(let ((v (inexact 42))) (and (inexact? v) (= v 42)))",
     "max_steps": 100000000,
-    "error": true
+    "expect": "#t"
   },
   {
     "name": "fraction-parts",
@@ -210,10 +210,10 @@
     "expect": "-1"
   },
   {
-    "name": "expt-negative-fraction-restriction",
-    "source": "(expt 2 -1)",
+    "name": "expt-negative-fraction-inexact",
+    "source": "(let ((v (expt 2 -1))) (and (inexact? v) (< (abs (- v .5)) 1e-6)))",
     "max_steps": 100000000,
-    "error": true
+    "expect": "#t"
   },
   {
     "name": "expt-negative-zero",
@@ -402,9 +402,9 @@
     "max_steps": 100000000
   },
   {
-    "name": "string-number-inexact-unsupported",
-    "source": "(string->number \"#i42\")",
-    "expect": "#f",
+    "name": "string-number-inexact",
+    "source": "(let ((v (string->number \"#i42\"))) (and (inexact? v) (= v 42)))",
+    "expect": "#t",
     "max_steps": 100000000
   },
   {

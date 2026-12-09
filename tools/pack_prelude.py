@@ -1,9 +1,15 @@
 """Build a bounded-window LZ stream for the assembly bootstrap decoder."""
 from pathlib import Path
+from lzpack import compress, decompress
+import huffpack
 ROOT = Path(__file__).resolve().parents[1]
-names = ['library.scm','library_extra.scm','data.scm','base_more.scm','macros.scm','libraries.scm']
+names = ['library.scm','library_extra.scm','data.scm','base_more.scm','float.scm','graphics.scm','macros.scm','libraries.scm','plotting.scm']
 source = b'\n'.join((ROOT/n).read_bytes() for n in names if (ROOT/n).exists())
 source += b'\n(%register-builtins)\n' if (ROOT/'libraries.scm').exists() else b''
+source += b"\n(%register-if-complete '(scheme inexact) %inexact-exports)\n" if (ROOT/'float.scm').exists() else b''
+source += b"\n(%register-library '(myscheme numeric) %numeric-exports)\n" if (ROOT/'float.scm').exists() else b''
+source += b"\n(%register-library '(myscheme graphics) %graphics-exports)\n" if (ROOT/'graphics.scm').exists() else b''
+source += b"\n(%register-library '(myscheme plot) %plot-exports)\n" if (ROOT/'plotting.scm').exists() else b''
 # Lexical minification leaves original source files readable. Quoted strings,
 # escaped identifiers, and character literals are copied byte-for-byte.
 tokens=[]
@@ -32,44 +38,33 @@ while i<len(source):
         i+=1
         while i<len(source) and source[i] not in b' \t\r\n()\"\'`,;|':i+=1
     tokens.append(source[start:i])
+# Plot helper identifiers are private, and all their definitions/references
+# are in this source stream. Shorten them without changing exported names,
+# strings, source files, or the native primitive ABI.
+private_names=sorted({t for t in tokens if t.startswith(b'%plot-')})
+used=set(tokens); private_map={}
+for i,name in enumerate(private_names):
+    candidate=('%p'+format(i,'x')).encode('ascii')
+    while candidate in used: candidate+=b'x'
+    private_map[name]=candidate;used.add(candidate)
+tokens=[private_map.get(t,t) for t in tokens]
 minified=bytearray()
 for token in tokens:
     if minified and minified[-1] not in b'()\"\'`,' and token[0] not in b'()\"\'`,':minified.append(32)
     minified.extend(token)
 source=bytes(minified)+b'\0'
-if len(source)>65535:
-    raise SystemExit('Bootstrap source exceeds the 65535-byte streaming limit')
-out = bytearray()
-literals = bytearray()
-def flush():
-    while literals:
-        count = min(128,len(literals))
-        out.append(count-1)
-        out.extend(literals[:count])
-        del literals[:count]
-pos=0
-while pos<len(source):
-    best_len=0
-    best_distance=0
-    floor=max(0,pos-8192)
-    candidate=source.rfind(source[pos:pos+3],floor,pos+2) if pos+3<=len(source) else -1
-    while candidate>=floor and candidate>=0:
-        distance=pos-candidate
-        length=0
-        while length<130 and pos+length<len(source) and source[pos+length]==source[pos+length-distance]:
-            length+=1
-        if length>best_len:
-            best_len,best_distance=length,distance
-            if best_len==130:break
-        candidate=source.rfind(source[pos:pos+3],floor,candidate+2)
-    if best_len>=3:
-        flush()
-        out.extend((128+best_len-3,best_distance&255,(best_distance>>8)&31))
-        pos+=best_len
-    else:
-        literals.append(source[pos]);pos+=1
-        if len(literals)==128:flush()
-flush()
+if len(source)>131072:
+    raise SystemExit('Bootstrap source exceeds its 128 KiB REU reservation')
+choices=[]
+for minimum in (3,4):
+    for lazy in (False,True):
+        plain=compress(source,8192,minimum,lazy)
+        assert decompress(plain)==source
+        packed=huffpack.compress(plain)
+        assert huffpack.decompress(packed)==plain
+        choices.append(packed)
+out=min(choices,key=len)
+if len(out)>65535: raise SystemExit('Packed bootstrap exceeds 64 KiB')
 (ROOT/'build').mkdir(exist_ok=True)
 (ROOT/'build/prelude.pack').write_bytes(out)
 (ROOT/'build/prelude.source').write_bytes(source)

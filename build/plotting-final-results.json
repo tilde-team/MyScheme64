@@ -1,0 +1,476 @@
+{
+  "passed": 38,
+  "total": 38,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": null,
+  "combined_disjoint_runs": true,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "snapshot_sha256": "409c9fbc34cd4531918b621d1844d260bdb29518c27d90605783a01092ee836a",
+  "labels_sha256": "757fb86e1bd4021129ebfa77f5b9424c399c1dc1f205141e53f5646964f9e477",
+  "seconds": 627.413,
+  "component_runs": [
+    {
+      "report": "build/plotting-final-prefix-results.json",
+      "case_selector": null,
+      "accepted_cases": [
+        "plot-object-and-scene-order",
+        "plot-coordinate-transform",
+        "plot-logarithmic-transform",
+        "plot-data-bounds",
+        "plot-point-marker",
+        "plot-line-clipping",
+        "plot-line-gaps",
+        "plot-lines-and-points",
+        "plot-post-steps"
+      ],
+      "seconds": 267.751,
+      "stopped_after_completed_prefix": true
+    },
+    {
+      "report": "build/plotting-final-shard-1-results.json",
+      "case_selector": "^(?:plot\\-impulses|plot\\-vectors\\-with\\-arrowheads|plot\\-box\\-and\\-whiskers|plot\\-histogram\\-render|plot\\-heatmap\\-dither|plot\\-surface\\-fill|plot\\-invalid\\-viewport\\-error|plot\\-mapping\\-overflow\\-gap)$",
+      "accepted_cases": [
+        "plot-impulses",
+        "plot-vectors-with-arrowheads",
+        "plot-box-and-whiskers",
+        "plot-histogram-render",
+        "plot-heatmap-dither",
+        "plot-surface-fill",
+        "plot-invalid-viewport-error",
+        "plot-mapping-overflow-gap"
+      ],
+      "seconds": 287.644,
+      "stopped_after_completed_prefix": false
+    },
+    {
+      "report": "build/plotting-final-shard-2-results.json",
+      "case_selector": "^(?:plot\\-filled\\-bars|plot\\-bubble\\-outline|plot\\-pie\\-wedges|plot\\-sampling\\-discontinuity|plot\\-contour\\-interpolation|plot\\-multiplot\\-preserves\\-panels\\-and\\-options|plot\\-filled\\-polygon\\-viewport\\-clipping)$",
+      "accepted_cases": [
+        "plot-filled-bars",
+        "plot-bubble-outline",
+        "plot-pie-wedges",
+        "plot-sampling-discontinuity",
+        "plot-contour-interpolation",
+        "plot-multiplot-preserves-panels-and-options",
+        "plot-filled-polygon-viewport-clipping"
+      ],
+      "seconds": 309.665,
+      "stopped_after_completed_prefix": false
+    },
+    {
+      "report": "build/plotting-final-shard-3-results.json",
+      "case_selector": "^(?:plot\\-filled\\-curves|plot\\-candlestick|plot\\-quantile\\-linear\\-interpolation|plot\\-parametric\\-sampling|plot\\-contour\\-saddle\\-determinant|plot\\-invalid\\-range\\-error|plot\\-filled\\-polygon\\-fully\\-outside)$",
+      "accepted_cases": [
+        "plot-filled-curves",
+        "plot-candlestick",
+        "plot-quantile-linear-interpolation",
+        "plot-parametric-sampling",
+        "plot-contour-saddle-determinant",
+        "plot-invalid-range-error",
+        "plot-filled-polygon-fully-outside"
+      ],
+      "seconds": 217.487,
+      "stopped_after_completed_prefix": false
+    },
+    {
+      "report": "build/plotting-final-shard-4-results.json",
+      "case_selector": "^(?:plot\\-error\\-bars|plot\\-ohlc|plot\\-histogram\\-last\\-bin\\-inclusive|plot\\-polar\\-sampling|plot\\-wiremesh\\-both\\-directions|plot\\-invalid\\-pie\\-error|plot\\-parametric\\-exception\\-gap)$",
+      "accepted_cases": [
+        "plot-error-bars",
+        "plot-ohlc",
+        "plot-histogram-last-bin-inclusive",
+        "plot-polar-sampling",
+        "plot-wiremesh-both-directions",
+        "plot-invalid-pie-error",
+        "plot-parametric-exception-gap"
+      ],
+      "seconds": 221.995,
+      "stopped_after_completed_prefix": false
+    }
+  ],
+  "tests": [
+    {
+      "name": "plot-object-and-scene-order",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "c9a7de1b8a90e7c5b00ffd05ffae72ad07d5508a748d7fce17835e47f0d4b5e2",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-coordinate-transform",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "7e9afaf4e3541761b1c2cf499dc896ada4544e284e6824a757c1afd1fb1cedae",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-logarithmic-transform",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "0519d162582075316e5f5010e0857a4061e9b72581df88d774b073dbf5ffe5e9",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-data-bounds",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "98c842c3cd43119263984a44a9b750ce4190c48fcdd72b02c1a79f2ceb311e16",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-point-marker",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "b45b5f1bb5242e2e219b5f52cfefdf99b4fc06eacb7bf2afca63a983d52a25fb",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-line-clipping",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "a4c88758047907c5e9a6db972f190e249771137b80fc53c32b40badf0bcc0eda",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-line-gaps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "7c71d53e2d957c04fa622bde51b47c6859b4c8402c6ce872651effe46283a870",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-lines-and-points",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "5463f68b0ae557d7d2dfc9f78c235dffba6c64881ddcdf5d491b56f8c9e51dfd",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-post-steps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "b5b84461b80014b1ac04dfaf17734a42b05081fe5ab278ca84e9e3ebc0040f9a",
+      "component_report": "build/plotting-final-prefix-results.json"
+    },
+    {
+      "name": "plot-impulses",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "942d4d0e303cc9f20857aa4a673b4b9167188382d1f20f768bf9445f3048d610",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-filled-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "4031a416269c0ad10974be4fe5fa9f6097a40cb67088dba2f5d935c727005b28",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-filled-curves",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "55a21630f2906b3e582de4efd4f7a4ba3e0c98772c71801ed7724f2396d85496",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-error-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4,
+      "case_source_sha256": "fe27c422ad6b758bf5be359cda00d3d6104de38b8f0f424ab2a47ca5a45a94de",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-vectors-with-arrowheads",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "9b0732386727bd8f61ab0244e276a57f7ed71395b07b5376ce3da724ff4d7df2",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-bubble-outline",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5,
+      "case_source_sha256": "7e552d43248d32c7b2a06fb9a5693087d74e2ce660f9b321251eaebaf42e48e4",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-candlestick",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5,
+      "case_source_sha256": "f92f843f2b17db12f85f1cd975dd621df3fd0553aba3c048a446bb49ee6d32c6",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-ohlc",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "db499520beea08c7e1761a351daae068a6fb6361a1642f8cf16d2f02d8391f5f",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-box-and-whiskers",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 9,
+      "case_source_sha256": "451a8b8a3b2609aede3c735736b12b01690776d40cc718fcb3fa59e9be560180",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-pie-wedges",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 12,
+      "case_source_sha256": "fe405dad1106dd26a5c192f1663958782c57f7400573a8796d6aefa4ca9b32ef",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-quantile-linear-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "519e226c23350ad22f7e920caec1791527d812628903cb3062544d6149f7bcf5",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-histogram-last-bin-inclusive",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "7bac552fa8bb662523488f1d9764c929cbe5b8f1bc3cf976d3004901e948d458",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-histogram-render",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "9f22142e057a2c6f72945d29ac219d2a47f067a3dfe808698562fa700ed0a27d",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-sampling-discontinuity",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "1395f2664a12027b6f29ab66336e7c11cf3295941f7baf533f92d30c8ca6fd29",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-parametric-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "c6af3e13394e17ec1ead4991724d34d469afc8a83be23f2b89c135326f012221",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-polar-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "a81ed8628c33f5254d1cb76466447828f8bed78fa0172304f9f1f1e3cc325be1",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-heatmap-dither",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "4ed9bc7dcd170361b2b6eb4fe488752dd90c53295ac48f3de908ff2904f7cc41",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-contour-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2,
+      "case_source_sha256": "1c61e12e281ca35e0adf5bbcf2864dc57dd779e3a41e70cf1ba62b06736e9113",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-contour-saddle-determinant",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "7d6a3ac200c1928f3cd797eaaf39fe09547e8b9c3cf6a77c12f147c63fbbf63a",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-wiremesh-both-directions",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 6,
+      "case_source_sha256": "915ed48865f8719e2bea3af92bfdf77ad3296553968a0ca09c3fb64c862fc619",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-surface-fill",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "2ac776f7ab848a9f0c2e5b21b1c2ad54b7c9cbc211dc9045ddbbc706001c369f",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-multiplot-preserves-panels-and-options",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "bbaa2c008957e1873ddc0b236845e82475c35e48bc014dae354a69b6c4fc50d7",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-invalid-range-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "82dd21f55472bd78abe21b91766873ce921b8812d441fdd91d14ba5b2940eb47",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-invalid-pie-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "ab617678a5c6c2c6e3a81ff4a51ed1a20e13b084a84a689d9ba900a1a3eed297",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-invalid-viewport-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "6343b5ce167a5b883529c294adb7d15076edb3f6ff30c7eb2a526901642d5945",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    },
+    {
+      "name": "plot-filled-polygon-viewport-clipping",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4,
+      "case_source_sha256": "84d959bf67b3aaa64c597724a5a3f291b51bfb1e4fb5363e2fa6cb3d0cccb8ea",
+      "component_report": "build/plotting-final-shard-2-results.json"
+    },
+    {
+      "name": "plot-filled-polygon-fully-outside",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3,
+      "case_source_sha256": "042dab96c1fe8c6202174bb19be6f0c35211031a54b4a58ad37ced4003cec91f",
+      "component_report": "build/plotting-final-shard-3-results.json"
+    },
+    {
+      "name": "plot-parametric-exception-gap",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "3e29a5659087b35fb740545ba050057b8d205704c6a2d2901a938e2abb1f62fb",
+      "component_report": "build/plotting-final-shard-4-results.json"
+    },
+    {
+      "name": "plot-mapping-overflow-gap",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1,
+      "case_source_sha256": "3fd91fd7f207bbc74a8d7bf35780fc686f945cc48a531e432bbe78a006372307",
+      "component_report": "build/plotting-final-shard-1-results.json"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ build = root / "build"
 def quoted(path):
     return '"' + str(path).replace('\\', '/') + '"'
 
-reu_source = b'(reu-u8-set! 493 32767 42) (reu-u8-ref 493 32767)\0'
+reu_source = b'(reu-u8-set! 479 32767 42) (reu-u8-ref 479 32767)\0'
 def word(value):
     return [value & 255, value >> 8]
 stub = [0xA9, 0, 0x85, labels['src'], 0xA9, 0xF0, 0x85, labels['src'] + 1,
@@ -83,7 +83,7 @@ report = {'program_sha256': hashlib.sha256((build / 'myscheme.prg').read_bytes()
           'engine': 'VICE x64sc / actual C64 ROM / 16 MiB REU',
           'passed': 1, 'total': 1,
           'checks': ['full startup', 'ROM screen-editor keyboard input',
-                     'evaluation', 'ROM screen output', 'public REU last byte $F6FFFF'],
+                     'evaluation', 'ROM screen output', 'public REU last byte $EFFFFF'],
           'seconds': round(time.monotonic()-started, 3)}
 (build / 'vice-smoke-results.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
-print('VICE boot, ROM keyboard input, evaluation, screen output and REU $f6ffff passed.')
+print('VICE boot, ROM keyboard input, evaluation, screen output and REU $efffff passed.')

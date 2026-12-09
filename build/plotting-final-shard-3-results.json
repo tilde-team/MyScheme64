@@ -1,0 +1,69 @@
+{
+  "passed": 7,
+  "total": 7,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-filled\\-curves|plot\\-candlestick|plot\\-quantile\\-linear\\-interpolation|plot\\-parametric\\-sampling|plot\\-contour\\-saddle\\-determinant|plot\\-invalid\\-range\\-error|plot\\-filled\\-polygon\\-fully\\-outside)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 217.487,
+  "tests": [
+    {
+      "name": "plot-filled-curves",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-candlestick",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "plot-quantile-linear-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-parametric-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-contour-saddle-determinant",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-invalid-range-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-filled-polygon-fully-outside",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    }
+  ]
+}

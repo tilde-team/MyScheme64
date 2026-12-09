@@ -1,0 +1,715 @@
+BREAK: 1  C:$cf50  (Stop on exec)
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/000-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/000-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)  178/$0b2,  41/$29
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1460334119
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/000-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/000-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/000-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/001-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/001-source.prg' from F000 to F04C (004D bytes)
+#1 (Stop on  exec cf50)  285/$11d,   2/$02
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1464724109
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/001-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/001-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/001-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/002-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/002-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)  289/$121,  27/$1b
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1527269778
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/002-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/002-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/002-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/003-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/003-source.prg' from F000 to F046 (0047 bytes)
+#1 (Stop on  exec cf50)  152/$098,  57/$39
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1460076969
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/003-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/003-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/003-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/004-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/004-source.prg' from F000 to F065 (0066 bytes)
+#1 (Stop on  exec cf50)   49/$031,  15/$0f
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1557249702
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/004-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/004-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/004-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/005-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/005-source.prg' from F000 to F070 (0071 bytes)
+#1 (Stop on  exec cf50)   44/$02c,  34/$22
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 2018497102
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/005-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/005-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/005-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/006-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/006-source.prg' from F000 to F05F (0060 bytes)
+#1 (Stop on  exec cf50)   54/$036,  23/$17
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1842124433
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/006-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/006-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/006-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/007-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/007-source.prg' from F000 to F090 (0091 bytes)
+#1 (Stop on  exec cf50)   39/$027,  25/$19
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1512335122
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/007-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/007-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/007-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/008-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/008-source.prg' from F000 to F05F (0060 bytes)
+#1 (Stop on  exec cf50)  308/$134,  15/$0f
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1458710835
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/008-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/008-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/008-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/009-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/009-source.prg' from F000 to F05D (005E bytes)
+#1 (Stop on  exec cf50)  254/$0fe,  11/$0b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1447916285
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/009-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/009-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/009-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/010-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/010-source.prg' from F000 to F052 (0053 bytes)
+#1 (Stop on  exec cf50)   42/$02a,  59/$3b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1431686777
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/010-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/010-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/010-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/011-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/011-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   84/$054,   9/$09
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1441222533
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/011-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/011-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/011-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/012-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/012-source.prg' from F000 to F078 (0079 bytes)
+#1 (Stop on  exec cf50)   58/$03a,  35/$23
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1452562433
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/012-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/012-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/012-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/013-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/013-source.prg' from F000 to F04A (004B bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  11/$0b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1461436274
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/013-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/013-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/013-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/014-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/014-source.prg' from F000 to F053 (0054 bytes)
+#1 (Stop on  exec cf50)   23/$017,  19/$13
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1445601988
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/014-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/014-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/014-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/015-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/015-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)  141/$08d,  33/$21
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1500272772
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/015-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/015-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/015-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/016-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/016-source.prg' from F000 to F050 (0051 bytes)
+#1 (Stop on  exec cf50)  126/$07e,  26/$1a
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1540035908
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/016-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/016-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/016-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/017-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/017-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)  232/$0e8,   0/$00
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1499708448
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/017-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/017-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/017-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/018-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/018-source.prg' from F000 to F045 (0046 bytes)
+#1 (Stop on  exec cf50)   76/$04c,  52/$34
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1439728216
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/018-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/018-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/018-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/019-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/019-source.prg' from F000 to F066 (0067 bytes)
+#1 (Stop on  exec cf50)  293/$125,   2/$02
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1432862237
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/019-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/019-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/019-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/020-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/020-source.prg' from F000 to F05C (005D bytes)
+#1 (Stop on  exec cf50)   83/$053,  57/$39
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1470844110
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/020-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/020-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/020-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/021-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/021-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)   11/$00b,   8/$08
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1330652933
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/021-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/021-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/021-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/022-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/022-source.prg' from F000 to F035 (0036 bytes)
+#1 (Stop on  exec cf50)   89/$059,  31/$1f
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1329498166
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/022-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/022-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/022-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/023-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/023-source.prg' from F000 to F096 (0097 bytes)
+#1 (Stop on  exec cf50)  266/$10a,  10/$0a
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1570138048
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/023-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/023-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/023-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/024-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/024-source.prg' from F000 to F031 (0032 bytes)
+#1 (Stop on  exec cf50)   38/$026,   4/$04
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1432865830
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/024-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/024-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/024-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/025-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/025-source.prg' from F000 to F037 (0038 bytes)
+#1 (Stop on  exec cf50)   14/$00e,  12/$0c
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1437955230
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/025-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/025-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/025-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/026-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/026-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)  306/$132,  17/$11
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1523202047
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/026-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/026-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/026-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/027-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/027-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)  168/$0a8,  34/$22
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1459940362
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/027-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/027-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/027-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/028-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/028-source.prg' from F000 to F033 (0034 bytes)
+#1 (Stop on  exec cf50)  242/$0f2,  44/$2c
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1335817394
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/028-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/028-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/028-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/029-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/029-source.prg' from F000 to F042 (0043 bytes)
+#1 (Stop on  exec cf50)  279/$117,  14/$0e
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1336252127
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/029-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/029-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/029-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/030-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/030-source.prg' from F000 to F0B2 (00B3 bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  23/$17
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1428158048
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/030-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/030-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/030-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/031-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/031-source.prg' from F000 to F068 (0069 bytes)
+#1 (Stop on  exec cf50)  214/$0d6,  34/$22
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1586095468
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/031-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/031-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/031-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/032-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/032-source.prg' from F000 to F055 (0056 bytes)
+#1 (Stop on  exec cf50)   35/$023,  14/$0e
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1453524107
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/032-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/032-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/032-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/033-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/033-source.prg' from F000 to F051 (0052 bytes)
+#1 (Stop on  exec cf50)  161/$0a1,  45/$2d
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1447281468
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/033-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/033-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/033-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/034-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/034-source.prg' from F000 to F061 (0062 bytes)
+#1 (Stop on  exec cf50)   47/$02f,   5/$05
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1439313566
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/034-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/034-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/034-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/035-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/035-source.prg' from F000 to F05E (005F bytes)
+#1 (Stop on  exec cf50)   94/$05e,  21/$15
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1556721831
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/035-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/035-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/035-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/036-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/036-source.prg' from F000 to F060 (0061 bytes)
+#1 (Stop on  exec cf50)  207/$0cf,  23/$17
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1528129472
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/036-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/036-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/036-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/037-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/037-source.prg' from F000 to F069 (006A bytes)
+#1 (Stop on  exec cf50)   86/$056,  13/$0d
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1569674623
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/037-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/037-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/037-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/038-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/038-source.prg' from F000 to F095 (0096 bytes)
+#1 (Stop on  exec cf50)  276/$114,  28/$1c
+.C:cf50  60          RTS            - A:00 X:02 Y:05 SP:ff ..-B.IZ. 1573932304
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/038-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/038-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/038-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/039-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/039-source.prg' from F000 to F065 (0066 bytes)
+#1 (Stop on  exec cf50)    2/$002,  47/$2f
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1456450805
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/039-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/039-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/039-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/040-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/040-source.prg' from F000 to F025 (0026 bytes)
+#1 (Stop on  exec cf50)  194/$0c2,   6/$06
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1446713484
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/040-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/040-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/040-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/041-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/041-source.prg' from F000 to F046 (0047 bytes)
+#1 (Stop on  exec cf50)   69/$045,  39/$27
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1441575426
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/041-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/041-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/041-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/042-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/042-source.prg' from F000 to F032 (0033 bytes)
+#1 (Stop on  exec cf50)  105/$069,  54/$36
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1447946253
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/042-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/042-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/042-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/043-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/043-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)   28/$01c,  58/$3a
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1440275566
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/043-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/043-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/043-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/044-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/044-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)   58/$03a,  38/$26
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1492699988
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/044-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/044-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/044-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/045-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/045-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)  179/$0b3,  61/$3d
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1441837906
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/045-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/045-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/045-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/046-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/046-source.prg' from F000 to F027 (0028 bytes)
+#1 (Stop on  exec cf50)   29/$01d,  58/$3a
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1442988157
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/046-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/046-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/046-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/047-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/047-source.prg' from F000 to F021 (0022 bytes)
+#1 (Stop on  exec cf50)  209/$0d1,  62/$3e
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1433721869
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/047-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/047-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/047-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/048-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/048-source.prg' from F000 to F078 (0079 bytes)
+#1 (Stop on  exec cf50)  191/$0bf,  16/$10
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1436000785
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/048-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/048-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/048-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/049-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/049-source.prg' from F000 to F02C (002D bytes)
+#1 (Stop on  exec cf50)  174/$0ae,  60/$3c
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1451370750
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/049-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/049-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/049-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/050-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/050-source.prg' from F000 to F03A (003B bytes)
+#1 (Stop on  exec cf50)   29/$01d,  28/$1c
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1450909495
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/050-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/050-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/050-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/051-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/051-source.prg' from F000 to F024 (0025 bytes)
+#1 (Stop on  exec cf50)  302/$12e,   7/$07
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1443398425
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/051-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/051-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/051-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/052-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/052-source.prg' from F000 to F01E (001F bytes)
+#1 (Stop on  exec cf50)  120/$078,  32/$20
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1439436128
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/052-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/052-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/052-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/053-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/053-source.prg' from F000 to F02D (002E bytes)
+#1 (Stop on  exec cf50)  136/$088,  59/$3b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1452842555
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/053-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/053-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/053-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/054-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/054-source.prg' from F000 to F036 (0037 bytes)
+#1 (Stop on  exec cf50)   58/$03a,  11/$0b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1464198761
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/054-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/054-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/054-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/055-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/055-source.prg' from F000 to F032 (0033 bytes)
+#1 (Stop on  exec cf50)  163/$0a3,  56/$38
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1452981845
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/055-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/055-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/055-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/056-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/056-source.prg' from F000 to F029 (002A bytes)
+#1 (Stop on  exec cf50)   35/$023,  55/$37
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1474379164
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/056-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/056-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/056-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/057-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/057-source.prg' from F000 to F023 (0024 bytes)
+#1 (Stop on  exec cf50)    2/$002,   7/$07
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1451025709
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/057-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/057-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/057-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/058-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/058-source.prg' from F000 to F02B (002C bytes)
+#1 (Stop on  exec cf50)   37/$025,   6/$06
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1447863297
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/058-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/058-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/058-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/059-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/059-source.prg' from F000 to F044 (0045 bytes)
+#1 (Stop on  exec cf50)  146/$092,  43/$2b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1449088873
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/059-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/059-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/059-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/060-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/060-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)   98/$062,  33/$21
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1459562487
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/060-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/060-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/060-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/061-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/061-source.prg' from F000 to F073 (0074 bytes)
+#1 (Stop on  exec cf50)  186/$0ba,  50/$32
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1456599992
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/061-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/061-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/061-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/062-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/062-source.prg' from F000 to F039 (003A bytes)
+#1 (Stop on  exec cf50)   77/$04d,  51/$33
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1456691406
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/062-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/062-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/062-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/063-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/063-source.prg' from F000 to F014 (0015 bytes)
+#1 (Stop on  exec cf50)  185/$0b9,  18/$12
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1432619577
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/063-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/063-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/063-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/064-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/064-source.prg' from F000 to F03D (003E bytes)
+#1 (Stop on  exec cf50)   74/$04a,  11/$0b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1456710833
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/064-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/064-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/064-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/065-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/065-source.prg' from F000 to F085 (0086 bytes)
+#1 (Stop on  exec cf50)    9/$009,  54/$36
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1459006533
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/065-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/065-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/065-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/066-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/066-source.prg' from F000 to F0F3 (00F4 bytes)
+#1 (Stop on  exec cf50)  244/$0f4,  47/$2f
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1465468499
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/066-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/066-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/066-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/067-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/067-source.prg' from F000 to F107 (0108 bytes)
+#1 (Stop on  exec cf50)  154/$09a,  30/$1e
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1473108996
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/067-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/067-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/067-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/068-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/068-source.prg' from F000 to F062 (0063 bytes)
+#1 (Stop on  exec cf50)  213/$0d5,  26/$1a
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1471029173
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/068-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/068-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/068-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/069-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/069-source.prg' from F000 to F056 (0057 bytes)
+#1 (Stop on  exec cf50)   39/$027,  40/$28
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1457986297
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/069-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/069-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/069-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/070-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/070-source.prg' from F000 to F07E (007F bytes)
+#1 (Stop on  exec cf50)  160/$0a0,  46/$2e
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1488775222
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/070-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/070-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/070-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/071-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/071-source.prg' from F000 to F083 (0084 bytes)
+#1 (Stop on  exec cf50)   34/$022,  58/$3a
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1462978624
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/071-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/071-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/071-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/072-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/072-source.prg' from F000 to F074 (0075 bytes)
+#1 (Stop on  exec cf50)  225/$0e1,  51/$33
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1468572954
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/072-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/072-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/072-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/073-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/073-source.prg' from F000 to F049 (004A bytes)
+#1 (Stop on  exec cf50)  160/$0a0,  15/$0f
+.C:cf50  60          RTS            - A:02 X:FF Y:00 SP:ff ..-B.I.C 1456106919
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/073-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/073-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/073-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/074-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/074-source.prg' from F000 to F029 (002A bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  40/$28
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1428689407
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/074-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/074-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/074-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/075-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/075-source.prg' from F000 to F07C (007D bytes)
+#1 (Stop on  exec cf50)  309/$135,   3/$03
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1521610086
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/075-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/075-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/075-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/076-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/076-source.prg' from F000 to F0A1 (00A2 bytes)
+#1 (Stop on  exec cf50)  253/$0fd,  52/$34
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1520466559
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/076-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/076-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/076-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/077-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/077-source.prg' from F000 to F09E (009F bytes)
+#1 (Stop on  exec cf50)  310/$136,  17/$11
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1523536451
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/077-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/077-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/077-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/078-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/078-source.prg' from F000 to F092 (0093 bytes)
+#1 (Stop on  exec cf50)  157/$09d,  58/$3a
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1526023165
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/078-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/078-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/078-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/079-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/079-source.prg' from F000 to F081 (0082 bytes)
+#1 (Stop on  exec cf50)  113/$071,  18/$12
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1523858193
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/079-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/079-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/079-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/080-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/080-source.prg' from F000 to F083 (0084 bytes)
+#1 (Stop on  exec cf50)   58/$03a,  36/$24
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1530301914
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/080-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/080-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/080-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/081-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/081-source.prg' from F000 to F08C (008D bytes)
+#1 (Stop on  exec cf50)  246/$0f6,  60/$3c
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1525812558
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/081-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/081-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/081-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/082-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/082-source.prg' from F000 to F097 (0098 bytes)
+#1 (Stop on  exec cf50)   47/$02f,  47/$2f
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1527313520
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/082-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/082-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/082-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/083-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/083-source.prg' from F000 to F095 (0096 bytes)
+#1 (Stop on  exec cf50)  150/$096,  39/$27
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1530170121
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/083-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/083-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/083-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/084-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/084-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)  120/$078,  37/$25
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1478846413
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/084-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/084-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/084-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/085-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/085-source.prg' from F000 to F0E1 (00E2 bytes)
+#1 (Stop on  exec cf50)   88/$058,  27/$1b
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1542234987
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/085-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/085-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/085-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/086-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/086-source.prg' from F000 to F0B7 (00B8 bytes)
+#1 (Stop on  exec cf50)  201/$0c9,  29/$1d
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1534674548
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/086-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/086-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/086-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/087-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/087-source.prg' from F000 to F0A5 (00A6 bytes)
+#1 (Stop on  exec cf50)  226/$0e2,   6/$06
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1527993060
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/087-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/087-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/087-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/088-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/088-source.prg' from F000 to F072 (0073 bytes)
+#1 (Stop on  exec cf50)  295/$127,  21/$15
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1444518390
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/088-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/088-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/088-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/089-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/089-source.prg' from F000 to F019 (001A bytes)
+#1 (Stop on  exec cf50)  118/$076,  16/$10
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1429725922
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/089-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/089-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/089-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/090-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/090-source.prg' from F000 to F02B (002C bytes)
+#1 (Stop on  exec cf50)   63/$03f,  44/$2c
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1602164573
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/090-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/090-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/090-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/091-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/091-source.prg' from F000 to F057 (0058 bytes)
+#1 (Stop on  exec cf50)  135/$087,  13/$0d
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1517215846
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/091-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/091-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/091-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/092-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/092-source.prg' from F000 to F07B (007C bytes)
+#1 (Stop on  exec cf50)  284/$11c,   8/$08
+.C:cf50  60          RTS            - A:0A X:FF Y:05 SP:ff ..-B.I.C 1470090140
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/092-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/092-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/092-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/093-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/093-source.prg' from F000 to F092 (0093 bytes)
+#1 (Stop on  exec cf50)  152/$098,   0/$00
+.C:cf50  60          RTS            - A:04 X:FF Y:00 SP:ff ..-B.I.C 1520184960
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/093-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/093-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/093-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/094-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/094-source.prg' from F000 to F02E (002F bytes)
+#1 (Stop on  exec cf50)  241/$0f1,  56/$38
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1486598519
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/094-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/094-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/094-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/095-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/095-source.prg' from F000 to F03E (003F bytes)
+#1 (Stop on  exec cf50)   86/$056,  59/$3b
+.C:cf50  60          RTS            - A:04 X:FF Y:00 SP:ff ..-B.I.C 1487473277
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/095-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/095-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/095-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/096-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/096-source.prg' from F000 to F03B (003C bytes)
+#1 (Stop on  exec cf50)    5/$005,   4/$04
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1330357711
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/096-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/096-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/096-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/097-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/097-source.prg' from F000 to F038 (0039 bytes)
+#1 (Stop on  exec cf50)  125/$07d,  54/$36
+.C:cf50  60          RTS            - A:01 X:FF Y:00 SP:ff ..-B.I.C 1441559313
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/097-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/097-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/097-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/098-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/098-source.prg' from F000 to F070 (0071 bytes)
+#1 (Stop on  exec cf50)   10/$00a,  39/$27
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1517856645
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/098-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/098-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/098-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/099-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/099-source.prg' from F000 to F086 (0087 bytes)
+#1 (Stop on  exec cf50)  144/$090,  36/$24
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1522268028
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/099-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/099-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/099-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/100-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/100-source.prg' from F000 to F085 (0086 bytes)
+#1 (Stop on  exec cf50)   57/$039,  20/$14
+.C:cf50  60          RTS            - A:00 X:02 Y:03 SP:ff ..-B.IZ. 1487255195
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/100-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/100-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/100-output.prg' from $c100 to $c7ff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/101-gc-before.prg' from $9316 to $9317
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/101-source.prg' from F000 to F0A7 (00A8 bytes)
+#1 (Stop on  exec cf50)  295/$127,   3/$03
+.C:cf50  60          RTS            - A:01 X:FF Y:00 SP:ff ..-B.I.C 1634650860
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/101-gc-after.prg' from $9316 to $9317
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/101-error.prg' from $0dfd to $0dfd
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/r4-regression-groups/group-4/101-output.prg' from $c100 to $c7ff

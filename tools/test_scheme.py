@@ -62,6 +62,17 @@ class Machine:
         self.last_pcs: list[int] = []
         self.initialized = initial_state is not None
         self.initial_gc_count = 0
+        if not initial_state and program[14:17] == b'MS2':
+            # Execute the actual 6510 unpacker, stopping before runtime init.
+            self.cpu.pc = labels['start']
+            for loader_steps in range(16_000_000):
+                if loader_steps and self.cpu.pc == labels['start']:
+                    break
+                self.cpu.step()
+                if self.mem[0xDF01] & 0x80:
+                    self.reu_dma()
+            else:
+                raise ExecutionError('REU program loader did not finish')
         if initial_state:
             self.mem[:] = initial_state["memory"]
             if "reu" in initial_state:

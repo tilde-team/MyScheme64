@@ -1,0 +1,927 @@
+[
+  [
+    "data.json",
+    {
+      "name": "vector-empty",
+      "source": "(vector)",
+      "expect": "#()",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-constructor",
+      "source": "(vector 1 'two #t)",
+      "expect": "#(1 two #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-predicate",
+      "source": "(list (vector? (vector)) (vector? '()) (bytevector? (vector)))",
+      "expect": "(#t #f #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-make",
+      "source": "(make-vector 3 'x)",
+      "expect": "#(x x x)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-ref-set",
+      "source": "(define v (vector 1 2 3)) (vector-set! v 1 42) (list (vector-length v) (vector-ref v 1))",
+      "expect": "(3 42)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-literal",
+      "source": "(vector-ref '#(20 42) 1)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-list-copy",
+      "source": "(define xs (list 1 2)) (define v (list->vector xs)) (set-car! xs 9) (vector-ref v 0)",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-to-list-fresh",
+      "source": "(define v (vector 1 2)) (define xs (vector->list v)) (set-car! xs 9) (vector-ref v 0)",
+      "expect": "1",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-list-bounds",
+      "source": "(vector->list (vector 1 2 3 4) 1 3)",
+      "expect": "(2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-string-conversion",
+      "source": "(vector->string (string->vector \"abcd\" 1 4) 0 2)",
+      "expect": "\"bc\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-copy-fresh",
+      "source": "(define a (vector 1 2 3)) (define b (vector-copy a 1 3)) (vector-set! b 0 8) (list a b)",
+      "expect": "(#(1 2 3) #(8 3))",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-copy-overlap-right",
+      "source": "(define a (vector 1 2 3 4 5)) (vector-copy! a 1 a 0 4) a",
+      "expect": "#(1 1 2 3 4)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-copy-overlap-left",
+      "source": "(define a (vector 1 2 3 4 5)) (vector-copy! a 0 a 1 5) a",
+      "expect": "#(2 3 4 5 5)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-append",
+      "source": "(vector-append (vector 1 2) (vector) (vector 3))",
+      "expect": "#(1 2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-fill-bounds",
+      "source": "(define a (vector 1 2 3 4)) (vector-fill! a 'x 1 3) a",
+      "expect": "#(1 x x 4)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-map-multiple-shortest",
+      "source": "(vector-map + (vector 1 2 3) (vector 10 20))",
+      "expect": "#(11 22)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-for-each-multiple",
+      "source": "(define n 0) (vector-for-each (lambda (a b) (set! n (+ n (* a b)))) (vector 1 2 3) (vector 10 20)) n",
+      "expect": "50",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-equal",
+      "source": "(equal? (vector 1 (list 2)) (vector 1 (list 2)))",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-self-cycle-equal",
+      "source": "(define a (vector #f)) (define b (vector #f)) (vector-set! a 0 a) (vector-set! b 0 b) (equal? a b)",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-bad-index",
+      "source": "(vector-ref (vector 1) 1)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-negative-length",
+      "source": "(make-vector -1)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "vector-copy-bounds-error",
+      "source": "(vector-copy! (vector 1) 1 (vector 2))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-empty",
+      "source": "(bytevector)",
+      "expect": "#u8()",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-constructor",
+      "source": "(bytevector 0 128 255)",
+      "expect": "#u8(0 128 255)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-predicate",
+      "source": "(list (bytevector? (bytevector)) (bytevector? '()) (vector? (bytevector)))",
+      "expect": "(#t #f #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-make",
+      "source": "(make-bytevector 3 255)",
+      "expect": "#u8(255 255 255)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-literal",
+      "source": "(bytevector-u8-ref #u8(20 42) 1)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-mutation",
+      "source": "(define b (bytevector 1 2 3)) (bytevector-u8-set! b 1 255) (list (bytevector-length b) b)",
+      "expect": "(3 #u8(1 255 3))",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-copy-fresh",
+      "source": "(define b (bytevector 1 2 3)) (define c (bytevector-copy b 1 3)) (bytevector-u8-set! c 0 42) (list b c)",
+      "expect": "(#u8(1 2 3) #u8(42 3))",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-copy-overlap",
+      "source": "(define b (bytevector 1 2 3 4)) (bytevector-copy! b 1 b 0 3) b",
+      "expect": "#u8(1 1 2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-append",
+      "source": "(bytevector-append (bytevector 1) (bytevector) (bytevector 2 3))",
+      "expect": "#u8(1 2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-large-no-apply-limit",
+      "source": "(define b (make-bytevector 300 42)) (list (bytevector-length b) (bytevector-u8-ref b 299))",
+      "expect": "(300 42)",
+      "max_steps": 500000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-equal",
+      "source": "(equal? (bytevector 0 255) (bytevector 0 255))",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-invalid-value",
+      "source": "(bytevector 256)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "bytevector-invalid-mutation",
+      "source": "(bytevector-u8-set! (bytevector 1) 0 -1)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "utf8-ascii-roundtrip",
+      "source": "(utf8->string (string->utf8 \"abcd\" 1 3))",
+      "expect": "\"bc\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "utf8-latin1-encode",
+      "source": "(string->utf8 (string (integer->char 255)))",
+      "expect": "#u8(195 191)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "utf8-latin1-decode",
+      "source": "(char->integer (string-ref (utf8->string (bytevector 195 191)) 0))",
+      "expect": "255",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "utf8-invalid-continuation",
+      "source": "(utf8->string (bytevector 195 32))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "utf8-incomplete-sequence",
+      "source": "(utf8->string (bytevector 195))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "record-native-storage",
+      "source": "(define t (%make-record-type 'point '(x y))) (define p (%make-record t '(20 22))) (%record-set! p t 1 42) (list (%record? p t) (%record-ref p t 1))",
+      "expect": "(#t 42)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "record-generative-type",
+      "source": "(define a (%make-record-type 'same '(x))) (define b (%make-record-type 'same '(x))) (%record? (%make-record a '(1)) b)",
+      "expect": "#f",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "record-wrong-type-error",
+      "source": "(define a (%make-record-type 'a '(x))) (define b (%make-record-type 'b '(x))) (%record-ref (%make-record a '(1)) b 0)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "data.json",
+    {
+      "name": "record-arity-error",
+      "source": "(%make-record (%make-record-type 'point '(x y)) '(1))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-predicates",
+      "source": "(list (port? 1) (input-port? 1) (output-port? 1) (textual-port? 1) (binary-port? 1))",
+      "expect": "(#f #f #f #f #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "default-port-parameters",
+      "source": "(list (input-port? (current-input-port)) (output-port? (current-output-port)) (output-port? (current-error-port)))",
+      "expect": "(#t #t #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-kinds",
+      "source": "(define i (open-input-string \"a\")) (define o (open-output-string)) (list (input-port? i) (output-port? o) (textual-port? i) (binary-port? o))",
+      "expect": "(#t #t #t #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-peek",
+      "source": "(define p (open-input-string \"ab\")) (list (peek-char p) (peek-char p) (read-char p) (read-char p) (eof-object? (read-char p)) (char-ready? p))",
+      "expect": "(#\\a #\\a #\\a #\\b #t #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-output",
+      "source": "(define p (open-output-string)) (write-char #\\a p) (display \"bc\" p) (get-output-string p)",
+      "expect": "\"abc\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-write-display",
+      "source": "(define p (open-output-string)) (write '(1 \"two\") p) (display \"!\" p) (get-output-string p)",
+      "expect": "\"(1 \\\"two\\\")!\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-newline",
+      "source": "(define p (open-output-string)) (newline p) (get-output-string p)",
+      "expect": "\"\\n\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-repeated-retrieval",
+      "source": "(define p (open-output-string)) (display \"a\" p) (define a (get-output-string p)) (display \"b\" p) (list a (get-output-string p))",
+      "expect": "(\"a\" \"ab\")",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-datums",
+      "source": "(define p (open-input-string \"42 (a . b) #t\")) (list (read p) (read p) (read p) (eof-object? (read p)))",
+      "expect": "(42 (a . b) #t #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-vector",
+      "source": "(read (open-input-string \"#(1 2)\"))",
+      "expect": "#(1 2)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-char-position",
+      "source": "(define p (open-input-string \"(42)z\")) (read p) (read-char p)",
+      "expect": "#\\z",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-empty",
+      "source": "(eof-object? (read (open-input-string \" ;comment\")))",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-incomplete-read",
+      "source": "(read (open-input-string \"(1\"))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-line",
+      "source": "(define p (open-input-string \"a\\r\\nb\\nc\\r\")) (list (read-line p) (read-line p) (read-line p) (eof-object? (read-line p)))",
+      "expect": "(\"a\" \"b\" \"c\" #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-read-string",
+      "source": "(define p (open-input-string \"abc\")) (list (read-string 2 p) (read-string 2 p) (eof-object? (read-string 1 p)) (read-string 0 p))",
+      "expect": "(\"ab\" \"c\" #t \"\")",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-write-string-bounds",
+      "source": "(define p (open-output-string)) (write-string \"abcd\" p 1 3) (get-output-string p)",
+      "expect": "\"bc\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-current-output-parameter",
+      "source": "(define p (open-output-string)) (parameterize ((current-output-port p)) (display \"answer\") (write 42)) (get-output-string p)",
+      "expect": "\"answer42\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-current-input-parameter",
+      "source": "(parameterize ((current-input-port (open-input-string \"42\"))) (read))",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-close-idempotent",
+      "source": "(define p (open-output-string)) (close-output-port p) (close-port p) (list (output-port? p) (output-port-open? p) (get-output-string p))",
+      "expect": "(#t #f \"\")",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-close-input",
+      "source": "(define p (open-input-string \"a\")) (close-input-port p) (input-port-open? p)",
+      "expect": "#f",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-read-closed-error",
+      "source": "(define p (open-input-string \"a\")) (close-port p) (read-char p)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-write-closed-error",
+      "source": "(define p (open-output-string)) (close-port p) (write-char #\\a p)",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-wrong-direction-close",
+      "source": "(close-input-port (open-output-string))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-kinds",
+      "source": "(define p (open-input-bytevector (bytevector))) (list (input-port? p) (binary-port? p) (textual-port? p))",
+      "expect": "(#t #t #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-read-peek-eof",
+      "source": "(define p (open-input-bytevector (bytevector 0 255))) (list (peek-u8 p) (read-u8 p) (peek-u8 p) (read-u8 p) (eof-object? (read-u8 p)) (u8-ready? p))",
+      "expect": "(0 0 255 255 #t #t)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-output",
+      "source": "(define p (open-output-bytevector)) (write-u8 0 p) (write-u8 255 p) (get-output-bytevector p)",
+      "expect": "#u8(0 255)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-write-slice",
+      "source": "(define p (open-output-bytevector)) (write-bytevector (bytevector 1 2 3 4) p 1 3) (get-output-bytevector p)",
+      "expect": "#u8(2 3)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-read-bytevector",
+      "source": "(define p (open-input-bytevector (bytevector 1 2 3))) (list (read-bytevector 2 p) (read-bytevector 3 p) (eof-object? (read-bytevector 1 p)) (read-bytevector 0 p))",
+      "expect": "(#u8(1 2) #u8(3) #t #u8())",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-read-bytevector-mutate",
+      "source": "(define p (open-input-bytevector (bytevector 1 2 3))) (define b (make-bytevector 5 0)) (define n (read-bytevector! b p 1 5)) (list n b)",
+      "expect": "(3 #u8(0 1 2 3 0))",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-read-bytevector-empty-range",
+      "source": "(read-bytevector! (bytevector) (open-input-bytevector (bytevector)))",
+      "expect": "0",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-get-after-close",
+      "source": "(define p (open-output-bytevector)) (write-u8 42 p) (close-port p) (get-output-bytevector p)",
+      "expect": "#u8(42)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-write-invalid-byte",
+      "source": "(write-u8 256 (open-output-bytevector))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "byte-port-text-operation-error",
+      "source": "(read-char (open-input-bytevector (bytevector 1)))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "string-port-byte-operation-error",
+      "source": "(read-u8 (open-input-string \"a\"))",
+      "error": true,
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "call-with-port-result-and-close",
+      "source": "(define p (open-input-string \"a\")) (define c (call-with-port p read-char)) (list c (input-port-open? p))",
+      "expect": "(#\\a #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "call-with-port-multiple-values",
+      "source": "(call-with-values (lambda () (call-with-port (open-output-string) (lambda (p) (values 20 22)))) +)",
+      "expect": "42",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "port-eof-object",
+      "source": "(list (eof-object? (eof-object)) (eof-object? #f))",
+      "expect": "(#t #f)",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "read-string-large-count-short-input",
+      "source": "(read-string 300 (open-input-string \"ab\"))",
+      "expect": "\"ab\"",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "ports.json",
+    {
+      "name": "read-string-large-count-empty-input",
+      "source": "(eof-object? (read-string 32767 (open-input-string \"\")))",
+      "expect": "#t",
+      "max_steps": 100000000
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-bank-count",
+      "source": "(reu-bank-count)",
+      "expect": "480"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-first-byte",
+      "source": "(reu-u8-set! 0 0 42) (reu-u8-ref 0 0)",
+      "expect": "42"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-last-byte",
+      "source": "(reu-u8-set! 479 32767 255) (reu-u8-ref 479 32767)",
+      "expect": "255"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-even-odd-banks",
+      "source": "(reu-u8-set! 0 0 20) (reu-u8-set! 1 0 42) (list (reu-u8-ref 0 0) (reu-u8-ref 1 0))",
+      "expect": "(20 42)"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-low-high-banks",
+      "source": "(reu-u8-set! 0 1 20) (reu-u8-set! 256 1 42) (list (reu-u8-ref 0 1) (reu-u8-ref 256 1))",
+      "expect": "(20 42)"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-bank-boundary",
+      "source": "(reu-u8-set! 2 32767 20) (reu-u8-set! 3 0 42) (list (reu-u8-ref 2 32767) (reu-u8-ref 3 0))",
+      "expect": "(20 42)"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-byte-boundaries",
+      "source": "(reu-u8-set! 2 0 0) (reu-u8-set! 2 1 255) (list (reu-u8-ref 2 0) (reu-u8-ref 2 1))",
+      "expect": "(0 255)"
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-negative-bank",
+      "source": "(reu-u8-ref -1 0)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-bank-too-large",
+      "source": "(reu-u8-ref 480 0)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-negative-offset",
+      "source": "(reu-u8-ref 0 -1)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-negative-byte",
+      "source": "(reu-u8-set! 0 0 -1)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-byte-too-large",
+      "source": "(reu-u8-set! 0 0 256)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-bank-type",
+      "source": "(reu-u8-ref #t 0)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-offset-type",
+      "source": "(reu-u8-ref 0 #t)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-byte-type",
+      "source": "(reu-u8-set! 0 0 #t)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-too-few-args",
+      "source": "(reu-u8-ref 0)",
+      "error": true
+    }
+  ],
+  [
+    "reu.json",
+    {
+      "name": "reu-error-too-many-args",
+      "source": "(reu-u8-ref 0 0 0)",
+      "error": true
+    }
+  ],
+  [
+    "gc.json",
+    {
+      "name": "last-result-survives-trailing-datum-comments",
+      "source": "(make-string 1 #\\a) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) #;(1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 ) ",
+      "expect": "\"a\"",
+      "max_steps": 20000000
+    }
+  ],
+  [
+    "gc.json",
+    {
+      "name": "temporary-string-chains-collected",
+      "source": "(define loop (lambda (n) (if (= n 0) 42 (begin (make-string 200 #\\a) (loop (- n 1)))))) (loop 1000)",
+      "expect": "42",
+      "max_steps": 500000000,
+      "require_gc": true,
+      "max_vstack_bytes": 256
+    }
+  ],
+  [
+    "gc.json",
+    {
+      "name": "global-string-survives-gc",
+      "source": "(define retained (make-string 8 #\\z)) (define loop (lambda (n) (if (= n 0) 42 (begin (make-string 200 #\\a) (loop (- n 1)))))) (loop 1000) retained",
+      "expect": "\"zzzzzzzz\"",
+      "max_steps": 500000000,
+      "require_gc": true,
+      "max_vstack_bytes": 256
+    }
+  ],
+  [
+    "gc.json",
+    {
+      "name": "closed-over-pairs-survive-gc",
+      "source": "(define keep (let ((x (list 40 2))) (lambda () (+ (car x) (car (cdr x)))))) (define loop (lambda (n) (if (= n 0) 0 (begin (make-string 200 #\\a) (loop (- n 1)))))) (loop 1000) (keep)",
+      "expect": "42",
+      "max_steps": 500000000,
+      "require_gc": true,
+      "max_vstack_bytes": 256
+    }
+  ]
+]

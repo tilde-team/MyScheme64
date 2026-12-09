@@ -4,7 +4,8 @@ param(
     [switch]$Test,
     [switch]$Conformance,
     [string]$Vice = (Join-Path $PSScriptRoot '..\GTK3VICE-3.10-win64\bin\x64sc.exe'),
-    [ValidateRange(1, 86400)][int]$TestTimeoutSeconds = 1800
+    [ValidateRange(1, 86400)][int]$TestTimeoutSeconds = 3600,
+    [ValidateRange(-1, 15)][int]$UltimateTurboIndex = -1
 )
 $ErrorActionPreference = 'Stop'
 $OutputDirectory = [System.IO.Path]::GetFullPath($OutputDirectory)
@@ -21,10 +22,13 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Bootstrap packing failed' }
     $labelFile = Join-Path $OutputDirectory 'myscheme.labels'
     $listingFile = Join-Path $OutputDirectory 'myscheme.list'
+    $nativeProgramFile = Join-Path $OutputDirectory 'myscheme-native.prg'
     $programFile = Join-Path $OutputDirectory 'myscheme.prg'
-    & $Assembler -a -B -C --cbm-prg -l $labelFile -L $listingFile -o $programFile main.asm
+    & $Assembler -a -B -C --cbm-prg -l $labelFile -L $listingFile -o $nativeProgramFile main.asm
     if ($LASTEXITCODE -ne 0) { throw "Assembly failed ($LASTEXITCODE)" }
-    # -Test covers 16 evaluator suites (717 cases), sharing one initialized
+    python tools/pack_program.py --output $OutputDirectory --assembler $Assembler --ultimate-turbo-index $UltimateTurboIndex
+    if ($LASTEXITCODE -ne 0) { throw 'PRG packing failed' }
+    # -Test covers authored evaluator suites, sharing one initialized
     # 16 MiB REU snapshot. Raw reader-extra datums instead use the optional
     # py65 tool tools/test_reader_native.py with graph writing enabled.
     # files.json needs the real-disk harness; repl.json needs ROM keyboard I/O.
@@ -40,7 +44,7 @@ try {
             'base-more', 'conformance-audit', 'control', 'core', 'data',
             'derived', 'gc', 'libraries', 'macros', 'numeric-read',
             'ports', 'r7rs-required', 'reader', 'reu',
-            'runtime', 'syntax'
+            'runtime', 'syntax', 'float', 'graphics', 'plotting'
         )) {
             $testArguments += @('--tests', (Join-Path 'tests' ($suite + '.json')))
         }

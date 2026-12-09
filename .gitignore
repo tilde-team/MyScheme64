@@ -5,3 +5,10 @@
 *.scm~
 *.scm#*
 .#*.scm
+
+# Local emulator/test work and PDF render intermediates
+/build/
+/tmp/
+/output/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,179 @@
+Using matching initialized VICE/REU snapshot
+VICE completed 0/104 cases
+VICE completed 3/104 cases
+VICE completed 5/104 cases
+VICE completed 7/104 cases
+VICE completed 8/104 cases
+VICE completed 9/104 cases
+VICE completed 10/104 cases
+VICE completed 11/104 cases
+VICE completed 12/104 cases
+VICE completed 13/104 cases
+VICE completed 15/104 cases
+VICE completed 16/104 cases
+VICE completed 18/104 cases
+VICE completed 20/104 cases
+VICE completed 21/104 cases
+VICE completed 24/104 cases
+VICE completed 26/104 cases
+VICE completed 28/104 cases
+VICE completed 29/104 cases
+VICE completed 30/104 cases
+VICE completed 31/104 cases
+VICE completed 33/104 cases
+VICE completed 35/104 cases
+VICE completed 36/104 cases
+VICE completed 37/104 cases
+VICE completed 38/104 cases
+VICE completed 39/104 cases
+VICE completed 40/104 cases
+VICE completed 42/104 cases
+VICE completed 44/104 cases
+VICE completed 46/104 cases
+VICE completed 48/104 cases
+VICE completed 49/104 cases
+VICE completed 52/104 cases
+VICE completed 55/104 cases
+VICE completed 57/104 cases
+VICE completed 58/104 cases
+VICE completed 59/104 cases
+VICE completed 60/104 cases
+VICE completed 61/104 cases
+VICE completed 64/104 cases
+VICE completed 67/104 cases
+VICE completed 69/104 cases
+VICE completed 70/104 cases
+VICE completed 71/104 cases
+VICE completed 72/104 cases
+VICE completed 73/104 cases
+VICE completed 75/104 cases
+VICE completed 78/104 cases
+VICE completed 81/104 cases
+VICE completed 82/104 cases
+VICE completed 85/104 cases
+VICE completed 88/104 cases
+VICE completed 92/104 cases
+VICE completed 97/104 cases
+VICE completed 100/104 cases
+VICE completed 101/104 cases
+VICE running (161s); cases-vice.log
+VICE running (176s); cases-vice.log
+VICE running (192s); cases-vice.log
+VICE running (207s); cases-vice.log
+VICE completed 102/104 cases
+VICE running (237s); cases-vice.log
+VICE running (252s); cases-vice.log
+VICE running (268s); cases-vice.log
+VICE running (283s); cases-vice.log
+VICE running (298s); cases-vice.log
+VICE completed 103/104 cases
+VICE running (314s); cases-vice.log
+VICE running (329s); cases-vice.log
+VICE running (344s); cases-vice.log
+VICE running (359s); cases-vice.log
+VICE completed 104/104 cases
+PASS vector-empty
+PASS vector-constructor
+PASS vector-predicate
+PASS vector-make
+PASS vector-ref-set
+PASS vector-literal
+PASS vector-list-copy
+PASS vector-to-list-fresh
+PASS vector-list-bounds
+PASS vector-string-conversion
+PASS vector-copy-fresh
+PASS vector-copy-overlap-right
+PASS vector-copy-overlap-left
+PASS vector-append
+PASS vector-fill-bounds
+PASS vector-map-multiple-shortest
+PASS vector-for-each-multiple
+PASS vector-equal
+PASS vector-self-cycle-equal
+PASS vector-bad-index
+PASS vector-negative-length
+PASS vector-copy-bounds-error
+PASS bytevector-empty
+PASS bytevector-constructor
+PASS bytevector-predicate
+PASS bytevector-make
+PASS bytevector-literal
+PASS bytevector-mutation
+PASS bytevector-copy-fresh
+PASS bytevector-copy-overlap
+PASS bytevector-append
+PASS bytevector-large-no-apply-limit
+PASS bytevector-equal
+PASS bytevector-invalid-value
+PASS bytevector-invalid-mutation
+PASS utf8-ascii-roundtrip
+PASS utf8-latin1-encode
+PASS utf8-latin1-decode
+PASS utf8-invalid-continuation
+PASS utf8-incomplete-sequence
+PASS record-native-storage
+PASS record-generative-type
+PASS record-wrong-type-error
+PASS record-arity-error
+PASS port-predicates
+PASS default-port-parameters
+PASS string-port-kinds
+PASS string-port-read-peek
+PASS string-port-output
+PASS string-port-write-display
+PASS string-port-newline
+PASS string-port-repeated-retrieval
+PASS string-port-read-datums
+PASS string-port-read-vector
+PASS string-port-read-char-position
+PASS string-port-read-empty
+PASS string-port-incomplete-read
+PASS string-port-read-line
+PASS string-port-read-string
+PASS string-port-write-string-bounds
+PASS string-port-current-output-parameter
+PASS string-port-current-input-parameter
+PASS port-close-idempotent
+PASS port-close-input
+PASS port-read-closed-error
+PASS port-write-closed-error
+PASS port-wrong-direction-close
+PASS byte-port-kinds
+PASS byte-port-read-peek-eof
+PASS byte-port-output
+PASS byte-port-write-slice
+PASS byte-port-read-bytevector
+PASS byte-port-read-bytevector-mutate
+PASS byte-port-read-bytevector-empty-range
+PASS byte-port-get-after-close
+PASS byte-port-write-invalid-byte
+PASS byte-port-text-operation-error
+PASS string-port-byte-operation-error
+PASS call-with-port-result-and-close
+PASS call-with-port-multiple-values
+PASS port-eof-object
+PASS read-string-large-count-short-input
+PASS read-string-large-count-empty-input
+PASS reu-bank-count
+PASS reu-first-byte
+PASS reu-last-byte
+PASS reu-even-odd-banks
+PASS reu-low-high-banks
+PASS reu-bank-boundary
+PASS reu-byte-boundaries
+PASS reu-error-negative-bank
+PASS reu-error-bank-too-large
+PASS reu-error-negative-offset
+PASS reu-error-negative-byte
+PASS reu-error-byte-too-large
+PASS reu-error-bank-type
+PASS reu-error-offset-type
+PASS reu-error-byte-type
+PASS reu-error-too-few-args
+PASS reu-error-too-many-args
+PASS last-result-survives-trailing-datum-comments
+PASS temporary-string-chains-collected
+PASS global-string-survives-gc
+PASS closed-over-pairs-survive-gc
+104/104 passed under real VICE

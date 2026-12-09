@@ -71,6 +71,8 @@ pr_enter:
     beq pr_nil
     cmp #T_INT
     beq pr_integer
+    cmp #T_FLOAT
+    beq pr_float
     cmp #T_SYMBOL
     beq pr_symbol
     cmp #T_STRING
@@ -104,6 +106,9 @@ pr_enter:
     lda #>pr_word_invalid
     sta pr_ptr+1
     jmp pr_fixed
+pr_float:
+    jsr float_print
+    jmp pr_leave
 pr_vector:
     lda #'#'
     jsr putchar

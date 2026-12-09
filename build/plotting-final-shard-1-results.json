@@ -1,0 +1,77 @@
+{
+  "passed": 8,
+  "total": 8,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-impulses|plot\\-vectors\\-with\\-arrowheads|plot\\-box\\-and\\-whiskers|plot\\-histogram\\-render|plot\\-heatmap\\-dither|plot\\-surface\\-fill|plot\\-invalid\\-viewport\\-error|plot\\-mapping\\-overflow\\-gap)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 287.644,
+  "tests": [
+    {
+      "name": "plot-impulses",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-vectors-with-arrowheads",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-box-and-whiskers",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 9
+    },
+    {
+      "name": "plot-histogram-render",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-heatmap-dither",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-surface-fill",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-invalid-viewport-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-mapping-overflow-gap",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    }
+  ]
+}

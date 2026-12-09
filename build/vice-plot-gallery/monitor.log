@@ -1,0 +1,15 @@
+Deleting all checkpoints
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-plot-gallery/source.prg' from F000 to F2C3 (02C4 bytes)
+BREAK: 1  C:$316e  (Stop on exec)
+BREAK: 2  C:$cf50  (Stop on exec)
+Will ignore the next 16 hits of checkpoint #1
+#1 (Stop on  exec 316e)  168/$0a8,  22/$16
+.C:316e  A9 E4       LDA #$E4       - A:00 X:24 Y:03 SP:f9 ..-B.IZC 3782034158
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;316e 00 24 03 f9 2f 35 00110111 168 022 3782034158
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-plot-gallery/display-vic.prg' from $d011 to $d018
+#2 (Stop on  exec cf50)  246/$0f6,  34/$22
+.C:cf50  60          RTS            - A:0D X:35 Y:00 SP:ff ..-B.I.C 3782058740
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;cf50 0d 35 00 ff 2f 35 00110101 246 034 3782058740
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-plot-gallery/error.prg' from $0dfd to $0dfd

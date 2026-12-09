@@ -1,5 +1,5 @@
 {
-  "program_sha256": "1a56fa76167a2f504828233508168dfe8fde48a760ee216141c682b3d075db3e",
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
   "engine": "py65 NMOS 6502 / assembled reader and graph writer / modeled 16 MiB REU",
   "passed": 23,
   "total": 23,
@@ -131,16 +131,16 @@
       "error": 1
     },
     {
-      "name": "unsupported-rational-literal",
+      "name": "unsupported-exact-rational-literal",
       "passed": true,
       "actual": "",
       "error": 10
     },
     {
-      "name": "unsupported-decimal-literal",
+      "name": "unsupported-exact-decimal-literal",
       "passed": true,
       "actual": "",
-      "error": 1
+      "error": 10
     }
   ]
 }

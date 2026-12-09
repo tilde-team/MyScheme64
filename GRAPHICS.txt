@@ -1,0 +1,116 @@
+MyScheme64 graphics and Ultimate turbo
+
+The canvas is a 320 by 200 binary hires bitmap. Coordinates start at the upper
+left; x increases to the right and y increases downwards. Drawing coordinates
+must be exact integers. Drawing clips to the canvas. graphics-pixel returns 0
+outside the canvas. Shape endpoints and rectangle corners are inclusive.
+
+Each pixel is either background (0) or foreground (1). graphics-color! selects
+the two global C64 palette colors, numbered 0 through 15. It changes the colors
+of existing pixels as well as future drawing. This avoids the color clashes of
+independent foreground colors in individual C64 character cells.
+
+  (import (scheme base) (myscheme graphics))
+  (graphics-open)                     ; prepare without erasing an existing canvas
+  (graphics-clear 0)                  ; clear to background; 1 fills foreground
+  (graphics-color! 1 0)               ; white foreground, black background
+  (graphics-line 0 0 319 199)
+  (draw-circle! 160 100 40)
+  (graphics-text! 16 16 "Scheme graphics")
+  (graphics-show!)                    ; display until a key is pressed
+
+The on!/open, clear/clear!, point/draw-point!, line/draw-line!, text/text!, and
+fill-rectangle!/graphics-fill-rectangle names are aliases. Repeated open calls
+preserve pixels. off!/close are compatibility helpers for ending a drawing
+session. Drawing also initializes the canvas when necessary.
+
+  (graphics-width)                          -> 320
+  (graphics-height)                         -> 200
+  (graphics-pixel x y)                      -> 0 or 1
+  (draw-point! x y [paint])
+  (draw-line! x0 y0 x1 y1 [paint])
+  (draw-rectangle! x0 y0 x1 y1 [paint])
+  (fill-rectangle! x0 y0 x1 y1 [paint])
+  (graphics-fill-triangle! x1 y1 x2 y2 x3 y3 [shade])
+  (draw-circle! cx cy radius [paint])
+  (fill-circle! cx cy radius [paint])
+  (draw-ellipse! cx cy rx ry [paint])
+  (fill-ellipse! cx cy rx ry [paint])
+  (draw-oval! cx cy rx ry [paint])            ; ellipse alias
+  (fill-oval! cx cy rx ry [paint])
+  (flood-fill! x y [paint])
+  (graphics-text! x y string [paint])
+
+paint defaults to 1 and must be 0 or 1. Radii must be nonnegative exact
+integers. Circles and ellipses use rounded boundaries sampled along both axes;
+zero radii produce a point or line. Flood fill is four-connected, so diagonal
+contact alone does not join regions. Text uses transparent 8 by 8 glyphs:
+only glyph pixels are painted. ASCII printable characters are supported, and
+newline advances eight pixels and returns to the initial x coordinate.
+
+The native triangle accelerator also has the alias fill-triangle!. Its exact
+integer vertices must already be clipped to x=0..319, y=0..199; out-of-range
+vertices are errors. Either vertex winding is accepted, boundaries are
+inclusive, and a zero-area triangle draws nothing. shade defaults to 4 and
+paints the entire interior opaquely: 0 is background, 1 paints every fourth
+absolute canvas row, 2 paints alternate rows, 3 leaves every fourth row blank,
+and 4 is foreground. Unpainted pattern rows are explicitly set to background.
+
+Presentation and memory
+
+Drawing changes an REU framebuffer and leaves the text display usable.
+graphics-show! presents a completed frame, waits for a key, then restores the
+text display before Scheme evaluation resumes. It saves and restores RAM
+$CC00 through $FFFF, including the live Scheme value stack and source buffer,
+plus the VIC/CIA display registers. It therefore supports showing a picture
+inside an ordinary Scheme procedure or continuation without sacrificing its
+evaluation state. This is a blocking viewer, not an animation framebuffer
+that remains visible while arbitrary Scheme code runs.
+
+The private graphics storage is REU $F20000 (8192 bitmap bytes), $F22000
+(1024 attribute bytes), $F24000 (high-RAM backup), and $F30000-$F4FFFF
+(scanline flood-fill work stack). These regions are excluded from public REU
+bank access. The bitmap is displayed at C64 $E000 with screen attributes at
+$CC00 in VIC bank 3. Native raster code performs REU DMA; derived circle and
+ellipse procedures use the inexact numeric library to find clipped boundaries.
+
+Ultimate hardware turbo
+
+Turbo is opt-in. The ordinary myscheme.prg startup leaves speed unchanged;
+the supplied myscheme-turbo.prg requests index15 before initialization if
+the Ultimate exposes its turbo registers. On a normal C64 or
+ordinary VICE C64 configuration, the following report unavailable and leave
+the hardware untouched:
+
+  (turbo-supported?)                         -> #f
+  (turbo-mode)                               -> #f
+  (turbo! 15)                                -> #f
+
+On an Ultimate configured for "U64 Turbo Registers" (called "C64U Turbo
+Registers" on some models), turbo! writes a speed index to $D031 and returns
+#t after successful readback. An optional boolean controls badline timing;
+the default #t preserves normal badline timing.
+
+  (turbo! 15)                                ; maximum indexed speed
+  (turbo! 0)                                 ; normal indexed speed
+  (turbo-mode)                               ; current index, not MHz
+  (turbo! 15 #f)                             ; explicitly disable badline timing
+
+Speed indices differ by model. U64 indices 0..15 correspond to:
+1,2,3,4,5,6,8,10,12,14,16,20,24,32,40,48 MHz.
+U64 Elite-II indices correspond to:
+1,2,3,4,6,8,10,12,14,16,20,24,32,40,48,64 MHz.
+
+In the separate "Turbo Enable Bit" mode, (turbo-enable! #t) enables the menu
+speed and (turbo-enable! #f) selects normal speed through $D030. It returns #f
+when that register is unavailable. Manual/off menu modes cannot be changed
+through these procedures. Register availability is detected before writes;
+availability and readback do not constitute a benchmark of achieved speed.
+
+Register definitions and model-specific settings are from the official
+Ultimate documentation:
+https://1541u-documentation.readthedocs.io/en/latest/config/turbo_mode.html
+
+Ordinary VICE validates the unavailable-hardware fallback. Actual Ultimate
+clock changes require testing on the corresponding Ultimate hardware and
+configuration; they are not emulated by ordinary x64sc.

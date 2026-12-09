@@ -1,0 +1,298 @@
+[
+  {
+    "name": "graphics-dimensions",
+    "source": "(list (graphics-width) (graphics-height))",
+    "max_steps": 500000000,
+    "expect": "(320 200)"
+  },
+  {
+    "name": "graphics-point-corners",
+    "source": "(graphics-clear! 0) (draw-point! 0 0) (draw-point! 319 199) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 319 199)) (= 0 (graphics-pixel 1 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-open-preserves",
+    "source": "(graphics-clear! 0) (draw-point! 10 10) (graphics-open) (graphics-open) (= 1 (graphics-pixel 10 10))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-point-clipping",
+    "source": "(graphics-clear! 0) (draw-point! -1 0) (draw-point! 320 0) (draw-point! 0 -1) (draw-point! 0 200) (and (= 0 (graphics-pixel 0 0)) (= 0 (graphics-pixel -1 0)) (= 0 (graphics-pixel 320 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-erase-point",
+    "source": "(graphics-clear! 0) (draw-point! 10 10) (draw-point! 10 10 0) (= 0 (graphics-pixel 10 10))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-clear-set",
+    "source": "(graphics-clear! 1) (list (graphics-pixel 0 0) (graphics-pixel 319 199))",
+    "max_steps": 500000000,
+    "expect": "(1 1)"
+  },
+  {
+    "name": "graphics-line-horizontal",
+    "source": "(graphics-clear! 0) (draw-line! 2 4 8 4) (and (= 1 (graphics-pixel 2 4)) (= 1 (graphics-pixel 5 4)) (= 1 (graphics-pixel 8 4)) (= 0 (graphics-pixel 9 4)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-line-steep",
+    "source": "(graphics-clear! 0) (draw-line! 0 0 2 5) (and (= 1 (graphics-pixel 0 1)) (= 1 (graphics-pixel 1 3)) (= 1 (graphics-pixel 2 5)) (= 0 (graphics-pixel 1 1)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-line-negative-clip",
+    "source": "(graphics-clear! 0) (draw-line! -2 -2 2 2) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 2 2)) (= 0 (graphics-pixel 1 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-line-exact16-extremes",
+    "source": "(graphics-clear! 0) (draw-line! -32768 100 32767 100) (and (= 1 (graphics-pixel 0 100)) (= 1 (graphics-pixel 319 100)) (= 0 (graphics-pixel 0 99)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-rectangle-outline",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 3 8 9) (and (= 1 (graphics-pixel 2 5)) (= 1 (graphics-pixel 5 3)) (= 1 (graphics-pixel 8 9)) (= 0 (graphics-pixel 5 5)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-rectangle-fill-reversed",
+    "source": "(graphics-clear! 0) (fill-rectangle! 4 5 2 3) (and (= 1 (graphics-pixel 2 3)) (= 1 (graphics-pixel 3 4)) (= 1 (graphics-pixel 4 5)) (= 0 (graphics-pixel 5 5)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-rectangle-fill-clip",
+    "source": "(graphics-clear! 0) (fill-rectangle! -20 -20 1 1) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 1 1)) (= 0 (graphics-pixel 2 1)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-circle-outline",
+    "source": "(graphics-clear! 0) (draw-circle! 10 10 3) (and (= 1 (graphics-pixel 7 10)) (= 1 (graphics-pixel 13 10)) (= 1 (graphics-pixel 10 7)) (= 1 (graphics-pixel 10 13)) (= 0 (graphics-pixel 10 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-circle-fill",
+    "source": "(graphics-clear! 0) (fill-circle! 10 10 3) (and (= 1 (graphics-pixel 10 10)) (= 1 (graphics-pixel 7 10)) (= 0 (graphics-pixel 6 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-circle-zero-radius",
+    "source": "(graphics-clear! 0) (draw-circle! 10 10 0) (and (= 1 (graphics-pixel 10 10)) (= 0 (graphics-pixel 11 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-ellipse-outline",
+    "source": "(graphics-clear! 0) (draw-ellipse! 20 20 5 2) (and (= 1 (graphics-pixel 15 20)) (= 1 (graphics-pixel 25 20)) (= 1 (graphics-pixel 20 18)) (= 1 (graphics-pixel 20 22)) (= 0 (graphics-pixel 20 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-ellipse-fill",
+    "source": "(graphics-clear! 0) (fill-ellipse! 20 20 5 2) (and (= 1 (graphics-pixel 20 20)) (= 1 (graphics-pixel 24 20)) (= 0 (graphics-pixel 26 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-ellipse-degenerate",
+    "source": "(graphics-clear! 0) (draw-ellipse! 20 20 0 2) (and (= 1 (graphics-pixel 20 18)) (= 1 (graphics-pixel 20 22)) (= 0 (graphics-pixel 21 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-ellipse-offscreen",
+    "source": "(graphics-clear! 0) (draw-ellipse! 32767 32767 2 2) (= 0 (graphics-pixel 0 0))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-flood-enclosed",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 2 8 8) (flood-fill! 3 3) (and (= 1 (graphics-pixel 3 3)) (= 1 (graphics-pixel 7 7)) (= 0 (graphics-pixel 1 3)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-flood-exterior",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 2 8 8) (flood-fill! 0 0) (and (= 1 (graphics-pixel 319 199)) (= 1 (graphics-pixel 0 0)) (= 0 (graphics-pixel 3 3)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-flood-four-connected",
+    "source": "(graphics-clear! 1) (draw-point! 1 1 0) (draw-point! 2 2 0) (flood-fill! 1 1 1) (and (= 1 (graphics-pixel 1 1)) (= 0 (graphics-pixel 2 2)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-flood-outside",
+    "source": "(graphics-clear! 0) (flood-fill! -1 0) (= 0 (graphics-pixel 0 0))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-text-ascii-bar",
+    "source": "(graphics-clear! 0) (graphics-text! 0 0 \"|\") (and (= 1 (graphics-pixel 3 0)) (= 1 (graphics-pixel 4 7)) (= 0 (graphics-pixel 0 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-text-transparent-erase",
+    "source": "(graphics-clear! 1) (graphics-text! 0 0 \"|\" 0) (and (= 0 (graphics-pixel 3 0)) (= 1 (graphics-pixel 0 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-text-newline",
+    "source": "(graphics-clear! 0) (graphics-text! 0 0 \"|\\n|\") (and (= 1 (graphics-pixel 3 0)) (= 1 (graphics-pixel 3 8)) (= 0 (graphics-pixel 11 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics-global-palette",
+    "source": "(graphics-color! 6 0) (graphics-clear! 0) (draw-point! 1 1) (= 1 (graphics-pixel 1 1))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "turbo-vice-fallback",
+    "source": "(list (turbo-supported?) (turbo-mode) (turbo! 15) (turbo-enable! #t))",
+    "max_steps": 500000000,
+    "expect": "(#f #f #f #f)"
+  },
+  {
+    "name": "point-paint-error",
+    "source": "(draw-point! 1 1 2)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "point-coordinate-type-error",
+    "source": "(draw-point! #t 1)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "palette-range-error",
+    "source": "(graphics-color! 16)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "circle-radius-error",
+    "source": "(draw-circle! 1 1 -1)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "ellipse-radius-type-error",
+    "source": "(draw-ellipse! 1 1 #t 2)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "turbo-index-error",
+    "source": "(turbo! 16)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "turbo-option-type-error",
+    "source": "(turbo! 1 0)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "triangle-inclusive-ccw",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 8 2 2 8) (and (= 1 (graphics-pixel 2 2)) (= 1 (graphics-pixel 8 2)) (= 1 (graphics-pixel 2 8)) (= 1 (graphics-pixel 4 4)) (= 0 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-inclusive-cw",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 8 8 2 2 2) (and (= 1 (graphics-pixel 2 2)) (= 1 (graphics-pixel 4 4)) (= 0 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-short-alias",
+    "source": "(graphics-clear! 0) (fill-triangle! 2 2 8 2 2 8) (= 1 (graphics-pixel 4 4))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-opaque-zero",
+    "source": "(graphics-clear! 1) (graphics-fill-triangle! 2 2 8 2 2 8 0) (and (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-shade-one",
+    "source": "(graphics-clear! 1) (graphics-fill-triangle! 2 2 12 2 2 12 1) (and (= 1 (graphics-pixel 3 4)) (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 15 3)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-shade-two",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 12 2 2 12 2) (and (= 1 (graphics-pixel 3 2)) (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 3 4)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-shade-three",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 12 2 2 12 3) (and (= 0 (graphics-pixel 3 4)) (= 1 (graphics-pixel 3 3)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-horizontal-degenerate",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 8 2 4 2) (and (= 0 (graphics-pixel 2 2)) (= 0 (graphics-pixel 4 2)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-collinear-degenerate",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 5 5 8 8) (= 0 (graphics-pixel 5 5))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-large-signed24",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 0 0 319 0 0 199) (and (= 1 (graphics-pixel 319 0)) (= 1 (graphics-pixel 0 199)) (= 1 (graphics-pixel 159 99)) (= 0 (graphics-pixel 319 199)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "triangle-x-range-error",
+    "source": "(graphics-fill-triangle! 0 0 320 0 0 10)",
+    "error": true
+  },
+  {
+    "name": "triangle-y-range-error",
+    "source": "(graphics-fill-triangle! 0 -1 10 0 0 10)",
+    "error": true
+  },
+  {
+    "name": "triangle-shade-range-error",
+    "source": "(graphics-fill-triangle! 0 0 10 0 0 10 5)",
+    "error": true
+  },
+  {
+    "name": "triangle-inexact-coordinate-error",
+    "source": "(graphics-fill-triangle! 0.0 0 10 0 0 10)",
+    "error": true
+  }
+]

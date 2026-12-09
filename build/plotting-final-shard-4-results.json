@@ -1,0 +1,69 @@
+{
+  "passed": 7,
+  "total": 7,
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "suite_sha256": {
+    "tests\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-error\\-bars|plot\\-ohlc|plot\\-histogram\\-last\\-bin\\-inclusive|plot\\-polar\\-sampling|plot\\-wiremesh\\-both\\-directions|plot\\-invalid\\-pie\\-error|plot\\-parametric\\-exception\\-gap)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 221.995,
+  "tests": [
+    {
+      "name": "plot-error-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "plot-ohlc",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-histogram-last-bin-inclusive",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-polar-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-wiremesh-both-directions",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 6
+    },
+    {
+      "name": "plot-invalid-pie-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-parametric-exception-gap",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    }
+  ]
+}
