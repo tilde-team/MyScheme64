@@ -90,6 +90,10 @@ clipping, sampling and multiple overlaid series. Modest sample counts and
 grids suit the C64 heap. See [plot API and limits](docs/PLOTTING.md) and
 [examples](examples/plot-gallery.scm). With the release disk mounted as
 device 8, `(include "plot-gallery.scm")` runs the gallery.
+`plots-2d.scm` and `plots-3d.scm` show five and three charts respectively:
+each key advances to the next calculation, and the prompt returns after
+the final chart. Progress messages appear between pictures. In the supplied
+Windows VICE configuration, **Alt+W** toggles warp to speed up calculations.
 
 ## Ultimate turbo option
 

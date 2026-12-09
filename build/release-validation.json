@@ -153,7 +153,7 @@
       "total": 5,
       "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
       "engine": "VICE c1541 / D64 creation and byte-exact extraction",
-      "report_sha256": "e0ded6c228b9eed0edf6d6f6ece1b1d2f5346a06413142796a097e41b735bf17"
+      "report_sha256": "ef508a00bbad939acd833d1dfd7850b81cff9c9d15f237ae905bd1a6153faef7"
     }
   ],
   "notes": [
@@ -171,5 +171,19 @@
     "source": "docs/MyScheme-Usage-Guide.md",
     "validation": "build/usage-guide-validation.json",
     "all_pages_visually_reviewed": true
+  },
+  "viewer_sequence_regression": {
+    "report": "build/viewer-sequence-results.json",
+    "passed": 4,
+    "total": 4,
+    "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+    "report_sha256": "86d80c03ba78d7d56ae4f62edbcdcad70385f9cc92d42682f920978b42487973"
+  },
+  "updated_example_disk": {
+    "path": "myscheme.d64",
+    "sha256": "0e09204c6415bee33675498ac18a5ade7d4ce23f0bff2d3f4feef1dde91026e7",
+    "report": "build/disk-roundtrip-results.json",
+    "progress_messages": true,
+    "native_program_unchanged": true
   }
 }

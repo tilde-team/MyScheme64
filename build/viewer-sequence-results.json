@@ -1,0 +1,33 @@
+{
+  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "fixture_sha256": "ea0c66ce25f85989f5a54f7aaac1bb62ee9e881549d74e7b51a6a1c5aeb81584",
+  "engine": "VICE x64sc / native 6510 / ROM keyboard / true 1541 / 16 MiB REU",
+  "passed": 4,
+  "total": 4,
+  "seconds": 9.55,
+  "observed_program_counters": [
+    12654,
+    12654,
+    53072
+  ],
+  "tests": [
+    {
+      "name": "both-viewers-reached-and-final-checkpoint",
+      "passed": true
+    },
+    {
+      "name": "both-presentations-enabled-bitmap-mode",
+      "passed": true
+    },
+    {
+      "name": "both-keys-resumed-included-Scheme",
+      "passed": true,
+      "actual": "FIRST RETURNED\nSECOND RETURNED\n(#t #t 42)"
+    },
+    {
+      "name": "no-native-error",
+      "passed": true,
+      "error": 0
+    }
+  ]
+}

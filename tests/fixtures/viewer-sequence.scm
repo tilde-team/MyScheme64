@@ -1,0 +1,17 @@
+; Two presentations within one real disk include. Each key must resume Scheme.
+(define viewer-first-ok #f)
+(define viewer-second-ok #f)
+(graphics-clear! 0)
+(draw-point! 4 5)
+(graphics-show!)
+(set! viewer-first-ok (= (graphics-pixel 4 5) 1))
+(display "FIRST RETURNED")
+(newline)
+(graphics-clear! 0)
+(draw-point! 6 7)
+(graphics-show!)
+(set! viewer-second-ok
+  (and (= (graphics-pixel 4 5) 0) (= (graphics-pixel 6 7) 1)))
+(display "SECOND RETURNED")
+(newline)
+(list viewer-first-ok viewer-second-ok 42)

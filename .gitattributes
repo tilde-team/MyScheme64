@@ -253,3 +253,6 @@
 /tools/vice_smoke.py -text
 /tools/vice_tests.py -text
 /tools/virtualize_objects.py -text
+/tools/vice_viewer_sequence.py -text
+/tests/fixtures/viewer-sequence.scm -text
+/build/viewer-sequence-results.json -text

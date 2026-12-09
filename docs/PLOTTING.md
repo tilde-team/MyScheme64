@@ -14,6 +14,12 @@ run on the C64. No desktop renderer or network service is used.
 
 Press a key to return from the plot to Scheme. `plot-render!` draws without
 displaying; `plot-show!` renders and then calls the blocking `graphics-show!`.
+In `plots-2d.scm` a key advances through five charts; `plots-3d.scm` has three.
+The REPL prompt returns only after the last chart. Between charts the text
+screen shows a `Rendering n/total` message while the next image is computed.
+At stock 1 MHz this can take a long time. The supplied Windows VICE hotkeys
+use **Alt+W** to toggle warp mode; enable it during calculation and disable
+it when normal speed is wanted. Ultimate `turbo!` does not enable VICE warp.
 Displaying a plot preserves the interpreter's RAM, stack, and text display.
 For a gallery, load one of the files in [examples](../examples/plot-gallery.scm)
 through a mounted C64 disk and `include`. Filenames follow Commodore DOS
