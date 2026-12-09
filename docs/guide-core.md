@@ -7,7 +7,7 @@ assemble programs, prepare disk images, and test the emulator; they are not
 an execution backend for Scheme calculations.
 
 This guide describes the December 2026 build with finite floating point,
-graphics, native plots, and Ultimate turbo controls. It documents the
+graphics, native plots, timing, and Ultimate turbo controls. It documents the
 implemented interface and its practical limits. Passing the supplied tests
 is regression evidence, not formal certification of every R7RS behavior.
 
@@ -21,7 +21,8 @@ interpreter, but the ready-to-run release is `MyScheme`.
 | --- | --- |
 | `myscheme.prg` | Normal self-contained C64 executable. |
 | `myscheme-turbo.prg` | Same interpreter with opt-in Ultimate startup turbo. |
-| `myscheme.d64` | Both PRGs plus three Scheme example files. |
+| `myscheme.d64` | Conventional disk-image filename; use the timing disk below for this release. |
+| `myscheme-time.d64` | Timing-enabled release disk; use this for the new timing build. |
 | `run-vice.ps1` | Launch the normal PRG with a 16 MiB REU. |
 | `examples/plot-gallery.scm` | Four-panel plotting example. |
 | `examples/plots-2d.scm`, `examples/plots-3d.scm` | More plotting examples. |
@@ -39,7 +40,7 @@ initialization. It returns to normal speed at the first input request.
 Its default emulator is the sibling
 `GTK3VICE-3.10-win64/bin/x64sc.exe`; `-Vice` accepts another executable.
 The ordinary launcher does not automatically attach the example disk.
-Attach `myscheme.d64` to drive 8 in VICE when using disk examples.
+Attach `myscheme-time.d64` to drive 8 in VICE for this timing release.
 
 For manual VICE startup, enable REU emulation and select 16384 KiB. Attach
 the release D64 to an emulated 1541 or 1541-II drive as device 8. From BASIC:
@@ -590,14 +591,17 @@ The provided standard libraries are:
 | `(scheme eval)` | `environment`, `eval`. |
 | `(scheme repl)` | `interaction-environment`. |
 | `(scheme inexact)` | Twelve real-number math/predicate procedures. |
+| `(scheme time)` | `current-jiffy`, `jiffies-per-second`, `current-second`. |
 
-Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`, and
-`(myscheme plot)`. REU and native file helpers remain interactive
+Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`,
+`(myscheme plot)`, and `(myscheme time)`. The timing chapter explains
+the `time` macro, elapsed-clock limits, and calendar calibration.
+REU and native file helpers remain interactive
 extensions; no `(myscheme reu)` library is registered. Other optional
 standard libraries are omitted, including `(scheme case-lambda)`,
 `(scheme char)`, `(scheme complex)`, `(scheme cxr)`, `(scheme file)`,
-`(scheme lazy)`, `(scheme load)`, `(scheme process-context)`, `(scheme r5rs)`,
-and `(scheme time)`. Some extra interactive helper procedures may exist
+`(scheme lazy)`, `(scheme load)`, `(scheme process-context)`, and `(scheme r5rs)`.
+Some extra interactive helper procedures may exist
 without constituting a complete registered optional library.
 
 ```scheme

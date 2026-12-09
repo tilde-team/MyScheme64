@@ -21,6 +21,7 @@ The canvas is a 320x200 binary bitmap with two global C64 palette colors.
 The release in `MyScheme` contains `myscheme.prg`, the same program in
 `build/myscheme.prg`, and a D64 disk with that program and examples.
 `myscheme-turbo.prg` is the optional Ultimate startup-turbo variant.
+The timing-enabled release disk is also provided as `myscheme-time.d64`.
 
 ```powershell
 ./run-vice.ps1
@@ -58,6 +59,26 @@ are not represented. Numeric overflow and domain errors raise exceptions.
 using a standard `#iN/D` representation when a short decimal cannot do so.
 `number->decimal-string` provides short display text for people and labels.
 See [floating-point details](docs/FLOATING-POINT.md).
+
+## Timing function calls
+
+```scheme
+(import (scheme inexact) (scheme time) (myscheme time))
+(time (sqrt 2))
+(time-call (lambda () (+ 20 22)))
+```
+
+`time` prints `Elapsed: ... s` and preserves the expression's returned
+value or values. It measures elapsed C64 time with 0.1-second resolution;
+VICE warp changes how quickly that time passes relative to the desktop.
+For plots, time `(plot-render! p)` to exclude waiting for a viewer keypress.
+
+The standard `(scheme time)` library exports `current-jiffy`,
+`jiffies-per-second`, and `current-second`. Jiffies are exact whole seconds
+and report a restriction beyond 32767 seconds, preserving the exact16
+numeric profile. Absolute TAI calendar time requires explicit
+`set-current-second!` calibration; ordinary elapsed timing works immediately.
+See [timing usage and clock limits](docs/TIMING.md).
 
 ## Graphics and plots
 
@@ -145,6 +166,8 @@ code. Its PRG stays below the C64 I/O area; resident code stays below C000.
 The expanded Scheme source streams from REU and definitions are evaluated
 one at a time during initialization. User submissions retain ordinary
 whole-program continuation semantics.
+Bootstrap decompression uses already-written REU source as a 65535-byte
+history window, with two temporary RAM pages for output and cached history.
 
 Native VICE tests execute the actual 6510 program with BASIC/KERNAL ROMs.
 The retained 702-case Chibi suite is an **exact16/ASCII compatibility

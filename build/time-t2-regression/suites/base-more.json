@@ -1,0 +1,470 @@
+[
+  {
+    "name": "add-final-result-representable",
+    "source": "(+ 32767 1 -1)",
+    "max_steps": 100000000,
+    "expect": "32767"
+  },
+  {
+    "name": "subtract-final-result-representable",
+    "source": "(- -32768 1 -1)",
+    "max_steps": 100000000,
+    "expect": "-32768"
+  },
+  {
+    "name": "multiply-final-sign-representable",
+    "source": "(* -32768 -1 -1)",
+    "max_steps": 100000000,
+    "expect": "-32768"
+  },
+  {
+    "name": "multiply-late-zero",
+    "source": "(* 32767 2 0)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "multiply-even-min-sign",
+    "source": "(* -32768 -1)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "multiply-signs",
+    "source": "(* -2 -3 -7)",
+    "max_steps": 100000000,
+    "expect": "-42"
+  },
+  {
+    "name": "divide-exact",
+    "source": "(/ 84 2)",
+    "max_steps": 100000000,
+    "expect": "42"
+  },
+  {
+    "name": "divide-many",
+    "source": "(/ 168 2 2)",
+    "max_steps": 100000000,
+    "expect": "42"
+  },
+  {
+    "name": "divide-unary-one",
+    "source": "(/ -1)",
+    "max_steps": 100000000,
+    "expect": "-1"
+  },
+  {
+    "name": "divide-nonintegral-inexact",
+    "source": "(let ((v (/ 3 2))) (and (inexact? v) (= v 1.5)))",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "divide-zero",
+    "source": "(/ 1 0)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "numeric-type-tower",
+    "source": "(list (exact-integer? 42) (complex? 42) (real? 42) (rational? 42) (exact? 42) (inexact? 42))",
+    "max_steps": 100000000,
+    "expect": "(#t #t #t #t #t #f)"
+  },
+  {
+    "name": "numeric-type-false",
+    "source": "(list (exact-integer? 'x) (complex? 'x) (real? 'x) (rational? 'x))",
+    "max_steps": 100000000,
+    "expect": "(#f #f #f #f)"
+  },
+  {
+    "name": "exact-identity",
+    "source": "(exact -32768)",
+    "max_steps": 100000000,
+    "expect": "-32768"
+  },
+  {
+    "name": "inexact-conversion",
+    "source": "(let ((v (inexact 42))) (and (inexact? v) (= v 42)))",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "fraction-parts",
+    "source": "(list (numerator -42) (denominator -42))",
+    "max_steps": 100000000,
+    "expect": "(-42 1)"
+  },
+  {
+    "name": "round-integral",
+    "source": "(list (floor -42) (ceiling -42) (truncate -42) (round -42))",
+    "max_steps": 100000000,
+    "expect": "(-42 -42 -42 -42)"
+  },
+  {
+    "name": "floor-division-negative",
+    "source": "(call-with-values (lambda () (floor/ -5 2)) list)",
+    "max_steps": 100000000,
+    "expect": "(-3 1)"
+  },
+  {
+    "name": "floor-division-negative-divisor",
+    "source": "(call-with-values (lambda () (floor/ 5 -2)) list)",
+    "max_steps": 100000000,
+    "expect": "(-3 -1)"
+  },
+  {
+    "name": "truncate-division-negative",
+    "source": "(call-with-values (lambda () (truncate/ -5 2)) list)",
+    "max_steps": 100000000,
+    "expect": "(-2 -1)"
+  },
+  {
+    "name": "floor-quotient",
+    "source": "(floor-quotient -5 2)",
+    "max_steps": 100000000,
+    "expect": "-3"
+  },
+  {
+    "name": "floor-remainder-min",
+    "source": "(floor-remainder -32768 -1)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "truncate-remainder-min",
+    "source": "(truncate-remainder -32768 -1)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "gcd-empty",
+    "source": "(gcd)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "gcd-many",
+    "source": "(gcd 84 -126 210)",
+    "max_steps": 100000000,
+    "expect": "42"
+  },
+  {
+    "name": "gcd-min-representable",
+    "source": "(gcd -32768 2)",
+    "max_steps": 100000000,
+    "expect": "2"
+  },
+  {
+    "name": "gcd-min-third-operand",
+    "source": "(gcd 0 -32768 2)",
+    "max_steps": 100000000,
+    "expect": "2"
+  },
+  {
+    "name": "gcd-min-unrepresentable",
+    "source": "(gcd -32768)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "lcm-empty",
+    "source": "(lcm)",
+    "max_steps": 100000000,
+    "expect": "1"
+  },
+  {
+    "name": "lcm-many",
+    "source": "(lcm -3 6 7)",
+    "max_steps": 100000000,
+    "expect": "42"
+  },
+  {
+    "name": "lcm-late-zero",
+    "source": "(lcm -32768 32767 0)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "expt-zero-zero",
+    "source": "(expt 0 0)",
+    "max_steps": 100000000,
+    "expect": "1"
+  },
+  {
+    "name": "expt-min-one",
+    "source": "(expt -32768 1)",
+    "max_steps": 100000000,
+    "expect": "-32768"
+  },
+  {
+    "name": "expt-negative-one-even-min",
+    "source": "(expt -1 -32768)",
+    "max_steps": 100000000,
+    "expect": "1"
+  },
+  {
+    "name": "expt-negative-one-odd",
+    "source": "(expt -1 -3)",
+    "max_steps": 100000000,
+    "expect": "-1"
+  },
+  {
+    "name": "expt-negative-fraction-inexact",
+    "source": "(let ((v (expt 2 -1))) (and (inexact? v) (< (abs (- v .5)) 1e-6)))",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "expt-negative-zero",
+    "source": "(expt 0 -1)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "expt-negative-boundary",
+    "source": "(expt -2 15)",
+    "max_steps": 100000000,
+    "expect": "-32768"
+  },
+  {
+    "name": "integer-sqrt-zero",
+    "source": "(call-with-values (lambda () (exact-integer-sqrt 0)) list)",
+    "max_steps": 100000000,
+    "expect": "(0 0)"
+  },
+  {
+    "name": "integer-sqrt-perfect",
+    "source": "(call-with-values (lambda () (exact-integer-sqrt 1764)) list)",
+    "max_steps": 100000000,
+    "expect": "(42 0)"
+  },
+  {
+    "name": "integer-sqrt-max",
+    "source": "(call-with-values (lambda () (exact-integer-sqrt 32767)) list)",
+    "max_steps": 100000000,
+    "expect": "(181 6)"
+  },
+  {
+    "name": "integer-sqrt-negative",
+    "source": "(exact-integer-sqrt -1)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "rationalize-positive",
+    "source": "(rationalize 42 2)",
+    "max_steps": 100000000,
+    "expect": "40"
+  },
+  {
+    "name": "rationalize-negative",
+    "source": "(rationalize -42 -2)",
+    "max_steps": 100000000,
+    "expect": "-40"
+  },
+  {
+    "name": "rationalize-cross-zero",
+    "source": "(rationalize -42 -32768)",
+    "max_steps": 100000000,
+    "expect": "0"
+  },
+  {
+    "name": "map-shortest",
+    "source": "(map + '(1 2 3) '(4 5))",
+    "max_steps": 100000000,
+    "expect": "(5 7)"
+  },
+  {
+    "name": "map-three-inputs",
+    "source": "(map + '(1 2) '(10 20) '(100 200))",
+    "max_steps": 100000000,
+    "expect": "(111 222)"
+  },
+  {
+    "name": "map-empty-shortest",
+    "source": "(map + '(1 2) '())",
+    "max_steps": 100000000,
+    "expect": "()"
+  },
+  {
+    "name": "foreach-order",
+    "source": "(define xs '()) (for-each (lambda (a b) (set! xs (cons (+ a b) xs))) '(1 2 3) '(10 20)) (reverse xs)",
+    "max_steps": 100000000,
+    "expect": "(11 22)"
+  },
+  {
+    "name": "boolean-variadic-true",
+    "source": "(boolean=? #f #f #f #f)",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "boolean-variadic-false",
+    "source": "(boolean=? #f #f #t)",
+    "max_steps": 100000000,
+    "expect": "#f"
+  },
+  {
+    "name": "symbol-variadic-true",
+    "source": "(symbol=? 'a 'a 'a)",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "symbol-variadic-false",
+    "source": "(symbol=? 'a 'a 'b)",
+    "max_steps": 100000000,
+    "expect": "#f"
+  },
+  {
+    "name": "string-list-bounds",
+    "source": "(string->list \"abcde\" 1 4)",
+    "max_steps": 100000000,
+    "expect": "(#\\b #\\c #\\d)"
+  },
+  {
+    "name": "string-list-empty",
+    "source": "(string->list \"abc\" 2 2)",
+    "max_steps": 100000000,
+    "expect": "()"
+  },
+  {
+    "name": "string-list-invalid-bounds",
+    "source": "(string->list \"abc\" 2 1)",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "string-fill-bounds",
+    "source": "(define s (string-copy \"abcde\")) (string-fill! s #\\x 1 4) s",
+    "max_steps": 100000000,
+    "expect": "\"axxxe\""
+  },
+  {
+    "name": "string-copy-overlap-right",
+    "source": "(define s (string-copy \"abcde\")) (string-copy! s 1 s 0 4) s",
+    "max_steps": 100000000,
+    "expect": "\"aabcd\""
+  },
+  {
+    "name": "string-copy-overlap-left",
+    "source": "(define s (string-copy \"abcde\")) (string-copy! s 0 s 1 5) s",
+    "max_steps": 100000000,
+    "expect": "\"bcdee\""
+  },
+  {
+    "name": "string-copy-capacity-error",
+    "source": "(string-copy! (make-string 2) 1 \"abc\")",
+    "max_steps": 100000000,
+    "error": true
+  },
+  {
+    "name": "string-map-multiple",
+    "source": "(string-map (lambda (a b) b) \"abc\" \"XY\")",
+    "max_steps": 100000000,
+    "expect": "\"XY\""
+  },
+  {
+    "name": "string-foreach-multiple",
+    "source": "(define xs '()) (string-for-each (lambda (a b) (set! xs (cons b xs))) \"abc\" \"XY\") (reverse xs)",
+    "max_steps": 100000000,
+    "expect": "(#\\X #\\Y)"
+  },
+  {
+    "name": "string-number-explicit-radix",
+    "source": "(string->number \"#x2a\")",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-prefix-overrides-default",
+    "source": "(string->number \"#d42\" 16)",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-exact-before-radix",
+    "source": "(string->number \"#e#x2a\")",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-exact-after-radix",
+    "source": "(string->number \"#x#e2a\")",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-explicit-default-radix",
+    "source": "(string->number \"#e2a\" 16)",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-inexact",
+    "source": "(let ((v (string->number \"#i42\"))) (and (inexact? v) (= v 42)))",
+    "expect": "#t",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-malformed-prefix",
+    "source": "(string->number \"#x#x2a\")",
+    "expect": "#f",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-overflow-false",
+    "source": "(string->number \"32768\")",
+    "expect": "#f",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-number-invalid-false",
+    "source": "(string->number \"42junk\")",
+    "expect": "#f",
+    "max_steps": 100000000
+  },
+  {
+    "name": "map-single-input",
+    "source": "(map (lambda (x) (+ x 1)) '(1 2 3))",
+    "expect": "(2 3 4)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "foreach-single-input",
+    "source": "(define xs '()) (for-each (lambda (x) (set! xs (cons x xs))) '(1 2 3)) (reverse xs)",
+    "expect": "(1 2 3)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "add-large-cancellation",
+    "source": "(+ -32768 -32768 32767 32767)",
+    "expect": "-2",
+    "max_steps": 100000000
+  },
+  {
+    "name": "subtract-large-cancellation",
+    "source": "(- 32767 -32768 32767 1)",
+    "expect": "32767",
+    "max_steps": 100000000
+  },
+  {
+    "name": "gcd-extreme-coprime",
+    "source": "(gcd 32767 -32768)",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "inventory-base-exports",
+    "source": "(%missing-base-exports)",
+    "expect": "()",
+    "max_steps": 200000000
+  },
+  {
+    "name": "standard-procedure-global-definition-isolation",
+    "source": "(define * (lambda xs 0)) (expt 2 5)",
+    "expect": "32",
+    "max_steps": 100000000
+  }
+]

@@ -1,0 +1,15 @@
+Deleting all checkpoints
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/source.prg' from F000 to F2C3 (02C4 bytes)
+BREAK: 1  C:$3174  (Stop on exec)
+BREAK: 2  C:$cf50  (Stop on exec)
+Will ignore the next 16 hits of checkpoint #1
+#1 (Stop on  exec 3174)   20/$014,  60/$3c
+.C:3174  A9 E4       LDA #$E4       - A:00 X:24 Y:03 SP:f9 ..-B.IZC 4152088384
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;3174 00 24 03 f9 2f 35 00110111 020 060 4152088384
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/display-vic.prg' from $d011 to $d018
+#2 (Stop on  exec cf50)   93/$05d,   0/$00
+.C:cf50  60          RTS            - A:0D X:39 Y:00 SP:ff ..-B.I.C 4152112579
+  ADDR A  X  Y  SP 00 01 NV-BDIZC LIN CYC  STOPWATCH
+.;cf50 0d 39 00 ff 2f 35 00110101 093 000 4152112579
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/error.prg' from $0e01 to $0e01

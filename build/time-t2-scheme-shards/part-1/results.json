@@ -1,0 +1,93 @@
+{
+  "passed": 10,
+  "total": 10,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-scheme-shards\\time.json": "bca0320d9c5ccda6da4cac21e348afaf4bdab07387c9cad96f663c9a51839ddb"
+  },
+  "case_selector": "^(?:time\\-library\\-registration|time\\-clock\\-starts\\-unset|time\\-reset\\-calendar\\-clock|time\\-macro\\-normal\\-report|time\\-preserves\\-zero\\-values|time\\-macro\\-hygiene|time\\-continuation\\-escape\\-without\\-report|time\\-custom\\-library\\-prefix|time\\-macro\\-requires\\-one\\-expression|time\\-jiffy\\-rate\\-arity)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 183.286,
+  "tests": [
+    {
+      "name": "time-library-registration",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-clock-starts-unset",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-reset-calendar-clock",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-normal-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-preserves-zero-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-hygiene",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-continuation-escape-without-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-custom-library-prefix",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-requires-one-expression",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-jiffy-rate-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

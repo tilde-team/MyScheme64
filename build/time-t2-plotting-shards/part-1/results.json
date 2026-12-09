@@ -1,0 +1,93 @@
+{
+  "passed": 10,
+  "total": 10,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-plotting-shards\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-object\\-and\\-scene\\-order|plot\\-point\\-marker|plot\\-post\\-steps|plot\\-error\\-bars|plot\\-ohlc|plot\\-histogram\\-last\\-bin\\-inclusive|plot\\-polar\\-sampling|plot\\-wiremesh\\-both\\-directions|plot\\-invalid\\-pie\\-error|plot\\-parametric\\-exception\\-gap)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 357.051,
+  "tests": [
+    {
+      "name": "plot-object-and-scene-order",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-point-marker",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-post-steps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-error-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-ohlc",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-histogram-last-bin-inclusive",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-polar-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-wiremesh-both-directions",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "plot-invalid-pie-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-parametric-exception-gap",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

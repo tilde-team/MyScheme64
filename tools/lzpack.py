@@ -1,4 +1,4 @@
-"""Shared 8 KiB-window LZSS format used by the native loaders."""
+"""Shared LZSS format with 16-bit distances, used by the native REU loaders."""
 def compress(source: bytes, window: int = 8192, min_match: int = 3, lazy: bool = False) -> bytes:
     out=bytearray(); literals=bytearray(); pos=0
     def flush():

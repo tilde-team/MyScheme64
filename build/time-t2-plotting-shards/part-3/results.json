@@ -1,0 +1,85 @@
+{
+  "passed": 9,
+  "total": 9,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-plotting-shards\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-logarithmic\\-transform|plot\\-line\\-gaps|plot\\-filled\\-bars|plot\\-bubble\\-outline|plot\\-pie\\-wedges|plot\\-sampling\\-discontinuity|plot\\-contour\\-interpolation|plot\\-multiplot\\-preserves\\-panels\\-and\\-options|plot\\-filled\\-polygon\\-viewport\\-clipping)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 443.567,
+  "tests": [
+    {
+      "name": "plot-logarithmic-transform",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-line-gaps",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-filled-bars",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-bubble-outline",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "plot-pie-wedges",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 11
+    },
+    {
+      "name": "plot-sampling-discontinuity",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-contour-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-multiplot-preserves-panels-and-options",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-filled-polygon-viewport-clipping",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    }
+  ]
+}

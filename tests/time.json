@@ -1,0 +1,147 @@
+[
+  {
+    "name": "time-library-registration",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (and (procedure? current-jiffy) (procedure? jiffies-per-second) (procedure? current-second) (procedure? time-call) (procedure? set-current-second!) (procedure? clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-jiffy-exact-profile",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((j (current-jiffy)) (rate (jiffies-per-second))) (and (exact-integer? j) (>= j 0) (exact-integer? rate) (= rate 1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-jiffy-monotonic",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (let loop ((n 20)) (if (> n 0) (loop (- n 1)))) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-clock-starts-unset",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (not (clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-current-second-unset-restriction",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (current-second) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time-set-current-second",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (let ((now (current-second))) (and (clock-set?) (inexact? now) (<= 10000.0 now 10030.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-reset-calendar-clock",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (set-current-second! 42.0) (let ((now (current-second))) (<= 42.0 now 72.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-calendar-set-does-not-reset-jiffy",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (set-current-second! 42.0) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-calendar-nonnumeric-error",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! \"today\")",
+    "error": true
+  },
+  {
+    "name": "time-macro-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (+ 20 22)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-call-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time-call (lambda () 42)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-expression-evaluated-once",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define calls 0) (define answer (parameterize ((current-output-port out)) (time (begin (set! calls (+ calls 1)) 42)))) (list calls answer (timing-report? (get-output-string out)))",
+    "expect": "(1 42 #t)"
+  },
+  {
+    "name": "time-preserves-zero-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values)))) (lambda xs (null? xs))) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values 20 22)))) +) 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-call-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time-call (lambda () (values 20 22))))) +) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time-macro-hygiene",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (let ((time-call (lambda args (error \"hijacked\"))) (start 999) (results 999)) (parameterize ((current-output-port out)) (time (+ 20 22))))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-body-lexical-environment",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (let ((answer 42)) (= (parameterize ((current-output-port out)) (time answer)) 42))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-exception-propagates-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define caught (guard (e (else (and (error-object? e) (string=? (error-object-message e) \"stop\")))) (parameterize ((current-output-port out)) (time (error \"stop\"))) #f)) (and caught (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-continuation-escape-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (call/cc (lambda (escape) (parameterize ((current-output-port out)) (time (escape 42)))))) (and (= answer 42) (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-nested-reports",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (time 42)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-continuation-reentry-reports-again",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define resume #f) (define count 0) (define answer (parameterize ((current-output-port out)) (let ((value (time (call/cc (lambda (k) (set! resume k) 1))))) (set! count (+ count 1)) (if (= count 1) (resume 42) value)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= count 2) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time-custom-library-prefix",
+    "source": "(import (scheme base) (prefix (myscheme time) tm:)) (define out (open-output-string)) (= (parameterize ((current-output-port out)) (tm:time 42)) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time-standard-library-excludes-macro",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (environment '(only (scheme time) time)) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time-macro-missing-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time)",
+    "error": true
+  },
+  {
+    "name": "time-macro-requires-one-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time 1 2)",
+    "error": true
+  },
+  {
+    "name": "time-call-requires-procedure",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time-call 42)",
+    "error": true
+  },
+  {
+    "name": "time-current-jiffy-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-jiffy 1)",
+    "error": true
+  },
+  {
+    "name": "time-jiffy-rate-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (jiffies-per-second 1)",
+    "error": true
+  },
+  {
+    "name": "time-current-second-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-second 1)",
+    "error": true
+  }
+]

@@ -1,6 +1,7 @@
 {
-  "sha256": "7a6798484e72eae7730e0ed0fea5e9744aadea6b7ddc55450c96045c36d9d229",
-  "pages": 51,
+  "sha256": "89d0e975c44211a249ef5af9eb783f13381b5cf50df167498978bd1da29ff3a7",
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "pages": 56,
   "coverage": {
     "base": {
       "count": 238,
@@ -13,41 +14,39 @@
     "plot": {
       "count": 47,
       "missing": []
+    },
+    "standard_time": {
+      "count": 3,
+      "missing": []
+    },
+    "custom_time": {
+      "count": 4,
+      "missing": []
     }
   },
   "fonts": {
-    "ArialMT": 69157,
-    "Arial-BoldMT": 5450,
-    "Consolas": 21746
+    "ArialMT": 77382,
+    "Arial-BoldMT": 5978,
+    "Consolas": 23601
   },
   "missingglyphs": [],
-  "out_of_bounds": [
-    [
-      7,
-      ". A backslash followed by a line ending",
-      [
-        391.6199645996094,
-        525.0424194335938,
-        563.3699340820312,
-        535.0424194335938
-      ]
-    ]
-  ],
+  "out_of_bounds": [],
   "overlaps": [],
-  "links": 126,
+  "links": 140,
   "link_kinds": {
-    "4": 122,
+    "4": 136,
     "2": 4
   },
   "link_errors": [],
-  "toc_entries": 61,
+  "toc_entries": 68,
   "toc_title_errors": [],
-  "checked_toc_page_numbers": 61,
+  "checked_toc_page_numbers": 68,
   "footer_errors": [],
   "external_urls": [
     "https://standards.scheme.org/corrected-r7rs/",
     "https://1541u-documentation.readthedocs.io/en/latest/config/turbo_mode.html",
     "https://vice-emu.sourceforge.io/vice_6.html",
     "https://www.pagetable.com/c64ref/c64disasm/"
-  ]
+  ],
+  "sparse_body_pages": []
 }

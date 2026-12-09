@@ -1,0 +1,93 @@
+{
+  "passed": 10,
+  "total": 10,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-scheme-shards\\time.json": "bca0320d9c5ccda6da4cac21e348afaf4bdab07387c9cad96f663c9a51839ddb"
+  },
+  "case_selector": "^(?:time\\-jiffy\\-exact\\-profile|time\\-current\\-second\\-unset\\-restriction|time\\-calendar\\-set\\-does\\-not\\-reset\\-jiffy|time\\-call\\-normal\\-report|time\\-preserves\\-multiple\\-values|time\\-body\\-lexical\\-environment|time\\-nested\\-reports|time\\-standard\\-library\\-excludes\\-macro|time\\-call\\-requires\\-procedure|time\\-current\\-second\\-arity)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 193.055,
+  "tests": [
+    {
+      "name": "time-jiffy-exact-profile",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-second-unset-restriction",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-calendar-set-does-not-reset-jiffy",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-normal-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-preserves-multiple-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-body-lexical-environment",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-nested-reports",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time-standard-library-excludes-macro",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-requires-procedure",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-second-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

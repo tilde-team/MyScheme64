@@ -454,6 +454,9 @@ use only the C64 runtime.
 
 Press a key to return to Scheme. `plot-show!` renders and presents the
 picture; it does not leave the viewer running in the background.
+Use `(time (plot-render! p))` from `(myscheme time)` to measure calculation
+and drawing separately. Timing `plot-show!` also includes waiting for a key;
+see the Timing calls on the C64 chapter for the complete timing reference.
 
 For disk examples, mount `myscheme.d64` as drive/device 8 and enter:
 

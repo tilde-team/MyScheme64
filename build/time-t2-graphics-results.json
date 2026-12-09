@@ -1,0 +1,413 @@
+{
+  "passed": 50,
+  "total": 50,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "tests\\graphics.json": "84a46e699e8080b2ba99af8956d836dee446510ccb9e588c9880d26236415d95"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 55.578,
+  "tests": [
+    {
+      "name": "graphics-dimensions",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "(320 200)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-point-corners",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-open-preserves",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-point-clipping",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-erase-point",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-clear-set",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "(1 1)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-line-horizontal",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-line-steep",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-line-negative-clip",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-line-exact16-extremes",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-rectangle-outline",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-rectangle-fill-reversed",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-rectangle-fill-clip",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-circle-outline",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-circle-fill",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-circle-zero-radius",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-ellipse-outline",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-ellipse-fill",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-ellipse-degenerate",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-ellipse-offscreen",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-flood-enclosed",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-flood-exterior",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-flood-four-connected",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-flood-outside",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-text-ascii-bar",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-text-transparent-erase",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-text-newline",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics-global-palette",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "turbo-vice-fallback",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "(#f #f #f #f)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "point-paint-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "point-coordinate-type-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "palette-range-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "circle-radius-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "ellipse-radius-type-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "turbo-index-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "turbo-option-type-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-inclusive-ccw",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-inclusive-cw",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-short-alias",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-opaque-zero",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-shade-one",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-shade-two",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-shade-three",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-horizontal-degenerate",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-collinear-degenerate",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-large-signed24",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-x-range-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-y-range-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-shade-range-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "triangle-inexact-coordinate-error",
+      "suite": "graphics.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    }
+  ]
+}

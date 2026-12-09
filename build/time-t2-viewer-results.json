@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "screenshot": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-viewer\\graphics.png",
+  "tests": [
+    {
+      "name": "viewer-restores-all-high-ram",
+      "passed": true,
+      "bytes": 13312,
+      "differences": 0
+    },
+    {
+      "name": "viewer-restores-vic-and-cia",
+      "passed": true
+    },
+    {
+      "name": "viewer-preserves-source-and-continuation",
+      "passed": true,
+      "actual": "(42 1 1)",
+      "error": 0
+    },
+    {
+      "name": "viewer-produced-screenshot",
+      "passed": true
+    }
+  ]
+}

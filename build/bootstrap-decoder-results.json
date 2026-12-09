@@ -1,0 +1,40 @@
+{
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "engine": "py65 NMOS 6502 / assembled REU bootstrap decoder",
+  "passed": 4,
+  "total": 4,
+  "tests": [
+    {
+      "name": "compiled-prelude",
+      "passed": true,
+      "bytes": 68543,
+      "packed_bytes": 21373,
+      "maximum_match_distance": 62114,
+      "instructions": 6387706
+    },
+    {
+      "name": "overlapping-distance-one",
+      "passed": true,
+      "bytes": 68543,
+      "packed_bytes": 405,
+      "maximum_match_distance": 1,
+      "instructions": 2227433
+    },
+    {
+      "name": "page-crossing",
+      "passed": true,
+      "bytes": 68543,
+      "packed_bytes": 1037,
+      "maximum_match_distance": 256,
+      "instructions": 2657302
+    },
+    {
+      "name": "maximum-distance-65535",
+      "passed": true,
+      "bytes": 68543,
+      "packed_bytes": 11609,
+      "maximum_match_distance": 65535,
+      "instructions": 4288227
+    }
+  ]
+}

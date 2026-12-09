@@ -1,0 +1,295 @@
+{
+  "passed": 29,
+  "total": 29,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "tests\\time.json": "bca0320d9c5ccda6da4cac21e348afaf4bdab07387c9cad96f663c9a51839ddb"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards",
+  "seconds": 193.824,
+  "timing_note": "Sum of completed-prefix duration and parallel-shard duration; orchestration gap excluded.",
+  "source_reports": [
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-scheme-shards\\part-1\\results.json",
+      "sha256": "b158018ec2b8117d526073d0e446ee2e0cc2ee7b64fe0496f22a3256828027c6",
+      "selected_indices": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-scheme-shards\\part-2\\results.json",
+      "sha256": "7334fc3b63ef123a99df285bc5dfa24b52aff0fc131ae8dec079589daf6f3a3d",
+      "selected_indices": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25,
+        28
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-scheme-shards\\part-3\\results.json",
+      "sha256": "811aa5707569ebb36caade786b171e098d48094842d2f74b0fe8a14b8a924461",
+      "selected_indices": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        26
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "time-library-registration",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-jiffy-exact-profile",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-jiffy-monotonic",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-clock-starts-unset",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-second-unset-restriction",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-set-current-second",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-reset-calendar-clock",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-calendar-set-does-not-reset-jiffy",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-calendar-nonnumeric-error",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-normal-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-normal-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-expression-evaluated-once",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "(1 42 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-preserves-zero-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-preserves-multiple-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-preserves-multiple-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-hygiene",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-body-lexical-environment",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-exception-propagates-without-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-continuation-escape-without-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-nested-reports",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time-continuation-reentry-reports-again",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time-custom-library-prefix",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-standard-library-excludes-macro",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-missing-expression",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-macro-requires-one-expression",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-requires-procedure",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-jiffy-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-jiffy-rate-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-second-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

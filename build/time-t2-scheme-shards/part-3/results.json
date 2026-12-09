@@ -1,0 +1,85 @@
+{
+  "passed": 9,
+  "total": 9,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-scheme-shards\\time.json": "bca0320d9c5ccda6da4cac21e348afaf4bdab07387c9cad96f663c9a51839ddb"
+  },
+  "case_selector": "^(?:time\\-jiffy\\-monotonic|time\\-set\\-current\\-second|time\\-calendar\\-nonnumeric\\-error|time\\-expression\\-evaluated\\-once|time\\-call\\-preserves\\-multiple\\-values|time\\-exception\\-propagates\\-without\\-report|time\\-continuation\\-reentry\\-reports\\-again|time\\-macro\\-missing\\-expression|time\\-current\\-jiffy\\-arity)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 167.552,
+  "tests": [
+    {
+      "name": "time-jiffy-monotonic",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-set-current-second",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-calendar-nonnumeric-error",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-expression-evaluated-once",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "(1 42 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-call-preserves-multiple-values",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-exception-propagates-without-report",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-continuation-reentry-reports-again",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time-macro-missing-expression",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time-current-jiffy-arity",
+      "suite": "time.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

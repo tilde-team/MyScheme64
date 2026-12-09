@@ -1,0 +1,85 @@
+{
+  "passed": 9,
+  "total": 9,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-plotting-shards\\plotting.json": "bac5708f30eb6f73ce3ff8afcad1f836afa1e100f6f4541ee6553b693ffb56fe"
+  },
+  "case_selector": "^(?:plot\\-data\\-bounds|plot\\-lines\\-and\\-points|plot\\-filled\\-curves|plot\\-candlestick|plot\\-quantile\\-linear\\-interpolation|plot\\-parametric\\-sampling|plot\\-contour\\-saddle\\-determinant|plot\\-invalid\\-range\\-error|plot\\-filled\\-polygon\\-fully\\-outside)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 328.207,
+  "tests": [
+    {
+      "name": "plot-data-bounds",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-lines-and-points",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-filled-curves",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-candlestick",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "plot-quantile-linear-interpolation",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-parametric-sampling",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-contour-saddle-determinant",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-invalid-range-error",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plot-filled-polygon-fully-outside",
+      "suite": "plotting.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    }
+  ]
+}

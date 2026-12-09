@@ -1,15 +1,15 @@
-Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/myscheme.prg' from 0801 to CF12 (C712 bytes)
-BREAK: 1  C:$0d14  (Stop on exec)
-#1 (Stop on  exec 0d14)  122/$07a,   8/$08
-.C:0d14  8A          TXA            - A:00 X:0F Y:00 SP:f1 ..-..IZC 1328851574
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/myscheme.prg' from 0801 to CB63 (C363 bytes)
+BREAK: 1  C:$0d17  (Stop on exec)
+#1 (Stop on  exec 0d17)    0/$000,  16/$10
+.C:0d17  8A          TXA            - A:00 X:0F Y:00 SP:f1 ..-..IZC 1438996120
 BREAK: 1  C:$0820  (Stop on exec)
-#1 (Stop on  exec 0820)  193/$0c1,   1/$01
-.C:0820  A9 0F       LDA #$0F       - A:00 X:02 Y:03 SP:f3 ..-..IZC 1329740560
->C:c100  28 2b 20 32  30 20 32 32  29 00 cf 80  10 01 30 01   (+ 20 22)Ï€0
->C:c110  0f 80 14 01  18 01 24 01  1c 01 20 01  d3 80 db 80   €$ Ó€Û€
->C:c120  e0 80 ec 80  28 01 2c 01  f4 80 f6 80  fc 80 41 80   à€ì€(,ô€ö€ü€A€
-#1 (Stop on  exec 0820)  301/$12d,  53/$35
-.C:0820  A9 0F       LDA #$0F       - A:15 X:02 Y:03 SP:f3 ..-..I.C 1331005400
->C:0dfd  00                                                   
-Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-smoke-error.prg' from $0dfd to $0dfd
+#1 (Stop on  exec 0820)  300/$12c,  45/$2d
+.C:0820  A9 15       LDA #$15       - A:00 X:02 Y:03 SP:f3 ..-..IZC 1439899569
+>C:c100  28 2b 20 32  30 20 32 32  29 00 9c 01  10 01 54 01   (+ 20 22)œT
+>C:c110  14 01 34 01  03 80 18 01  1c 01 28 01  20 01 24 01   4€( $
+>C:c120  40 80 52 80  59 80 5a 80  2c 01 66 80  9e 80 30 01   @€R€Y€Z€,f€ž€0
+#1 (Stop on  exec 0820)   11/$00b,   1/$01
+.C:0820  A9 15       LDA #$15       - A:F8 X:02 Y:03 SP:f3 N.-..I.C 1441178614
+>C:0e01  00                                                   
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-smoke-error.prg' from $0e01 to $0e01
 Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/vice-screen.prg' from $0400 to $07e7

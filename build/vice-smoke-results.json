@@ -1,5 +1,5 @@
 {
-  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
   "engine": "VICE x64sc / actual C64 ROM / 16 MiB REU",
   "passed": 1,
   "total": 1,
@@ -10,5 +10,5 @@
     "ROM screen output",
     "public REU last byte $EFFFFF"
   ],
-  "seconds": 80.97
+  "seconds": 123.939
 }

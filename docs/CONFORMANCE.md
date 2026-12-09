@@ -20,9 +20,10 @@ their protected library environment when user globals are redefined.
 ## Libraries and extensions
 
 Provided standard libraries are `(scheme base)`, `(scheme read)`,
-`(scheme write)`, `(scheme eval)`, `(scheme repl)`, and `(scheme inexact)`.
+`(scheme write)`, `(scheme eval)`, `(scheme repl)`, `(scheme inexact)`, and
+`(scheme time)`.
 Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`, and
-`(myscheme plot)`. Other optional standard libraries are omitted, including
+`(myscheme plot)` and `(myscheme time)`. Other optional standard libraries are omitted, including
 `(scheme char)`, `(scheme complex)`, `(scheme file)`, and `(scheme lazy)`.
 Optional libraries may be omitted under
 [R7RS 1.3.1](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-3.html#node_sec_1.3.1).
@@ -147,6 +148,18 @@ no gnuplot command-language interpreter, terminal/plugin emulation, or full
 interactive gnuplot feature set. No host renderer is used.
 
 ## Executable and validation evidence
+
+The time library uses CIA2 time-of-day hardware independently of the IRQ
+jiffy counter and CPU turbo. `current-jiffy` returns exact whole seconds
+from a fixed per-run epoch; `jiffies-per-second` is exact 1. Values beyond
+32767 seconds raise a restriction instead of wrapping or becoming inexact.
+The extension `time` measures elapsed time at 0.1-second resolution and
+preserves zero, one, or multiple results. `current-second` supplies inexact
+TAI seconds only after explicit calibration because no calendar RTC is
+assumed. Polling extends the hardware day counter during evaluation; more
+than 24 hours without a sample is outside this clock's supported usage.
+See [timing and calendar setup](TIMING.md) for range and precision limits.
+
 
 The current packaged executable hash, byte count, compiler, and matching
 report inventory are in `build/release-validation.json`. The build's

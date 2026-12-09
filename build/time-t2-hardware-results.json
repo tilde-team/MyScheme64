@@ -1,0 +1,96 @@
+{
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "engine": "VICE x64sc / actual CIA2 TOD, 6510, PAL+NTSC / 16 MiB REU",
+  "passed": 11,
+  "total": 11,
+  "tests": [
+    {
+      "name": "init-preserves-controls-PAL",
+      "passed": true,
+      "ticks": 0,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 0
+    },
+    {
+      "name": "init-preserves-controls-NTSC",
+      "passed": true,
+      "ticks": 0,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 0
+    },
+    {
+      "name": "TOD-advances-under-SEI-PAL",
+      "passed": true,
+      "ticks": 53,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 15
+    },
+    {
+      "name": "TOD-advances-under-SEI-NTSC",
+      "passed": true,
+      "ticks": 51,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 15
+    },
+    {
+      "name": "BCD-minute-rollover",
+      "passed": true,
+      "ticks": 2,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 146
+    },
+    {
+      "name": "AM-to-PM-noon",
+      "passed": true,
+      "ticks": 2,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 18
+    },
+    {
+      "name": "midnight-rollover",
+      "passed": true,
+      "ticks": 2,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 146
+    },
+    {
+      "name": "stable-read-preserves-registers-and-ZP",
+      "passed": true,
+      "ticks": 12,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 53
+    },
+    {
+      "name": "jiffy-floor-at-exact16-maximum",
+      "passed": true,
+      "ticks": 327679,
+      "exhausted": 0,
+      "pc": 53072,
+      "a": 127
+    },
+    {
+      "name": "jiffy-overflow-signals-restriction",
+      "passed": true,
+      "ticks": 327680,
+      "exhausted": 0,
+      "pc": 3201,
+      "a": 10
+    },
+    {
+      "name": "counter-overflow-is-sticky",
+      "passed": true,
+      "ticks": 1,
+      "exhausted": 1,
+      "pc": 53072,
+      "a": 146
+    }
+  ]
+}

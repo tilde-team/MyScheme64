@@ -1,0 +1,24 @@
+{
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "source_sha256": "e3e6cf3d2ca5aaf6c0ff838ab5b52600bc9ad92080bff7db8c92437fa48322a4",
+  "engine": "VICE x64sc / native 6510 plotting / actual VIC display / 16 MiB REU",
+  "passed": 1,
+  "total": 1,
+  "checks": {
+    "native_bitmap_presentation_reached": true,
+    "VIC_bitmap_mode_enabled": true,
+    "screenshot_saved": true,
+    "keyboard_Return_resumes_Scheme": true,
+    "no_native_error": true
+  },
+  "error": 0,
+  "exit_code": 0,
+  "seconds": 672.672,
+  "observed_program_counters": [
+    12660,
+    53072
+  ],
+  "screenshot": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-gallery\\gallery.png",
+  "source": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\examples\\plot-gallery.scm",
+  "snapshot": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\time-t2-initialized\\initialized.vsf"
+}

@@ -1,5 +1,6 @@
 ; Streaming LZSS bootstrap. Packed bytes live at REU $F50000, expanded
-; source at $F00000..$F1FFFF. History uses $E000..$FFFF before evaluation.
+; source at $F00000..$F1FFFF. Already-written REU output supplies a full
+; 65535-byte history window; $E000 caches history and $E100 buffers output.
 BOOT_WINDOW = $c900
 bootstrap_unpack:
     lda #0
@@ -12,6 +13,8 @@ bootstrap_unpack:
     sta bs_packed_position
     lda #$ff
     sta bs_packed_page
+    sta bs_history_cached
+    sta bs_history_cached+1
     lda #<PRELUDE_SIZE
     sta bs_remaining
     lda #>PRELUDE_SIZE
@@ -44,15 +47,50 @@ bs_match_loop:
     sec
     lda bs_output_index
     sbc bs_distance
-    sta bs_match_load+1
+    sta bs_history_index
     lda bs_output_page
-    and #31
     sbc bs_distance_high
-    and #31
-    ora #$e0
-    sta bs_match_load+2
-bs_match_load:
-    lda $e000
+    sta bs_history_page
+    lda bs_output_page+1
+    sbc #0
+    sta bs_history_page+1
+    cmp bs_output_page+1
+    bne bs_history_old
+    lda bs_history_page
+    cmp bs_output_page
+    bne bs_history_old
+    ; Overlapping matches can read the current, not-yet-flushed page.
+    ldy bs_history_index
+    lda $e100,y
+    jmp bs_history_ready
+bs_history_old:
+    lda bs_history_page+1
+    cmp bs_history_cached+1
+    bne bs_history_load
+    lda bs_history_page
+    cmp bs_history_cached
+    beq bs_history_read
+bs_history_load:
+    lda bs_history_page
+    sta bs_history_cached
+    sta bs_dma_page
+    lda bs_history_page+1
+    sta bs_history_cached+1
+    clc
+    adc #BOOT_SOURCE_BANK
+    sta bs_dma_bank
+    lda #0
+    sta bs_dma_length
+    lda #1
+    sta bs_dma_length+1
+    lda #$e0
+    sta bs_dma_c64_high
+    lda #$91
+    jsr bs_dma
+bs_history_read:
+    ldy bs_history_index
+    lda $e000,y
+bs_history_ready:
     jsr bs_output
     dec bs_count
     bne bs_match_loop
@@ -108,14 +146,9 @@ bs_input_done:
     rts
 bs_output:
     sta bs_byte
-    lda bs_output_page
-    and #31
-    ora #$e0
-    sta bs_output_store+2
     ldy bs_output_index
     lda bs_byte
-bs_output_store:
-    sta $e000,y
+    sta $e100,y
     lda bs_remaining
     bne bs_remaining_low
     lda bs_remaining+1
@@ -140,8 +173,7 @@ bs_output_done:
 bs_store_page:
     lda bs_output_page
     sta bs_dma_page
-    and #31
-    ora #$e0
+    lda #$e1
     sta bs_dma_c64_high
     lda bs_output_page+1
     clc
@@ -256,6 +288,9 @@ bs_packed_page: .byte $ff
 bs_index: .byte 0
 bs_lookahead: .byte 0
 bs_byte: .byte 0
+bs_history_index: .byte 0
+bs_history_page: .word 0
+bs_history_cached: .word $ffff
 bs_huffman: .block
 huffman_raw = bs_raw_input
 .include "huffman.asm"

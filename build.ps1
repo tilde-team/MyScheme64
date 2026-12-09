@@ -44,7 +44,7 @@ try {
             'base-more', 'conformance-audit', 'control', 'core', 'data',
             'derived', 'gc', 'libraries', 'macros', 'numeric-read',
             'ports', 'r7rs-required', 'reader', 'reu',
-            'runtime', 'syntax', 'float', 'graphics', 'plotting'
+            'runtime', 'syntax', 'float', 'graphics', 'plotting', 'time'
         )) {
             $testArguments += @('--tests', (Join-Path 'tests' ($suite + '.json')))
         }

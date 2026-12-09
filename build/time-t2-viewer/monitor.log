@@ -1,0 +1,23 @@
+Deleting all checkpoints
+Loading 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/source.prg' from F000 to F111 (0112 bytes)
+BREAK: 1  C:$30c6  (Stop on exec)
+BREAK: 2  C:$3174  (Stop on exec)
+BREAK: 3  C:$31bf  (Stop on exec)
+BREAK: 4  C:$cf50  (Stop on exec)
+Will ignore the next 3 hits of checkpoint #2
+#1 (Stop on  exec 30c6)  119/$077,  10/$0a
+.C:30c6  20 06 25    JSR $2506      - A:C6 X:24 Y:03 SP:f9 N.-B.I.. 1443406555
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/ram-before.prg' from $cc00 to $ffff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/vic-before.prg' from $d011 to $d021
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/cia-before.prg' from $dd00 to $dd02
+#2 (Stop on  exec 3174)   39/$027,  40/$28
+.C:3174  A9 E4       LDA #$E4       - A:00 X:24 Y:03 SP:f9 ..-B.IZC 1443460513
+#3 (Stop on  exec 31bf)  110/$06e,  54/$36
+.C:31bf  4C C5 97    JMP $97C5      - A:35 X:01 Y:0D SP:f9 ..-B.I.C 1443484656
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/ram-after.prg' from $cc00 to $ffff
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/vic-after.prg' from $d011 to $d021
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/cia-after.prg' from $dd00 to $dd02
+#4 (Stop on  exec cf50)   73/$049,  28/$1c
+.C:cf50  60          RTS            - A:00 X:02 Y:00 SP:ff ..-B.IZ. 1444189915
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/error.prg' from $0e01 to $0e01
+Saving file 'C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/output.prg' from $c100 to $c7ff

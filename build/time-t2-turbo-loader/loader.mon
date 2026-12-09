@@ -1,0 +1,16 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-turbo-loader/monitor.log"
+log on
+break exec $0810
+break exec $0d17
+g
+r
+m $0801 $0815
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-turbo-loader/entry-stack.prg" 0 $0100 $01ff
+g
+r
+g
+r
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-turbo-loader/error.prg" 0 $0e01 $0e01
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-turbo-loader/screen.prg" 0 $0400 $07e7
+screenshot "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-turbo-loader/screen.png" 2
+quit

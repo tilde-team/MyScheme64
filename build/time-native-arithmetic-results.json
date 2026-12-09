@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "initial_12_hour_write_quirk_baseline": true,
+  "poll_oracle_cases": 800,
+  "conversion_cases": 117,
+  "native_bytes": 897,
+  "checks": [
+    "BCD AM/PM and repeated midnight rollover",
+    "all public ZP/register/flag preservation",
+    "32-bit carry and exhausted counter flag",
+    "exact16 quotient boundary and restriction",
+    "packed unsigned32 numerator conversion"
+  ]
+}

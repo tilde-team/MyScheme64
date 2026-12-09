@@ -1,0 +1,429 @@
+{
+  "passed": 52,
+  "total": 52,
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+  "suite_sha256": {
+    "build\\time-t2-float\\float.json": "55084236fb91ed189f381f012f3794fe0185aaaef524c06447c4e610edd67062"
+  },
+  "case_selector": "^(?:float\\-reader\\-decimal|float\\-reader\\-negative|float\\-reader\\-inexact\\-prefix|float\\-reader\\-inexact\\-prefix\\-order|float\\-reader\\-default\\-ratio|float\\-reader\\-hex\\-ratio|float\\-subtract\\-mixed|float\\-multiply\\-mixed|float\\-divide\\-exact|float\\-division\\-unary|float\\-compare\\-all|float\\-type\\-predicates|float\\-convert\\-inexact|float\\-exact\\-fraction\\-restriction|float\\-exact\\-overflow\\-preserved|float\\-absolute|float\\-floor\\-ceiling|float\\-round\\-ties\\-even|float\\-minmax|float\\-division\\-values|float\\-fraction\\-parts|float\\-print\\-reader\\-roundtrip\\-simple|float\\-string\\-number|float\\-sqrt|float\\-cos|float\\-atan|float\\-atan2\\-third|float\\-asin|float\\-log|float\\-exp|float\\-expt\\-negative|float\\-rationalize|float\\-inexact\\-library|float\\-domain\\-handler\\-restores|float\\-roundtrip\\-sqrt|float\\-roundtrip\\-exp|float\\-roundtrip\\-large|float\\-roundtrip\\-tiny\\-result|float\\-roundtrip\\-radix\\-2|float\\-roundtrip\\-radix\\-16|float\\-negative\\-zero\\-large\\-exponent|float\\-expt\\-zero\\-negative\\-domain|float\\-decimal\\-display\\-alias|float\\-decimal\\-integral\\-precision|float\\-decimal\\-mantissa\\-cancellation|float\\-exponent\\-underflow|float\\-large\\-integer\\-quotient|float\\-large\\-integer\\-modulo\\-signs|float\\-large\\-integer\\-truncate\\-values|float\\-large\\-integer\\-gcd|float\\-minmax\\-exact\\-boundaries|float\\-minmax\\-type\\-errors)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 110.327,
+  "tests": [
+    {
+      "name": "float-reader-decimal",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-reader-negative",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-reader-inexact-prefix",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-reader-inexact-prefix-order",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-reader-default-ratio",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-reader-hex-ratio",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-subtract-mixed",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-multiply-mixed",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-divide-exact",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-division-unary",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-compare-all",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-type-predicates",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-convert-inexact",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-exact-fraction-restriction",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-exact-overflow-preserved",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-absolute",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-floor-ceiling",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-round-ties-even",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-minmax",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-division-values",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-fraction-parts",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-print-reader-roundtrip-simple",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-string-number",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-sqrt",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-cos",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-atan",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-atan2-third",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-asin",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-log",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-exp",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-expt-negative",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-rationalize",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-inexact-library",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-domain-handler-restores",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-sqrt",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-exp",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-large",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-tiny-result",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-radix-2",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-roundtrip-radix-16",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-negative-zero-large-exponent",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-expt-zero-negative-domain",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-decimal-display-alias",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-decimal-integral-precision",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-decimal-mantissa-cancellation",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-exponent-underflow",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-large-integer-quotient",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-large-integer-modulo-signs",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-large-integer-truncate-values",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-large-integer-gcd",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-minmax-exact-boundaries",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float-minmax-type-errors",
+      "suite": "float.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

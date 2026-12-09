@@ -418,6 +418,7 @@ init_library:
     sta global_env
     lda val+1
     sta global_env+1
+    jsr time_init
 init_runtime_done:
     rts
 
@@ -779,7 +780,7 @@ global_roots_end:
 boot_ptr: .word 0
 boot_table_index: .byte 0
 boot_syntax_phase: .byte 0
-boot_primitive_tables: .word primitive_table,control_primitive_table,data_primitive_table,ports_primitive_table,macro_primitive_table,base_primitive_table,float_primitive_table,numeric_fast_primitive_table,gfx_primitive_table,0
+boot_primitive_tables: .word primitive_table,control_primitive_table,data_primitive_table,ports_primitive_table,macro_primitive_table,base_primitive_table,float_primitive_table,numeric_fast_primitive_table,gfx_primitive_table,time_primitive_table,0
 print_ptr: .word 0
 io_char: .byte 0
 error_reporting: .byte 0
@@ -810,6 +811,7 @@ library_source:
 .include "float.asm"
 .include "numeric_fast.asm"
 .include "graphics.asm"
+.include "time.asm"
 .include "evaluator.asm"
 .include "syntax_extra.asm"
 .include "bootstrap.asm"

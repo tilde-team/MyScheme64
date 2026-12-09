@@ -1,0 +1,21 @@
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/monitor.log"
+log on
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-initialized/initialized.vsf"
+delete
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/source.prg" 0
+> $cf00 $78 $d8 $a9 $35 $85 $01 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $03 $0e $20 $c7 $0b $4c $50 $cf
+r sp=$ff
+break exec $3174
+break exec $cf50
+ignore 1 10
+g $cf00
+r
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/display-vic.prg" 0 $d011 $d018
+screenshot "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/gallery.png" 2
+disable 1
+> $0277 $0d
+> $00c6 $01
+g
+r
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-gallery/error.prg" 0 $0e01 $0e01
+quit

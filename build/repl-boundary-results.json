@@ -1,5 +1,5 @@
 {
-  "program_sha256": "72d33f157bc83a57cbba09f658ff00f104c3fb0ccd4cb401ec7d8f9c7c05feba",
+  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
   "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed",
   "passed": 7,
   "total": 7,

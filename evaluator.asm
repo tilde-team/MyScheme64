@@ -47,6 +47,7 @@ ev_return:
     stx cont+1
     jmp (cont)
 ev_eval:
+    jsr time_poll
     lda expr
     sta val
     lda expr+1

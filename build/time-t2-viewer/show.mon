@@ -1,0 +1,38 @@
+undump "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-initialized/initialized.vsf"
+logname "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/monitor.log"
+log on
+delete
+f $c100 $c7ff 00
+load "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/source.prg" 0
+> $cf80 $8d $a0 $cf $98 $48 $ad $a0 $cf $8d $00 $c1 $ee $89 $cf $d0 $03 $ee $8a $cf $68 $a8 $ad $a0 $cf $60
+> $0cd6 $4c $80 $cf
+> $cf00 $a9 $00 $85 $38 $a9 $f0 $85 $39 $a9 $00 $8d $03 $0e $20 $c7 $0b $ad $01 $0e $d0 $07 $a9 $00 $85 $3f $20 $b9 $88 $4c $50 $cf
+r sp=$ff
+break exec $30c6
+break exec $3174
+break exec $31bf
+break exec $cf50
+ignore 2 3
+g $cf00
+bank ram
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/ram-before.prg" 0 $cc00 $ffff
+bank cpu
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/vic-before.prg" 0 $d011 $d021
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/cia-before.prg" 0 $dd00 $dd02
+disable 1
+g
+screenshot "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/graphics.png" 2
+disable 2
+> $0277 $0d
+> $00c6 $01
+g
+bank ram
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/ram-after.prg" 0 $cc00 $ffff
+bank cpu
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/vic-after.prg" 0 $d011 $d021
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/cia-after.prg" 0 $dd00 $dd02
+disable 3
+g
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/error.prg" 0 $0e01 $0e01
+save "C:/Users/jtrujil1/OneDrive - Arizona State University/devel/Experimental_Stuff/Assembly_code/C64/MyScheme64/build/time-t2-viewer/output.prg" 0 $c100 $c7ff
+quit

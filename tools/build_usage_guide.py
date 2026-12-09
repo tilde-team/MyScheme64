@@ -22,6 +22,8 @@ from reportlab.platypus import (
 from reportlab.platypus.tableofcontents import TableOfContents
 
 ROOT = Path(__file__).resolve().parents[1]
+IMAGE_METADATA = json.loads((ROOT/'build/myscheme-image.json').read_text())
+RELEASE_PREFIX = IMAGE_METADATA['program_sha256'][:8]
 OUT = ROOT / 'output/pdf'
 OUT.mkdir(parents=True, exist_ok=True)
 WIDTH, HEIGHT = 612, 792
@@ -144,7 +146,7 @@ class GuideDoc(BaseDocTemplate):
             c.setFont('Body',8);c.setFillColor(GRAY)
             c.drawRightString(WIDTH-RIGHT,HEIGHT-25,'C64 + 16 MiB REU')
             c.line(LEFT,33,WIDTH-RIGHT,33)
-            c.drawString(LEFT,21,'Verified release 72d33f15  |  09 December 2026')
+            c.drawString(LEFT,21,'Verified release '+RELEASE_PREFIX+'  |  09 December 2026')
             c.drawRightString(WIDTH-RIGHT,21,str(doc.page))
         else:
             c.setFillColor(ACCENT);c.rect(LEFT,HEIGHT-35,54,5,fill=1,stroke=0)
@@ -190,6 +192,9 @@ def table_from_tokens(tokens, start):
     if len(rows)>20 and rows[0][0].getPlainText()=='Names' and rows[1][0].getPlainText().startswith('port?'):
         table.setStyle(TableStyle([('TOPPADDING',(0,1),(-1,-1),4.1),
                                    ('BOTTOMPADDING',(0,1),(-1,-1),4.1)]))
+    if len(rows)>20 and rows[0][0].getPlainText()=='Packaged report':
+        table.setStyle(TableStyle([('TOPPADDING',(0,1),(-1,-1),3.5),
+                                   ('BOTTOMPADDING',(0,1),(-1,-1),3.5)]))
     return table,i
 
 def markdown_flowables(source):
@@ -200,6 +205,8 @@ def markdown_flowables(source):
         if t.type=='heading_open':
             level=int(t.tag[1:]);item=tokens[i+1]
             if level==1 and flow: flow.append(PageBreak())
+            if level==2 and item.content=='Sources and companion material':
+                flow.append(PageBreak())
             p=Paragraph(inline(item.children, 18 if level==1 else 11),styles['h'+str(min(level,3))])
             p.guide_level=min(level-1,2);p.guide_bookmark='section-'+str(heading_count)
             heading_count+=1;flow.append(p);i+=2
@@ -244,8 +251,8 @@ The intermediate myscheme-native.prg is not the program to launch.
 
 | Artifact | Verified identity |
 | --- | --- |
-| Ordinary PRG | 50,964 bytes; startup leaves Ultimate speed unchanged. |
-| Startup-turbo PRG | 50,980 bytes; requests index 15 when exposed. |
+| Ordinary PRG | {validation['program_bytes']:,} bytes; startup leaves Ultimate speed unchanged. |
+| Startup-turbo PRG | {validation['turbo_program_bytes']:,} bytes; requests index 15 when exposed. |
 | Ordinary SHA-256 | `{validation['program_sha256']}` |
 | Turbo SHA-256 | `{validation['turbo_program_sha256']}` |
 
@@ -267,7 +274,7 @@ tools are development utilities, not a calculation or rendering backend.
 
 ## Validation record
 
-The 17 canonical report sets below all passed for the shipped binary or,
+The {len(validation['reports'])} canonical report sets below all passed for the shipped binary or,
 for the turbo-loader check, its matching startup-turbo variant. Sharded
 runs preserve the original case indices and order. Their retained prefix
 provenance can contain unexecuted rows; canonical reports use only completed,
@@ -289,9 +296,10 @@ under tests/vendor/chibi; the project license is LICENSE.
 
 The source-verified API references in this guide were checked against
 libraries.scm, float.scm/float.asm, graphics.scm/graphics.asm, plotting.scm,
+time.scm/time.asm,
 ports.asm/data.scm, architecture.inc, and the focused tests. Companion
 references are README.md, GRAPHICS.txt, docs/FLOATING-POINT.md,
-docs/PLOTTING.md, and docs/CONFORMANCE.md. Example files are on the D64 and
+docs/PLOTTING.md, docs/TIMING.md, and docs/CONFORMANCE.md. Example files are on the D64 and
 in examples/. These describe the shipped implementation's behavior.
 
 - [R7RS-small corrected report and standard libraries](https://standards.scheme.org/corrected-r7rs/)
@@ -317,7 +325,7 @@ language, terminal/plugin system, and full feature set are not implemented.
 Start with Getting started, then Writing Scheme programs. The I/O chapter
 explains disk filenames and libraries. Raw REU storage is separate from
 Scheme-managed objects. The complete base reference covers all 238 exports.
-The later chapters provide the numeric, graphics, turbo, and plot references
+The later chapters provide the numeric, graphics, turbo, plot, and timing references
 and complete examples. Use the PDF contents, bookmarks, or text search to
 find a procedure. Code blocks omit the interactive prompt: type the forms,
 not a leading greater-than sign. Semicolons introduce example comments.
@@ -329,10 +337,10 @@ and string limits described later apply even with a 16 MiB REU. Complex
 plots are slow at stock speed: begin with small samples and use VICE warp
 or the optional Ultimate controls where appropriate.
 
-The guide is tied to verified build 72d33f15. It documents supported behavior
+The guide is tied to the verified build identified in its page footers. It documents supported behavior
 and practical restrictions; passing tests do not imply formal certification.
 '''
-    source=preface+'\n'+(ROOT/'docs/guide-core.md').read_text()+'\n'+(ROOT/'docs/guide-extensions.md').read_text()+'\n'+appendix(validation)
+    source=preface+'\n'+(ROOT/'docs/guide-core.md').read_text()+'\n'+(ROOT/'docs/guide-extensions.md').read_text()+'\n'+(ROOT/'docs/TIMING.md').read_text()+'\n'+appendix(validation)
     (ROOT/'docs/MyScheme-Usage-Guide.md').write_text(source,encoding='utf-8')
     story=[Spacer(1,10),Paragraph('COMMODORE 64  /  VICE  /  ULTIMATE',styles['caption']),
            Spacer(1,10),Paragraph('MyScheme',styles['cover_title']),
