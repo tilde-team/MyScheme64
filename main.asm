@@ -18,6 +18,8 @@ start:
     cld
     lda #$35
     sta $01
+    lda #1
+    sta boot_progress
     jsr init_runtime
     lda #<banner
     ldx #>banner
@@ -260,6 +262,9 @@ init_capture:
     lda #0
     sta interactive
     sta error_code
+    lda #<boot_heap_text
+    ldx #>boot_heap_text
+    jsr boot_message
     jsr heap_init
     jsr runtime_init
     jsr lookup_cache_init
@@ -290,6 +295,7 @@ init_capture:
     iny
     lda #>nil_value
     #hsta val
+    jsr bootstrap_index_init
     lda #<syntax_names
     sta boot_ptr
     lda #>syntax_names
@@ -387,6 +393,9 @@ init_next_table:
     ora boot_ptr
     bne init_primitive_loop
 init_library:
+    lda #<boot_library_text
+    ldx #>boot_library_text
+    jsr boot_message
     jsr ports_init
     jsr float_init
     jsr gfx_init
@@ -420,6 +429,15 @@ init_library:
     sta global_env+1
     jsr time_init
 init_runtime_done:
+    rts
+
+; The interactive loader shows startup progress; the embedding entry remains
+; silent unless explicitly requested. KERNAL workspace is captured beforehand.
+boot_message:
+    ldy boot_progress
+    beq boot_message_done
+    jmp print_z
+boot_message_done:
     rts
 
 boot_name:
@@ -780,6 +798,7 @@ global_roots_end:
 boot_ptr: .word 0
 boot_table_index: .byte 0
 boot_syntax_phase: .byte 0
+boot_progress: .byte 0
 boot_primitive_tables: .word primitive_table,control_primitive_table,data_primitive_table,ports_primitive_table,macro_primitive_table,base_primitive_table,float_primitive_table,numeric_fast_primitive_table,gfx_primitive_table,time_primitive_table,0
 print_ptr: .word 0
 io_char: .byte 0
@@ -801,6 +820,8 @@ input_before: .byte 0
 input_current: .byte 0
 kernal_zp: .fill $a0,0
 banner: .null 147,14,"MYSCHEME64 - R7RS SMALL",13,"16 MB REU TARGET / TYPE EXPRESSIONS",13
+boot_heap_text: .null 147,14,"MYSCHEME64",13,"SETTING UP REU HEAP...",13
+boot_library_text: .null "INSTALLING SCHEME LIBRARIES...",13
 prompt: .null "> "
 continue_prompt: .null "  "
 error_text: .null "ERROR "
@@ -817,6 +838,7 @@ library_source:
 .include "bootstrap.asm"
 .include "bootstrap_stream.asm"
 .include "lookup_cache.asm"
+.include "bootstrap_index.asm"
 .include "control.asm"
 .include "data.asm"
 .include "ports.asm"
@@ -835,4 +857,5 @@ library_source:
 .include "heap_reu.asm"
 
 program_end:
+.cerror program_end > heap_cache,"Program overlaps REU heap cache"
 .cerror program_end > TOKEN_BUFFER,"Program overlaps input/work buffers"

@@ -1,0 +1,22 @@
+[
+  {"name": "r7rs-hygienic-macro", "source": "(define-syntax when (syntax-rules () ((_ test body ...) (if test (begin body ...))))) (define x 0) (when #t (set! x 42)) x", "expect": "42"},
+  {"name": "r7rs-local-syntax", "source": "(let-syntax ((answer (syntax-rules () ((_ ignored) 42)))) (answer 0))", "expect": "42"},
+  {"name": "r7rs-continuation", "source": "(call/cc (lambda (escape) (+ 1 (escape 42))))", "expect": "42"},
+  {"name": "r7rs-multiple-values", "source": "(call-with-values (lambda () (values 20 22)) +)", "expect": "42"},
+  {"name": "r7rs-guard-and-raise", "source": "(guard (condition (else 42)) (raise 'test))", "expect": "42"},
+  {"name": "r7rs-parameter", "source": "(define p (make-parameter 1)) (parameterize ((p 42)) (p))", "expect": "42"},
+  {"name": "r7rs-dynamic-wind", "source": "(define x 0) (dynamic-wind (lambda () (set! x (+ x 1))) (lambda () (set! x (+ x 40))) (lambda () (set! x (+ x 1)))) x", "expect": "42"},
+  {"name": "r7rs-record", "source": "(define-record-type point (make-point x) point? (x point-x)) (point-x (make-point 42))", "expect": "42"},
+  {"name": "r7rs-vector", "source": "(vector-ref (vector 20 42) 1)", "expect": "42"},
+  {"name": "r7rs-bytevector", "source": "(bytevector-u8-ref (bytevector 20 42) 1)", "expect": "42"},
+  {"name": "r7rs-string-port", "source": "(define p (open-output-string)) (write-char #\\a p) (get-output-string p)", "expect": "\"a\""},
+  {"name": "r7rs-string-input-port", "source": "(read-char (open-input-string \"a\"))", "expect": "#\\a"},
+  {"name": "r7rs-quasiquote", "source": "`(answer ,(+ 20 22))", "expect": "(answer 42)"},
+  {"name": "r7rs-datum-comment", "source": "#;ignored 42", "expect": "42"},
+  {"name": "r7rs-nested-comment", "source": "#| outer #| inner |# outer |# 42", "expect": "42"},
+  {"name": "r7rs-datum-label-identity", "source": "(define x '(#1=(a) #1#)) (eq? (car x) (car (cdr x)))", "expect": "#t"},
+  {"name": "r7rs-equal-cyclic", "source": "(define x (cons 1 '())) (set-cdr! x x) (define y (cons 1 '())) (set-cdr! y y) (equal? x y)", "expect": "#t", "max_steps": 8000000},
+  {"name": "r7rs-let-values", "source": "(let-values (((a b) (values 20 22))) (+ a b))", "expect": "42"},
+  {"name": "r7rs-do", "source": "(do ((i 0 (+ i 1))) ((= i 42) i))", "expect": "42"},
+  {"name": "r7rs-case", "source": "(case 2 ((1) 0) ((2 3) 42) (else -1))", "expect": "42"}
+]

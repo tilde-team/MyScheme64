@@ -1,0 +1,53 @@
+{
+  "passed": 5,
+  "total": 5,
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "suite_sha256": {
+    "tests\\bootstrap-index.json": "9519a058051719b1fd6378429517dde7c1896f496bad4241989e3fd74d95cfda"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 28.108,
+  "tests": [
+    {
+      "name": "all-bootstrap-root-bindings-have-index-locations",
+      "suite": "bootstrap-index.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "root-definition-after-child-miss",
+      "suite": "bootstrap-index.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "child-definition-shadows-indexed-parent",
+      "suite": "bootstrap-index.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "indexed-root-alias-is-readable",
+      "suite": "bootstrap-index.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "indexed-root-alias-is-readonly",
+      "suite": "bootstrap-index.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    }
+  ]
+}

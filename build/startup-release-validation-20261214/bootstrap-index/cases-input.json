@@ -1,0 +1,47 @@
+[
+  [
+    "bootstrap-index.json",
+    {
+      "name": "all-bootstrap-root-bindings-have-index-locations",
+      "source": "(let loop ((bs (%environment-bindings %syntax-home)) (n 0)) (if (null? bs) (> n 200) (and (eq? (%binding %syntax-home (caar bs)) (car bs)) (loop (cdr bs) (+ n 1)))))",
+      "expect": "#t",
+      "max_steps": 120000000
+    }
+  ],
+  [
+    "bootstrap-index.json",
+    {
+      "name": "root-definition-after-child-miss",
+      "source": "(define child (%new-environment %syntax-home)) (and (not (%binding child 'index-late)) (begin (%bind-in! 'index-late 42 %syntax-home) (= (eval 'index-late child) 42)))",
+      "expect": "#t",
+      "max_steps": 120000000
+    }
+  ],
+  [
+    "bootstrap-index.json",
+    {
+      "name": "child-definition-shadows-indexed-parent",
+      "source": "(define child (%new-environment %syntax-home)) (define old (%binding %syntax-home 'map)) (eval '(define map 42) child) (and (= (eval 'map child) 42) (eq? old (%binding %syntax-home 'map)) (procedure? map))",
+      "expect": "#t",
+      "max_steps": 120000000
+    }
+  ],
+  [
+    "bootstrap-index.json",
+    {
+      "name": "indexed-root-alias-is-readable",
+      "source": "(define child (%new-environment %syntax-home)) (%alias-in! 'indexed-add (%binding %syntax-home '+) child) (= (eval '(indexed-add 20 22) child) 42)",
+      "expect": "#t",
+      "max_steps": 120000000
+    }
+  ],
+  [
+    "bootstrap-index.json",
+    {
+      "name": "indexed-root-alias-is-readonly",
+      "source": "(define child (%new-environment %syntax-home)) (%alias-in! 'indexed-add (%binding %syntax-home '+) child) (eval '(set! indexed-add (lambda args 0)) child)",
+      "error": true,
+      "max_steps": 120000000
+    }
+  ]
+]

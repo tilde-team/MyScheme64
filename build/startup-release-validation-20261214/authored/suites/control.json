@@ -1,0 +1,227 @@
+[
+  {
+    "name": "values-single",
+    "source": "(call-with-values (lambda () (values 42)) (lambda (x) x))",
+    "expect": "42"
+  },
+  {
+    "name": "values-zero",
+    "source": "(call-with-values (lambda () (values)) (lambda xs (length xs)))",
+    "expect": "0"
+  },
+  {
+    "name": "values-many",
+    "source": "(call-with-values (lambda () (values 20 22)) +)",
+    "expect": "42"
+  },
+  {
+    "name": "values-ordinary-producer",
+    "source": "(call-with-values (lambda () 42) (lambda (x) x))",
+    "expect": "42"
+  },
+  {
+    "name": "callcc-escape",
+    "source": "(call/cc (lambda (escape) (+ 1 (escape 42))))",
+    "expect": "42"
+  },
+  {
+    "name": "callcc-normal-return",
+    "source": "(+ 1 (call-with-current-continuation (lambda (k) 41)))",
+    "expect": "42"
+  },
+  {
+    "name": "callcc-procedure-predicate",
+    "source": "(call/cc (lambda (k) (procedure? k)))",
+    "expect": "#t"
+  },
+  {
+    "name": "callcc-multishot",
+    "source": "(let ((k #f) (n 0)) (let ((answer (+ 1 (call/cc (lambda (c) (set! k c) 9))))) (set! n (+ n 1)) (if (< n 3) (k 41) answer)))",
+    "expect": "42"
+  },
+  {
+    "name": "callcc-many-values",
+    "source": "(call-with-values (lambda () (call/cc (lambda (k) (k 20 22)))) +)",
+    "expect": "42"
+  },
+  {
+    "name": "callcc-zero-values",
+    "source": "(call-with-values (lambda () (call/cc (lambda (k) (k)))) (lambda xs (length xs)))",
+    "expect": "0"
+  },
+  {
+    "name": "wind-normal-order",
+    "source": "(define x '()) (define (push n) (set! x (cons n x))) (dynamic-wind (lambda () (push 1)) (lambda () (push 2)) (lambda () (push 3))) (reverse x)",
+    "expect": "(1 2 3)"
+  },
+  {
+    "name": "wind-preserves-result",
+    "source": "(dynamic-wind (lambda () 1) (lambda () 42) (lambda () 2))",
+    "expect": "42"
+  },
+  {
+    "name": "wind-preserves-values",
+    "source": "(call-with-values (lambda () (dynamic-wind (lambda () 1) (lambda () (values 20 22)) (lambda () 2))) +)",
+    "expect": "42"
+  },
+  {
+    "name": "wind-exit-escape",
+    "source": "(define x '()) (define (push n) (set! x (cons n x))) (call/cc (lambda (out) (dynamic-wind (lambda () (push 1)) (lambda () (out 42)) (lambda () (push 2))))) (reverse x)",
+    "expect": "(1 2)"
+  },
+  {
+    "name": "wind-reentry",
+    "source": "(begin (define x '()) (define k #f) (define again #t) (define (push n) (set! x (cons n x))) (dynamic-wind (lambda () (push 1)) (lambda () (call/cc (lambda (c) (set! k c))) (push 2)) (lambda () (push 3))) (if again (begin (set! again #f) (k 0)) (reverse x)))",
+    "expect": "(1 2 3 1 2 3)"
+  },
+  {
+    "name": "handler-escape",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out e)) (lambda () (raise 42)))))",
+    "expect": "42"
+  },
+  {
+    "name": "handler-continuable",
+    "source": "(+ 1 (with-exception-handler (lambda (e) 41) (lambda () (raise-continuable 'test))))",
+    "expect": "42"
+  },
+  {
+    "name": "handler-continuable-values",
+    "source": "(call-with-values (lambda () (with-exception-handler (lambda (e) (values 20 22)) (lambda () (raise-continuable 'test)))) +)",
+    "expect": "42"
+  },
+  {
+    "name": "handler-parent-context",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out 42)) (lambda () (with-exception-handler (lambda (e) (raise 'again)) (lambda () (raise 'first)))))))",
+    "expect": "42"
+  },
+  {
+    "name": "handler-system-type-error",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (error-object? e))) (lambda () (car 1)))))",
+    "expect": "#t"
+  },
+  {
+    "name": "handler-error-properties",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (list (error-object-message e) (error-object-irritants e)))) (lambda () (error \"bad\" 20 22)))))",
+    "expect": "(\"bad\" (20 22))"
+  },
+  {
+    "name": "parameter-default",
+    "source": "(define p (make-parameter 42)) (p)",
+    "expect": "42"
+  },
+  {
+    "name": "parameter-procedure-predicate",
+    "source": "(procedure? (make-parameter 42))",
+    "expect": "#t"
+  },
+  {
+    "name": "parameter-converter-initial",
+    "source": "(define p (make-parameter -42 abs)) (p)",
+    "expect": "42"
+  },
+  {
+    "name": "parameter-converter-set",
+    "source": "(define p (make-parameter 1 abs)) (p -42) (p)",
+    "expect": "42"
+  },
+  {
+    "name": "parameter-raw-set",
+    "source": "(define p (make-parameter 1 abs)) (%parameter-set! p -42) (p)",
+    "expect": "-42"
+  },
+  {
+    "name": "parameter-convert-helper",
+    "source": "(define p (make-parameter 1 abs)) (%parameter-convert p -42)",
+    "expect": "42"
+  },
+  {
+    "name": "handler-noncontinuable-return",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (error-object? e))) (lambda () (with-exception-handler (lambda (e) 1) (lambda () (raise 'test)))))))",
+    "expect": "#t"
+  },
+  {
+    "name": "wind-after-handler-context",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out e)) (lambda () (dynamic-wind (lambda () #f) (lambda () (with-exception-handler (lambda (e) (out 'wrong)) (lambda () (out 'escape)))) (lambda () (raise 42)))))))",
+    "expect": "42"
+  },
+  {
+    "name": "wind-before-handler-context",
+    "source": "(call/cc (lambda (finish) (let ((k #f) (again #f)) (with-exception-handler (lambda (e) (finish e)) (lambda () (dynamic-wind (lambda () (if again (raise 42) #f)) (lambda () (call/cc (lambda (c) (set! k c)))) (lambda () #f)))) (set! again #t) (with-exception-handler (lambda (e) (finish 'wrong)) (lambda () (k 0))))))",
+    "expect": "42"
+  },
+  {
+    "name": "parameter-converter-once",
+    "source": "(define n 0) (define p (make-parameter 21 (lambda (x) (set! n (+ n 1)) (* x 2)))) (list (p) n)",
+    "expect": "(42 1)"
+  },
+  {
+    "name": "error-category-generic",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (list (read-error? e) (file-error? e)))) (lambda () (error \"bad\")))))",
+    "expect": "(#f #f)"
+  },
+  {
+    "name": "callcc-captured-data-after-gc",
+    "source": "(let ((k #f) (again #t) (payload (make-string 200 #\\x))) (let ((answer (call/cc (lambda (c) (set! k c) 0)))) (if again (begin (set! again #f) (gc) (k 42)) (list answer (string-ref payload 199)))))",
+    "expect": "(42 #\\x)",
+    "require_gc": true,
+    "max_steps": 400000000
+  },
+  {
+    "name": "callcc-before-thunk-continuation",
+    "source": "(let ((k #f) (phase 0) (path '())) (define (add x) (set! path (cons x path))) (dynamic-wind (lambda () (add 'b) (call/cc (lambda (c) (set! k c)))) (lambda () (add 't)) (lambda () (add 'a))) (if (= phase 0) (begin (set! phase 1) (k 0)) (reverse path)))",
+    "expect": "(b t a t a)"
+  },
+  {
+    "name": "callcc-after-thunk-continuation",
+    "source": "(let ((k #f) (phase 0) (path '())) (define (add x) (set! path (cons x path))) (dynamic-wind (lambda () (add 'b)) (lambda () (add 't)) (lambda () (add 'a) (call/cc (lambda (c) (set! k c))))) (if (= phase 0) (begin (set! phase 1) (k 0)) (reverse path)))",
+    "expect": "(b t a)"
+  },
+  {
+    "name": "handler-continuation-restore",
+    "source": "(call/cc (lambda (finish) (let ((k #f) (again #f)) (with-exception-handler (lambda (e) (finish e)) (lambda () (call/cc (lambda (c) (set! k c))) (if again (raise 42) #f))) (set! again #t) (with-exception-handler (lambda (e) (finish 'wrong)) (lambda () (k 0))))))",
+    "expect": "42"
+  },
+  {
+    "name": "handler-syntax-error-is-not-read-error",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out (read-error? e))) (lambda () (eval '(quote 1 2))))))",
+    "expect": "#f"
+  },
+  {
+    "name": "values-tail-producer",
+    "source": "(call-with-values (lambda () (let loop ((n 100)) (if (= n 0) (values 20 22) (loop (- n 1))))) +)",
+    "expect": "42",
+    "max_steps": 200000000
+  },
+  {
+    "name": "handler-after-normal-return-restored",
+    "source": "(call/cc (lambda (out) (with-exception-handler (lambda (e) (out 42)) (lambda () (with-exception-handler (lambda (e) (out 0)) (lambda () 1)) (raise 'outer)))))",
+    "expect": "42"
+  },
+  {
+    "name": "values-consumer-arity-error",
+    "source": "(call-with-values (lambda () (values 1 2)) (lambda (x) x))",
+    "error": true
+  },
+  {
+    "name": "callcc-no-argument-error",
+    "source": "(call/cc)",
+    "error": true
+  },
+  {
+    "name": "parameter-too-many-arguments",
+    "source": "((make-parameter 1) 2 3)",
+    "error": true
+  },
+  {
+    "name": "handler-stack-restriction-is-finite",
+    "source": "(with-exception-handler (lambda (e) 42) (lambda () (let recur ((n 32767)) (+ 1 (recur (- n 1))))))",
+    "error": true,
+    "max_steps": 200000000
+  },
+  {
+    "name": "callcc-unwrapped-program-continuation",
+    "source": "(define k #f) (define n 0) (call/cc (lambda (c) (set! k c))) (set! n (+ n 1)) (if (< n 2) (k 0) n)",
+    "expect": "2",
+    "max_steps": 100000000
+  }
+]

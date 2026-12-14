@@ -1,0 +1,301 @@
+{
+  "passed": 36,
+  "total": 36,
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "suite_sha256": {
+    "build\\startup-release-validation-20261214\\extended\\extended-suite.json": "c66590f6778685542514e3850279615fbb56246421d53d892f717619dd7f63bf"
+  },
+  "case_selector": "^(?:float/float\\-reader\\-inexact\\-hex|float/float\\-add\\-mixed|float/float\\-division\\-many|float/float\\-large\\-integral|float/float\\-exact\\-cancellation\\-preserved|float/float\\-parity|float/float\\-eqv\\-exactness|float/float\\-sin|float/float\\-atan2\\-fourth|float/float\\-expt\\-fractional|float/float\\-zero\\-divisor\\-handler\\-restores|float/float\\-roundtrip\\-literal|float/float\\-roundtrip\\-radix\\-8|float/float\\-expt\\-negative\\-fraction\\-domain|float/float\\-decimal\\-fraction\\-cancellation|float/float\\-large\\-integer\\-floor\\-quotient|float/float\\-minmax\\-mixed\\-ties|graphics/graphics\\-point\\-clipping|graphics/graphics\\-line\\-exact16\\-extremes|graphics/graphics\\-circle\\-zero\\-radius|graphics/graphics\\-flood\\-exterior|graphics/graphics\\-global\\-palette|graphics/ellipse\\-radius\\-type\\-error|graphics/triangle\\-opaque\\-zero|graphics/triangle\\-large\\-signed24|plotting/plot\\-coordinate\\-transform|plotting/plot\\-lines\\-and\\-points|plotting/plot\\-vectors\\-with\\-arrowheads|plotting/plot\\-quantile\\-linear\\-interpolation|plotting/plot\\-heatmap\\-dither|plotting/plot\\-invalid\\-range\\-error|plotting/plot\\-mapping\\-overflow\\-gap|time/time\\-set\\-current\\-second|time/time\\-expression\\-evaluated\\-once|time/time\\-exception\\-propagates\\-without\\-report|time/time\\-macro\\-missing\\-expression)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 192.282,
+  "tests": [
+    {
+      "name": "float/float-reader-inexact-hex",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-add-mixed",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-division-many",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integral",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-cancellation-preserved",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-parity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-eqv-exactness",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-sin",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan2-fourth",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-fractional",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-zero-divisor-handler-restores",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-literal",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-radix-8",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-negative-fraction-domain",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-fraction-cancellation",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-floor-quotient",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-minmax-mixed-ties",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-point-clipping",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-line-exact16-extremes",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-circle-zero-radius",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-flood-exterior",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-global-palette",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/ellipse-radius-type-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-opaque-zero",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-large-signed24",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-coordinate-transform",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-lines-and-points",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plotting/plot-vectors-with-arrowheads",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plotting/plot-quantile-linear-interpolation",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-heatmap-dither",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plotting/plot-invalid-range-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-mapping-overflow-gap",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-set-current-second",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-expression-evaluated-once",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(1 42 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-exception-propagates-without-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-macro-missing-expression",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    }
+  ]
+}

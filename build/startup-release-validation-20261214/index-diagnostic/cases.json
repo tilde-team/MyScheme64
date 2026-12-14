@@ -1,0 +1,24 @@
+[
+  {
+    "name": "every-root-binding-matches-complete-index",
+    "source": "(let loop ((bs (%environment-bindings %syntax-home)) (n 0)) (if (null? bs) (> n 500) (and (eq? (%binding %syntax-home (caar bs)) (car bs)) (loop (cdr bs) (+ n 1)))))",
+    "expect": "#t"
+  },
+  {
+    "name": "root-miss-then-define-and-update-through-child",
+    "source": "(let ((g (%gensym)) (r %syntax-home) (c (%new-environment %syntax-home))) (and (not (%binding c g)) (begin (%bind-in! g 41 r) (= (%eval-in g c) 41)) (begin (%bind-in! g 42 r) (= (%eval-in g c) 42))))",
+    "expect": "#t"
+  },
+  {
+    "name": "root-alias-observes-update-and-remains-readonly",
+    "source": "(let ((g (%gensym)) (a (%gensym)) (r %syntax-home)) (%bind-in! g 40 r) (%alias-in! a (%binding r g) r) (%bind-in! g 42 r) (list (%eval-in a r) (guard (e (else #t)) (%eval-in (list 'set! a 43) r) #f)))",
+    "expect": "(42 #t)"
+  },
+  {
+    "name": "root-bound-gensym-survives-gc",
+    "source": "(let ((g (%gensym)) (r %syntax-home)) (%bind-in! g 42 r) (let loop ((n 1000)) (if (= n 0) (%eval-in g r) (begin (make-string 200 #\\a) (loop (- n 1))))))",
+    "expect": "42",
+    "require_gc": true,
+    "max_steps": 500000000
+  }
+]

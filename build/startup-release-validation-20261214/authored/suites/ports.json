@@ -1,0 +1,236 @@
+[
+  {
+    "name": "port-predicates",
+    "source": "(list (port? 1) (input-port? 1) (output-port? 1) (textual-port? 1) (binary-port? 1))",
+    "expect": "(#f #f #f #f #f)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "default-port-parameters",
+    "source": "(list (input-port? (current-input-port)) (output-port? (current-output-port)) (output-port? (current-error-port)))",
+    "expect": "(#t #t #t)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-kinds",
+    "source": "(define i (open-input-string \"a\")) (define o (open-output-string)) (list (input-port? i) (output-port? o) (textual-port? i) (binary-port? o))",
+    "expect": "(#t #t #t #f)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-peek",
+    "source": "(define p (open-input-string \"ab\")) (list (peek-char p) (peek-char p) (read-char p) (read-char p) (eof-object? (read-char p)) (char-ready? p))",
+    "expect": "(#\\a #\\a #\\a #\\b #t #t)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-output",
+    "source": "(define p (open-output-string)) (write-char #\\a p) (display \"bc\" p) (get-output-string p)",
+    "expect": "\"abc\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-write-display",
+    "source": "(define p (open-output-string)) (write '(1 \"two\") p) (display \"!\" p) (get-output-string p)",
+    "expect": "\"(1 \\\"two\\\")!\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-newline",
+    "source": "(define p (open-output-string)) (newline p) (get-output-string p)",
+    "expect": "\"\\n\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-repeated-retrieval",
+    "source": "(define p (open-output-string)) (display \"a\" p) (define a (get-output-string p)) (display \"b\" p) (list a (get-output-string p))",
+    "expect": "(\"a\" \"ab\")",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-datums",
+    "source": "(define p (open-input-string \"42 (a . b) #t\")) (list (read p) (read p) (read p) (eof-object? (read p)))",
+    "expect": "(42 (a . b) #t #t)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-vector",
+    "source": "(read (open-input-string \"#(1 2)\"))",
+    "expect": "#(1 2)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-char-position",
+    "source": "(define p (open-input-string \"(42)z\")) (read p) (read-char p)",
+    "expect": "#\\z",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-empty",
+    "source": "(eof-object? (read (open-input-string \" ;comment\")))",
+    "expect": "#t",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-incomplete-read",
+    "source": "(read (open-input-string \"(1\"))",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-line",
+    "source": "(define p (open-input-string \"a\\r\\nb\\nc\\r\")) (list (read-line p) (read-line p) (read-line p) (eof-object? (read-line p)))",
+    "expect": "(\"a\" \"b\" \"c\" #t)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-read-string",
+    "source": "(define p (open-input-string \"abc\")) (list (read-string 2 p) (read-string 2 p) (eof-object? (read-string 1 p)) (read-string 0 p))",
+    "expect": "(\"ab\" \"c\" #t \"\")",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-write-string-bounds",
+    "source": "(define p (open-output-string)) (write-string \"abcd\" p 1 3) (get-output-string p)",
+    "expect": "\"bc\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-current-output-parameter",
+    "source": "(define p (open-output-string)) (parameterize ((current-output-port p)) (display \"answer\") (write 42)) (get-output-string p)",
+    "expect": "\"answer42\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-current-input-parameter",
+    "source": "(parameterize ((current-input-port (open-input-string \"42\"))) (read))",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-close-idempotent",
+    "source": "(define p (open-output-string)) (close-output-port p) (close-port p) (list (output-port? p) (output-port-open? p) (get-output-string p))",
+    "expect": "(#t #f \"\")",
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-close-input",
+    "source": "(define p (open-input-string \"a\")) (close-input-port p) (input-port-open? p)",
+    "expect": "#f",
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-read-closed-error",
+    "source": "(define p (open-input-string \"a\")) (close-port p) (read-char p)",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-write-closed-error",
+    "source": "(define p (open-output-string)) (close-port p) (write-char #\\a p)",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-wrong-direction-close",
+    "source": "(close-input-port (open-output-string))",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-kinds",
+    "source": "(define p (open-input-bytevector (bytevector))) (list (input-port? p) (binary-port? p) (textual-port? p))",
+    "expect": "(#t #t #f)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-read-peek-eof",
+    "source": "(define p (open-input-bytevector (bytevector 0 255))) (list (peek-u8 p) (read-u8 p) (peek-u8 p) (read-u8 p) (eof-object? (read-u8 p)) (u8-ready? p))",
+    "expect": "(0 0 255 255 #t #t)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-output",
+    "source": "(define p (open-output-bytevector)) (write-u8 0 p) (write-u8 255 p) (get-output-bytevector p)",
+    "expect": "#u8(0 255)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-write-slice",
+    "source": "(define p (open-output-bytevector)) (write-bytevector (bytevector 1 2 3 4) p 1 3) (get-output-bytevector p)",
+    "expect": "#u8(2 3)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-read-bytevector",
+    "source": "(define p (open-input-bytevector (bytevector 1 2 3))) (list (read-bytevector 2 p) (read-bytevector 3 p) (eof-object? (read-bytevector 1 p)) (read-bytevector 0 p))",
+    "expect": "(#u8(1 2) #u8(3) #t #u8())",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-read-bytevector-mutate",
+    "source": "(define p (open-input-bytevector (bytevector 1 2 3))) (define b (make-bytevector 5 0)) (define n (read-bytevector! b p 1 5)) (list n b)",
+    "expect": "(3 #u8(0 1 2 3 0))",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-read-bytevector-empty-range",
+    "source": "(read-bytevector! (bytevector) (open-input-bytevector (bytevector)))",
+    "expect": "0",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-get-after-close",
+    "source": "(define p (open-output-bytevector)) (write-u8 42 p) (close-port p) (get-output-bytevector p)",
+    "expect": "#u8(42)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-write-invalid-byte",
+    "source": "(write-u8 256 (open-output-bytevector))",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "byte-port-text-operation-error",
+    "source": "(read-char (open-input-bytevector (bytevector 1)))",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-port-byte-operation-error",
+    "source": "(read-u8 (open-input-string \"a\"))",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "call-with-port-result-and-close",
+    "source": "(define p (open-input-string \"a\")) (define c (call-with-port p read-char)) (list c (input-port-open? p))",
+    "expect": "(#\\a #f)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "call-with-port-multiple-values",
+    "source": "(call-with-values (lambda () (call-with-port (open-output-string) (lambda (p) (values 20 22)))) +)",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "port-eof-object",
+    "source": "(list (eof-object? (eof-object)) (eof-object? #f))",
+    "expect": "(#t #f)",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-string-large-count-short-input",
+    "source": "(read-string 300 (open-input-string \"ab\"))",
+    "expect": "\"ab\"",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-string-large-count-empty-input",
+    "source": "(eof-object? (read-string 32767 (open-input-string \"\")))",
+    "expect": "#t",
+    "max_steps": 100000000
+  }
+]

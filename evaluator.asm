@@ -467,6 +467,13 @@ find_env:
     cmp #>nil_value
     beq find_missing
 find_frame:
+    jsr bootstrap_index_lookup
+    bcc find_frame_normal
+    lda tmp
+    ora tmp+1
+    beq find_parent
+    jmp find_follow_alias
+find_frame_normal:
     jsr lookup_cached
     bcs find_follow_alias
     ldy #2
@@ -574,6 +581,17 @@ bind_identifier_ok:
     sta ev3
     lda val+1
     sta ev3+1
+    lda env
+    sta ev4
+    lda env+1
+    sta ev4+1
+    jsr bootstrap_index_lookup
+    bcc bind_normal
+    lda tmp
+    ora tmp+1
+    beq bind_new
+    jmp bind_update
+bind_normal:
     ldy #2
     #hlda env
     sta ev5
@@ -646,6 +664,7 @@ bind_new:
     iny
     lda val+1
     #hsta env
+    jsr bootstrap_index_store
     lda ev3
     sta val
     lda ev3+1

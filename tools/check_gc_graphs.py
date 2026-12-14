@@ -32,8 +32,7 @@ def main():
         for name_, length in (('INTERN_BUCKETS', 0x200), ('RD_LABEL_TABLE', 0x100)):
             begin = labels[name_]
             machine.mem[begin:begin + length] = [0] * length
-        machine.mem[labels['heap_valid']] = 0
-        machine.mem[labels['heap_dirty']] = 0
+        machine.call('heap_init')
         machine.set_word(labels['vsp'], labels['STACK_BASE'])
         machine.set_word(labels['val'], root)
         machine.set_word(labels['gc_count'], 0)

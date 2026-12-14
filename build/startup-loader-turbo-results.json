@@ -1,0 +1,131 @@
+{
+  "engine": "py65 NMOS 6502 / actual loader assembly / modeled Ultimate registers and REU",
+  "loader_source_sha256": "7a88a65f771518d0ec269874955b238745802cc8fcf1a09b95fd5c959fbf7eee",
+  "passed": 17,
+  "total": 17,
+  "tests": [
+    {
+      "name": "unimplemented-registers-never-written",
+      "passed": true,
+      "cycles": 34,
+      "register_writes": 0
+    },
+    {
+      "name": "reserved-bits-reject-unrecognized-device",
+      "passed": true,
+      "cycles": 37,
+      "register_writes": 0
+    },
+    {
+      "name": "register-mode-immediate-readback",
+      "passed": true,
+      "cycles": 68,
+      "register_writes": 1
+    },
+    {
+      "name": "already-enabled-speed-has-no-delay",
+      "passed": true,
+      "cycles": 68,
+      "register_writes": 1
+    },
+    {
+      "name": "enable-bit-mode-enables-gate-before-speed",
+      "passed": true,
+      "cycles": 81,
+      "register_writes": 2
+    },
+    {
+      "name": "gate-reserved-high-bits-do-not-prevent-enable",
+      "passed": true,
+      "cycles": 81,
+      "register_writes": 2
+    },
+    {
+      "name": "temporarily-ignored-speed-write-retried",
+      "passed": true,
+      "cycles": 51733,
+      "register_writes": 6
+    },
+    {
+      "name": "temporarily-ignored-gate-write-retried",
+      "passed": true,
+      "cycles": 51736,
+      "register_writes": 7
+    },
+    {
+      "name": "permanently-ignored-request-has-bounded-timeout",
+      "passed": true,
+      "cycles": 2645270,
+      "register_writes": 256
+    },
+    {
+      "name": "normal-build-never-touches-present-turbo-registers",
+      "passed": true,
+      "cycles": 208448,
+      "register_writes": 0,
+      "turbo_requests": 0,
+      "firmware_reset_injected": false
+    },
+    {
+      "name": "turbo-build-on-standard-C64-never-writes-registers",
+      "passed": true,
+      "cycles": 212722,
+      "register_writes": 0,
+      "turbo_requests": 2,
+      "firmware_reset_injected": false
+    },
+    {
+      "name": "turbo-loader-reasserts-request-after-decompression",
+      "passed": true,
+      "cycles": 212790,
+      "register_writes": 2,
+      "turbo_requests": 2,
+      "firmware_reset_injected": false
+    },
+    {
+      "name": "post-decompression-request-recovers-late-firmware-reset",
+      "passed": true,
+      "cycles": 212816,
+      "register_writes": 4,
+      "turbo_requests": 2,
+      "firmware_reset_injected": true
+    },
+    {
+      "name": "candidate-ignored-speed-write-retried",
+      "passed": true,
+      "cycles": 51733,
+      "register_writes": 6
+    },
+    {
+      "name": "candidate-normal-build-has-no-register-writes",
+      "passed": true,
+      "cycles": 20264462,
+      "register_writes": 0,
+      "turbo_requests": 0,
+      "firmware_reset_injected": false
+    },
+    {
+      "name": "candidate-standard-C64-has-no-register-writes",
+      "passed": true,
+      "cycles": 20268736,
+      "register_writes": 0,
+      "turbo_requests": 2,
+      "firmware_reset_injected": false
+    },
+    {
+      "name": "candidate-late-firmware-reset-recovered-after-full-decode",
+      "passed": true,
+      "cycles": 20268830,
+      "register_writes": 4,
+      "turbo_requests": 2,
+      "firmware_reset_injected": true
+    }
+  ],
+  "fixtures": {
+    "normal": "4b059c0c94a77c093e9a6a8d458c80a7196dd00dce72ca848bafbeb31cb501f2",
+    "turbo": "90d50d527e2bda41aa5646529642357e51c0adf0adae2f01259d3a85e966e8ce",
+    "candidate-normal": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+    "candidate-turbo": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648"
+  },
+  "limitations": "Register timing is modeled; physical Ultimate acceleration is not emulated."
+}

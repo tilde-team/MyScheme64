@@ -13,17 +13,6 @@ loader_start:
     cld
     lda #$35
     sta $01
-.if ULTIMATE_TURBO_INDEX >= 0
-    ; Explicit opt-in build option. Unimplemented VIC registers read $FF.
-    lda $d031
-    cmp #$ff
-    beq loader_turbo_done
-    and #$70
-    bne loader_turbo_done
-    lda #ULTIMATE_TURBO_INDEX
-    sta $d031
-loader_turbo_done:
-.endif
     lda #<packed_native
     sta $df02
     lda #>packed_native
@@ -50,7 +39,7 @@ loader_turbo_done:
     sta $fc
     lda #0
     sta $fd
-    lda #$ce
+    lda #>native_decoder
     sta $fe
     lda #<(relocated_stub_end-relocated_stub)
     sta loader_copy_left
@@ -89,8 +78,11 @@ loader_stage:
     rts
 loader_copy_left: .word 0
 relocated_stub = *
-.logical $ce00
+.logical $cc00
 native_decoder:
+.if ULTIMATE_TURBO_INDEX >= 0
+    jsr loader_turbo_request
+.endif
     lda #<NATIVE_LOAD
     sta $fb
     lda #>NATIVE_LOAD
@@ -148,6 +140,11 @@ nd_next:
     lda nd_remaining
     ora nd_remaining+1
     bne nd_token
+.if ULTIMATE_TURBO_INDEX >= 0
+    ; Firmware can reapply its menu speed after an early reset-time request.
+    ; Reassert the explicit opt-in after decompression, before Scheme startup.
+    jsr loader_turbo_request
+.endif
     jmp NATIVE_START
 nd_output:
     ldy #0
@@ -200,6 +197,60 @@ nd_count: .byte 0
 nd_remaining: .word 0
 nd_distance: .word 0
 nd_byte: .byte 0
+.if ULTIMATE_TURBO_INDEX >= 0
+; An exposed Ultimate register has only the speed and badline bits set.
+; Never write unimplemented registers on a normal C64 or VICE. Retry ignored
+; reset-time requests for a bounded ~2.7 million CPU cycles at most; successful
+; readback returns immediately. X/Y and flags are scratch during loading.
+loader_turbo_request:
+    lda #0
+    sta loader_turbo_verified
+    sta loader_turbo_tries
+loader_turbo_retry:
+    lda $d031
+    cmp #$ff
+    beq loader_turbo_failed
+    and #$70
+    bne loader_turbo_failed
+    ; In TurboEnable Bit mode, the optional $D030 gate must also be on.
+    ; Other configurations return $FF; do not write it in those modes.
+    lda $d030
+    cmp #$ff
+    beq loader_turbo_select
+    lda #1
+    sta $d030
+    lda $d030
+    and #1
+    beq loader_turbo_wait
+loader_turbo_select:
+    lda #ULTIMATE_TURBO_INDEX
+    sta $d031
+    lda $d031
+    and #15
+    cmp #ULTIMATE_TURBO_INDEX
+    beq loader_turbo_ok
+loader_turbo_wait:
+    ldx #8
+loader_turbo_delay_outer:
+    ldy #0
+loader_turbo_delay_inner:
+    dey
+    bne loader_turbo_delay_inner
+    dex
+    bne loader_turbo_delay_outer
+    dec loader_turbo_tries
+    bne loader_turbo_retry
+loader_turbo_failed:
+    clc
+    rts
+loader_turbo_ok:
+    lda #1
+    sta loader_turbo_verified
+    sec
+    rts
+loader_turbo_verified: .byte 0
+loader_turbo_tries: .byte 0
+.endif
 native_huffman: .block
 huffman_raw = nd_raw_input
 .include "huffman.asm"

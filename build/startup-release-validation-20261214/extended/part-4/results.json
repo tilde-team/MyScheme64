@@ -1,0 +1,309 @@
+{
+  "passed": 37,
+  "total": 37,
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "suite_sha256": {
+    "build\\startup-release-validation-20261214\\extended\\extended-suite.json": "c66590f6778685542514e3850279615fbb56246421d53d892f717619dd7f63bf"
+  },
+  "case_selector": "^(?:float/float\\-reader\\-exponent|float/float\\-reader\\-exact\\-preserved|float/float\\-divide\\-inexact|float/float\\-tower\\-predicates|float/float\\-exact\\-large\\-restriction|float/float\\-truncate|float/float\\-gcd\\-lcm|float/float\\-string\\-number\\-radix|float/float\\-atan2\\-second|float/float\\-log\\-base|float/float\\-finite\\-predicates|float/float\\-roundtrip\\-sin|float/float\\-roundtrip\\-large\\-result|float/float\\-display\\-short|float/float\\-large\\-integer\\-parity|float/float\\-large\\-integer\\-remainder|float/float\\-integer\\-quotient\\-representation\\-limit|graphics/graphics\\-point\\-corners|graphics/graphics\\-line\\-steep|graphics/graphics\\-circle\\-outline|graphics/graphics\\-ellipse\\-offscreen|graphics/graphics\\-text\\-transparent\\-erase|graphics/palette\\-range\\-error|graphics/triangle\\-inclusive\\-cw|graphics/triangle\\-horizontal\\-degenerate|graphics/triangle\\-inexact\\-coordinate\\-error|plotting/plot\\-line\\-clipping|plotting/plot\\-filled\\-curves|plotting/plot\\-box\\-and\\-whiskers|plotting/plot\\-parametric\\-sampling|plotting/plot\\-surface\\-fill|plotting/plot\\-filled\\-polygon\\-fully\\-outside|time/time\\-clock\\-starts\\-unset|time/time\\-macro\\-normal\\-report|time/time\\-macro\\-hygiene|time/time\\-custom\\-library\\-prefix|time/time\\-jiffy\\-rate\\-arity)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 252.578,
+  "tests": [
+    {
+      "name": "float/float-reader-exponent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-exact-preserved",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-divide-inexact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-tower-predicates",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-large-restriction",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-truncate",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-gcd-lcm",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-string-number-radix",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan2-second",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-log-base",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-finite-predicates",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-sin",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-large-result",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-display-short",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(\"1.25\" \"1\" \"42\")",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-parity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-remainder",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-integer-quotient-representation-limit",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-point-corners",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-line-steep",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-circle-outline",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-ellipse-offscreen",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-text-transparent-erase",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/palette-range-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-inclusive-cw",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-horizontal-degenerate",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-inexact-coordinate-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-line-clipping",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plotting/plot-filled-curves",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plotting/plot-box-and-whiskers",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 8
+    },
+    {
+      "name": "plotting/plot-parametric-sampling",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-surface-fill",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plotting/plot-filled-polygon-fully-outside",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "time/time-clock-starts-unset",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-macro-normal-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-macro-hygiene",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-custom-library-prefix",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-jiffy-rate-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

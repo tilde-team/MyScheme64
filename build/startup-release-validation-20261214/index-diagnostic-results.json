@@ -1,0 +1,45 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "suite_sha256": {
+    "build\\startup-release-validation-20261214\\index-diagnostic\\cases.json": "634779459b7029b475a5fc8010495db1d774218681b8173f758cfd5568f34613"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 100.247,
+  "tests": [
+    {
+      "name": "every-root-binding-matches-complete-index",
+      "suite": "cases.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "root-miss-then-define-and-update-through-child",
+      "suite": "cases.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "root-alias-observes-update-and-remains-readonly",
+      "suite": "cases.json",
+      "passed": true,
+      "actual": "(42 #t)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "root-bound-gensym-survives-gc",
+      "suite": "cases.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 9
+    }
+  ]
+}

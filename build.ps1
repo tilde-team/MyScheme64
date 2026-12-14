@@ -41,7 +41,7 @@ try {
             '--json', (Join-Path $OutputDirectory 'authored-results.json')
         )
         foreach ($suite in @(
-            'base-more', 'conformance-audit', 'control', 'core', 'data',
+            'base-more', 'bootstrap-index', 'conformance-audit', 'control', 'core', 'data',
             'derived', 'gc', 'libraries', 'macros', 'numeric-read',
             'ports', 'r7rs-required', 'reader', 'reu',
             'runtime', 'syntax', 'float', 'graphics', 'plotting', 'time'

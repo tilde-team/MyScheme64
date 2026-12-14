@@ -1,0 +1,311 @@
+[
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-reader-decimal",
+      "source": "(= 1.25 (/ 5 4))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-reader-inexact-prefix-order",
+      "source": "(= #x#i10 #i#x10)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-subtract-mixed",
+      "source": "(= (- 8 1.5 2) 4.5)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-division-unary",
+      "source": "(= (/ 4) .25)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-convert-inexact",
+      "source": "(and (inexact? (inexact 1)) (= (inexact 1) 1))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-absolute",
+      "source": "(and (= (abs -.5) .5) (inexact? (abs -.5)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-minmax",
+      "source": "(and (= (min 3 2.5 4) 2.5) (= (max 3 2.5 4) 4) (inexact? (max 3 2.5 4)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-print-reader-roundtrip-simple",
+      "source": "(let ((x 1.25)) (eqv? x (string->number (number->string x))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-cos",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (cos .5) .877582562)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-asin",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (asin .5) .523598776)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-expt-negative",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt 2 -3) .125)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-domain-handler-restores",
+      "source": "(guard (e (else #f)) (guard (e (else #t)) (sqrt -1) #f) (< (abs (- (cos 0) 1)) 1e-6))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-roundtrip-large",
+      "source": "(let ((x 1.234567891e20)) (eqv? x (string->number (number->string x))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-roundtrip-radix-16",
+      "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 16) 16)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-decimal-display-alias",
+      "source": "(let ((s (number->decimal-string (sqrt 2)))) (and (not (char=? (string-ref s 0) #\\#)) (< (abs (- (string->number s) (sqrt 2))) 1e-7)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-exponent-underflow",
+      "source": "(and (inexact? 1e-65535) (= 1e-65535 0))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-large-integer-truncate-values",
+      "source": "(call-with-values (lambda () (truncate/ #i#x-180000002/1 3)) (lambda (q r) (and (= q #i#x-80000000/1) (= r -2) (inexact? q) (inexact? r))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-minmax-type-errors",
+      "source": "(and (guard (e (else #t)) (min 1 'bad) #f) (guard (e (else #t)) (max 'bad 1.0) #f) (guard (e (else #t)) (min) #f) (guard (e (else #t)) (max) #f))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-erase-point",
+      "source": "(graphics-clear! 0) (draw-point! 10 10) (draw-point! 10 10 0) (= 0 (graphics-pixel 10 10))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-rectangle-outline",
+      "source": "(graphics-clear! 0) (draw-rectangle! 2 3 8 9) (and (= 1 (graphics-pixel 2 5)) (= 1 (graphics-pixel 5 3)) (= 1 (graphics-pixel 8 9)) (= 0 (graphics-pixel 5 5)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-ellipse-outline",
+      "source": "(graphics-clear! 0) (draw-ellipse! 20 20 5 2) (and (= 1 (graphics-pixel 15 20)) (= 1 (graphics-pixel 25 20)) (= 1 (graphics-pixel 20 18)) (= 1 (graphics-pixel 20 22)) (= 0 (graphics-pixel 20 20)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-flood-four-connected",
+      "source": "(graphics-clear! 1) (draw-point! 1 1 0) (draw-point! 2 2 0) (flood-fill! 1 1 1) (and (= 1 (graphics-pixel 1 1)) (= 0 (graphics-pixel 2 2)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/turbo-vice-fallback",
+      "source": "(list (turbo-supported?) (turbo-mode) (turbo! 15) (turbo-enable! #t))",
+      "max_steps": 500000000,
+      "expect": "(#f #f #f #f)"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/turbo-index-error",
+      "source": "(turbo! 16)",
+      "max_steps": 500000000,
+      "error": true
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/triangle-shade-one",
+      "source": "(graphics-clear! 1) (graphics-fill-triangle! 2 2 12 2 2 12 1) (and (= 1 (graphics-pixel 3 4)) (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 15 3)))",
+      "expect": "#t",
+      "max_steps": 500000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/triangle-x-range-error",
+      "source": "(graphics-fill-triangle! 0 0 320 0 0 10)",
+      "error": true
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-logarithmic-transform",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-coordinate (make-plot 1 100 1 100 '((viewport . #(10 10 110 110)) (x-log . #t) (y-log . #t))) 10 10) '(60 60))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-post-steps",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-steps! p '((2 2) (8 8))) (plot-render! p) (and (= (graphics-pixel 60 90) 1) (= (graphics-pixel 90 60) 1) (= (graphics-pixel 60 60) 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-bubble-outline",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-bubbles! p '((5 5 10))) (plot-render! p) (and (= (graphics-pixel 70 60) 1) (= (graphics-pixel 60 50) 1) (= (graphics-pixel 60 60) 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-histogram-last-bin-inclusive",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((h (plot-histogram-data '(0 1 2 3 4 5 6 7 8 9 10 -1 11) 2 0 10))) (and (= (caar h) 2.5) (= (cadar h) 5) (= (caadr h) 7.5) (= (cadr (cadr h)) 6)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-contour-interpolation",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-contour! p (plot-grid (lambda (x y) x) 0 10 0 10 2 2) '(5)) (plot-render! p) (and (= (graphics-pixel 60 50) 1) (= (graphics-pixel 59 50) 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-invalid-pie-error",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (plot-pie! (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))) '(0 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-library-registration",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (and (procedure? current-jiffy) (procedure? jiffies-per-second) (procedure? current-second) (procedure? time-call) (procedure? set-current-second!) (procedure? clock-set?))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-reset-calendar-clock",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (set-current-second! 42.0) (let ((now (current-second))) (<= 42.0 now 72.0))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-preserves-zero-values",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values)))) (lambda xs (null? xs))) (timing-report? (get-output-string out)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-continuation-escape-without-report",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (call/cc (lambda (escape) (parameterize ((current-output-port out)) (time (escape 42)))))) (and (= answer 42) (string=? (get-output-string out) \"\"))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-macro-requires-one-expression",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (time 1 2)",
+      "error": true
+    }
+  ]
+]

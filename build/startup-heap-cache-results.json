@@ -1,0 +1,40 @@
+{
+  "program_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
+  "engine": "py65 NMOS6502 / actual assembled cache / modeled 16 MiB REU DMA",
+  "passed": 7,
+  "total": 7,
+  "tests": [
+    {
+      "name": "initialize-all-eight-cache-lines",
+      "passed": true
+    },
+    {
+      "name": "eight-page-working-set-stays-resident",
+      "passed": true,
+      "accesses": 1600,
+      "dma_transfers": 8
+    },
+    {
+      "name": "flush-writes-all-eight-dirty-lines",
+      "passed": true
+    },
+    {
+      "name": "collisions-write-back-and-check-full-tags",
+      "passed": true
+    },
+    {
+      "name": "last-byte-of-sixteen-megabyte-REU",
+      "passed": true
+    },
+    {
+      "name": "static-and-null-addresses-bypass-REU-cache",
+      "passed": true
+    },
+    {
+      "name": "randomized-read-write-eviction-and-register-semantics",
+      "passed": true,
+      "accesses": 6000,
+      "written_bytes": 2254
+    }
+  ]
+}

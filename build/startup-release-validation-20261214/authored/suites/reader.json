@@ -1,0 +1,212 @@
+[
+  {
+    "name": "read-binary",
+    "source": "#b101010",
+    "expect": "42"
+  },
+  {
+    "name": "read-octal",
+    "source": "#o52",
+    "expect": "42"
+  },
+  {
+    "name": "read-decimal",
+    "source": "#d42",
+    "expect": "42"
+  },
+  {
+    "name": "read-hexadecimal",
+    "source": "#x2a",
+    "expect": "42"
+  },
+  {
+    "name": "read-exact-prefix",
+    "source": "#e42",
+    "expect": "42"
+  },
+  {
+    "name": "read-exact-hex-min",
+    "source": "#e#x-8000",
+    "expect": "-32768"
+  },
+  {
+    "name": "read-hex-exact",
+    "source": "#x#e2a",
+    "expect": "42"
+  },
+  {
+    "name": "read-explicit-plus",
+    "source": "+42",
+    "expect": "42"
+  },
+  {
+    "name": "read-long-true",
+    "source": "#true",
+    "expect": "#t"
+  },
+  {
+    "name": "read-long-false",
+    "source": "#false",
+    "expect": "#f"
+  },
+  {
+    "name": "read-boolean-case",
+    "source": "#TRUE",
+    "expect": "#t"
+  },
+  {
+    "name": "read-datum-comment",
+    "source": "#;(ignored (nested)) 42",
+    "expect": "42"
+  },
+  {
+    "name": "read-nested-datum-comment",
+    "source": "#;#;ignored discarded 42",
+    "expect": "42"
+  },
+  {
+    "name": "read-nested-block-comment",
+    "source": "#| outer #| inner |# outer |# 42",
+    "expect": "42"
+  },
+  {
+    "name": "read-escaped-symbol-number",
+    "source": "'|123|",
+    "expect": "|123|"
+  },
+  {
+    "name": "read-escaped-symbol-space",
+    "source": "'|hello world|",
+    "expect": "|hello world|"
+  },
+  {
+    "name": "read-escaped-symbol-empty",
+    "source": "'||",
+    "expect": "||"
+  },
+  {
+    "name": "read-escaped-symbol-bar",
+    "source": "'|a\\|b|",
+    "expect": "|a\\|b|"
+  },
+  {
+    "name": "read-character",
+    "source": "#\\a",
+    "expect": "#\\a"
+  },
+  {
+    "name": "read-character-space",
+    "source": "#\\space",
+    "expect": "#\\space"
+  },
+  {
+    "name": "read-character-newline",
+    "source": "#\\newline",
+    "expect": "#\\newline"
+  },
+  {
+    "name": "read-character-null",
+    "source": "#\\null",
+    "expect": "#\\null"
+  },
+  {
+    "name": "read-character-open-paren",
+    "source": "#\\(",
+    "expect": "#\\("
+  },
+  {
+    "name": "read-character-hex",
+    "source": "#\\x41",
+    "expect": "#\\A"
+  },
+  {
+    "name": "read-string-escapes",
+    "source": "\"a\\\"b\\\\c\\n\\r\\t\"",
+    "expect": "\"a\\\"b\\\\c\\n\\r\\t\""
+  },
+  {
+    "name": "read-string-nul",
+    "source": "\"a\\x00;b\"",
+    "expect": "\"a\\x00;b\""
+  },
+  {
+    "name": "read-string-control",
+    "source": "\"\\a\\b\"",
+    "expect": "\"\\x07;\\x08;\""
+  },
+  {
+    "name": "read-empty-string",
+    "source": "\"\"",
+    "expect": "\"\""
+  },
+  {
+    "name": "read-nested-dotted",
+    "source": "'((1 . 2) . 3)",
+    "expect": "((1 . 2) . 3)"
+  },
+  {
+    "name": "print-cyclic-cdr",
+    "source": "(define p (cons 1 '())) (set-cdr! p p) p",
+    "expect": "#0=(1 . #0#)"
+  },
+  {
+    "name": "print-cyclic-car",
+    "source": "(define p (cons 1 '())) (set-car! p p) p",
+    "expect": "#0=(#0#)"
+  },
+  {
+    "name": "error-dotted-no-head",
+    "source": "'(. a)",
+    "error": true
+  },
+  {
+    "name": "error-dotted-no-tail",
+    "source": "'(a .)",
+    "error": true
+  },
+  {
+    "name": "error-dotted-extra-tail",
+    "source": "'(a . b c)",
+    "error": true
+  },
+  {
+    "name": "error-unclosed-string",
+    "source": "\"unclosed",
+    "error": true
+  },
+  {
+    "name": "error-unclosed-escaped-symbol",
+    "source": "'|unclosed",
+    "error": true
+  },
+  {
+    "name": "error-unclosed-block-comment",
+    "source": "#| unclosed",
+    "error": true
+  },
+  {
+    "name": "error-datum-comment-eof",
+    "source": "#;",
+    "error": true
+  },
+  {
+    "name": "error-binary-invalid",
+    "source": "#b102",
+    "error": true
+  },
+  {
+    "name": "error-hex-positive-overflow",
+    "source": "#x8000",
+    "error": true
+  },
+  {
+    "name": "error-negative-overflow",
+    "source": "-32769",
+    "error": true
+  },
+  {
+    "name": "error-nested-datum-comment-depth",
+    "source": "#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 ",
+    "error": true
+  }
+]

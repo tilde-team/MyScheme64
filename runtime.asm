@@ -13,6 +13,9 @@ rt_read = $80
 rt_index = $82
 
 runtime_init:
+    ; Start with no cached page: this routine builds the entire REU heap by
+    ; DMA, rather than performing eight virtual writes for every free cell.
+    jsr heap_init
     lda #0
     ldx #0
 rt_hash_clear:
@@ -20,47 +23,82 @@ rt_hash_clear:
     sta INTERN_BUCKETS+$100,x
     inx
     bne rt_hash_clear
-    lda #<HEAP_BASE
-    sta free_head
-    sta rt_work
-    lda #>HEAP_BASE
-    sta free_head+1
-    sta rt_work+1
     lda #<nil_value
     sta intern_head
     lda #>nil_value
     sta intern_head+1
-rt_init_loop:
-    ldy #0
+
+    ; All cells have zero tag/data and a little-endian next handle at +2.
+    ; Handles advance by two; 32 eight-byte cells therefore fill each page.
+    ; C900 is startup scratch, reused later by the bootstrap stream reader.
     lda #0
-rt_init_zero:
-    #hsta rt_work
+    tay
+rt_init_zero_page:
+    sta $c900,y
     iny
-    cpy #8
-    bne rt_init_zero
+    bne rt_init_zero_page
+    sta rt_work
+    sta rt_candidate+1
+    sta $df02
+    sta $df04
+    sta $df07
+    sta $df09
+    sta $df0a
+    lda #$c9
+    sta $df03
+    lda #1
+    sta $df08
+    lda #$fc
+    sta rt_work+1
+    lda #HEAP_STEP
+    sta rt_candidate
+
+rt_init_page:
+    ldy #2
+rt_init_page_link:
+    lda rt_candidate
+    sta $c900,y
+    iny
+    lda rt_candidate+1
+    sta $c900,y
     clc
-    lda rt_work
+    lda rt_candidate
     adc #HEAP_STEP
     sta rt_candidate
-    lda rt_work+1
+    lda rt_candidate+1
     adc #0
     sta rt_candidate+1
-rt_init_link:
-    ldy #2
-    lda rt_candidate
-    #hsta rt_work
-    iny
-    lda rt_candidate+1
-    #hsta rt_work
-    lda rt_candidate
-    ora rt_candidate+1
-    beq rt_init_done
-    lda rt_candidate
-    sta rt_work
-    lda rt_candidate+1
-    sta rt_work+1
-    jmp rt_init_loop
-rt_init_done:
+    tya
+    clc
+    adc #7
+    tay
+    bcc rt_init_page_link
+
+    ; Handle zero is never a virtual cell. Keep its reserved eight bytes
+    ; zero, while the free list begins at handle two in the next cell.
+    lda rt_work+1
+    cmp #$fc
+    bne rt_init_copy_page
+    lda rt_work
+    bne rt_init_copy_page
+    sta $c902
+    sta $c903
+rt_init_copy_page:
+    lda rt_work
+    sta $df05
+    lda rt_work+1
+    sta $df06
+    ; AUTOLOAD restores the page buffer address and length after each DMA.
+    lda #$b0
+    sta $df01
+    inc rt_work
+    bne rt_init_page
+    inc rt_work+1
+    bne rt_init_page
+    lda #<HEAP_BASE
+    sta free_head
+    lda #>HEAP_BASE
+    sta free_head+1
     rts
 
 ; A=tag. Return fresh, zeroed cell in val. Preserve p, q, num, text_ptr.

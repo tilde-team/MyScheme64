@@ -1,24 +1,25 @@
 {
-  "program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
-  "turbo_program_sha256": "ac25fb5813ec9012a757e177de269252467383903b592fa9ee7f8990a9b99c74",
-  "disk_sha256": "3b3307a3b16835dbc9fe0e564d291fc9fea091231ba5a49e7dd95fe7883563a0",
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "turbo_program_sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648",
+  "disk_sha256": "9eb2d667d68d605d76a44d257734e6a4b564e08944e5101dedc73b388ce05f45",
   "engine": "VICE c1541 / D64 creation and byte-exact extraction",
+  "first_program": "myscheme-turbo",
   "passed": 5,
   "total": 5,
   "tests": [
     {
-      "name": "myscheme",
-      "type": "PRG",
-      "passed": true,
-      "bytes": 50021,
-      "sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab"
-    },
-    {
       "name": "myscheme-turbo",
       "type": "PRG",
       "passed": true,
-      "bytes": 50037,
-      "sha256": "ac25fb5813ec9012a757e177de269252467383903b592fa9ee7f8990a9b99c74"
+      "bytes": 50416,
+      "sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648"
+    },
+    {
+      "name": "myscheme",
+      "type": "PRG",
+      "passed": true,
+      "bytes": 50332,
+      "sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979"
     },
     {
       "name": "plot-gallery.scm",

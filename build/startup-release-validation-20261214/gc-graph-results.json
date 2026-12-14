@@ -1,0 +1,38 @@
+{
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "engine": "py65 NMOS 6502 / assembled collector / modeled 16 MiB REU DMA",
+  "passed": 3,
+  "total": 3,
+  "tests": [
+    {
+      "name": "deep-chain",
+      "passed": true,
+      "reachable_cells": 4096,
+      "marked_cells": 4096,
+      "free_cells": 28671,
+      "instructions": 9088678,
+      "repeat_instructions": 9088705,
+      "seconds": 16.816
+    },
+    {
+      "name": "branching-frontier",
+      "passed": true,
+      "reachable_cells": 3072,
+      "marked_cells": 3072,
+      "free_cells": 29695,
+      "instructions": 8541727,
+      "repeat_instructions": 8541754,
+      "seconds": 13.07
+    },
+    {
+      "name": "cyclic-shared-graph",
+      "passed": true,
+      "reachable_cells": 2,
+      "marked_cells": 2,
+      "free_cells": 32765,
+      "instructions": 7617713,
+      "repeat_instructions": 7617740,
+      "seconds": 12.074
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+[
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-reader-inexact-prefix",
+      "source": "(and (inexact? #i12) (= #i12 12))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-reader-hex-ratio",
+      "source": "(= #x1/2 .5)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-divide-exact",
+      "source": "(and (exact? (/ 6 3)) (= (/ 6 3) 2))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-type-predicates",
+      "source": "(and (not (number? #t)) (not (inexact? 3)) (exact? 3) (inexact? 3.0) (not (exact? 3.0)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-exact-overflow-preserved",
+      "source": "(guard (e (else #t)) (+ 32767 1) #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-round-ties-even",
+      "source": "(and (= (round 1.5) 2) (= (round 2.5) 2) (= (round -1.5) -2) (= (round -2.5) -2))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-fraction-parts",
+      "source": "(and (= (numerator 1.25) 5) (= (denominator 1.25) 4) (inexact? (numerator .5)) (= (denominator 0.0) 1))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-sqrt",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (sqrt 2) 1.41421356)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-atan2-third",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan -1 -1) -2.35619449)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-exp",
+      "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (exp 1) 2.71828183)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-inexact-library",
+      "source": "(import (scheme inexact)) (and (procedure? sin) (procedure? asin) (procedure? finite?))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-roundtrip-exp",
+      "source": "(let ((x (exp 1))) (eqv? x (string->number (number->string x))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-roundtrip-radix-2",
+      "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 2) 2)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-expt-zero-negative-domain",
+      "source": "(guard (e (else #t)) (expt 0 -1) #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-decimal-mantissa-cancellation",
+      "source": "(= 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-100 1.0)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-large-integer-modulo-signs",
+      "source": "(let ((n #i#x180000002/1)) (and (= (modulo n 3) 2) (= (modulo (- n) 3) 1) (= (modulo n -3) -1) (= (modulo (- n) -3) -2)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "float/float-minmax-exact-boundaries",
+      "source": "(and (= (min 32767 -32768 0) -32768) (= (max -32768 32767 0) 32767) (exact-integer? (min 32767 -32768)) (exact-integer? (max -32768 32767)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-open-preserves",
+      "source": "(graphics-clear! 0) (draw-point! 10 10) (graphics-open) (graphics-open) (= 1 (graphics-pixel 10 10))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-line-negative-clip",
+      "source": "(graphics-clear! 0) (draw-line! -2 -2 2 2) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 2 2)) (= 0 (graphics-pixel 1 0)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-circle-fill",
+      "source": "(graphics-clear! 0) (fill-circle! 10 10 3) (and (= 1 (graphics-pixel 10 10)) (= 1 (graphics-pixel 7 10)) (= 0 (graphics-pixel 6 10)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-flood-enclosed",
+      "source": "(graphics-clear! 0) (draw-rectangle! 2 2 8 8) (flood-fill! 3 3) (and (= 1 (graphics-pixel 3 3)) (= 1 (graphics-pixel 7 7)) (= 0 (graphics-pixel 1 3)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/graphics-text-newline",
+      "source": "(graphics-clear! 0) (graphics-text! 0 0 \"|\\n|\") (and (= 1 (graphics-pixel 3 0)) (= 1 (graphics-pixel 3 8)) (= 0 (graphics-pixel 11 0)))",
+      "max_steps": 500000000,
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/circle-radius-error",
+      "source": "(draw-circle! 1 1 -1)",
+      "max_steps": 500000000,
+      "error": true
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/triangle-short-alias",
+      "source": "(graphics-clear! 0) (fill-triangle! 2 2 8 2 2 8) (= 1 (graphics-pixel 4 4))",
+      "expect": "#t",
+      "max_steps": 500000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "graphics/triangle-collinear-degenerate",
+      "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 5 5 8 8) (= 0 (graphics-pixel 5 5))",
+      "expect": "#t",
+      "max_steps": 500000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-object-and-scene-order",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((1 2))) (plot-lines! p '((3 4) (5 6))) (and (plot? p) (= (length (plot-series p)) 2) (eq? (vector-ref (car (plot-series p)) 0) 'points)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-line-gaps",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines! p '((0 0) #f (10 10))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-error-bars",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-error-bars! p '((5 5 2))) (plot-render! p) (and (= (graphics-pixel 60 40) 1) (= (graphics-pixel 60 80) 1) (= (graphics-pixel 60 30) 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-pie-wedges",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-pie! p '(1 1)) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 60 16) 1) (= (graphics-pixel 15 15) 0)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-polar-sampling",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-polar! p (lambda (t) 1) 0 1.570796327 3) (let ((last (caddr (vector-ref (car (plot-series p)) 1)))) (and (< (abs (car last)) 0.001) (< (abs (- (cadr last) 1)) 0.001))))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-multiplot-preserves-panels-and-options",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110))))) (old (plot-options p))) (plot-multiplot! (list p p) 1 2) (and (eq? old (plot-options p)) (= (graphics-pixel 28 12) 1) (= (graphics-pixel 188 12) 1)))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "plotting/plot-parametric-exception-gap",
+      "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 2 0 2))) (plot-parametric! p (lambda (t) t) (lambda (t) (if (= t 1) (error \"gap\") t)) 0 2 3) (let ((data (vector-ref (car (plot-series p)) 1))) (and (= (length data) 3) (not (cadr data)) (= (cadr (caddr data)) 2))))",
+      "expect": "#t",
+      "max_steps": 1000000000
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-current-second-unset-restriction",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (current-second) #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-call-normal-report",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time-call (lambda () 42)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-body-lexical-environment",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (let ((answer 42)) (= (parameterize ((current-output-port out)) (time answer)) 42))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-standard-library-excludes-macro",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (environment '(only (scheme time) time)) #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "extended-suite.json",
+    {
+      "name": "time/time-current-second-arity",
+      "source": "(import (scheme base) (scheme time) (myscheme time)) (current-second 1)",
+      "error": true
+    }
+  ]
+]

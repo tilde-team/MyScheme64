@@ -1,0 +1,309 @@
+{
+  "passed": 37,
+  "total": 37,
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "suite_sha256": {
+    "build\\startup-release-validation-20261214\\extended\\extended-suite.json": "c66590f6778685542514e3850279615fbb56246421d53d892f717619dd7f63bf"
+  },
+  "case_selector": "^(?:float/float\\-reader\\-negative|float/float\\-reader\\-default\\-ratio|float/float\\-multiply\\-mixed|float/float\\-compare\\-all|float/float\\-exact\\-fraction\\-restriction|float/float\\-floor\\-ceiling|float/float\\-division\\-values|float/float\\-string\\-number|float/float\\-atan|float/float\\-log|float/float\\-rationalize|float/float\\-roundtrip\\-sqrt|float/float\\-roundtrip\\-tiny\\-result|float/float\\-negative\\-zero\\-large\\-exponent|float/float\\-decimal\\-integral\\-precision|float/float\\-large\\-integer\\-quotient|float/float\\-large\\-integer\\-gcd|graphics/graphics\\-dimensions|graphics/graphics\\-line\\-horizontal|graphics/graphics\\-rectangle\\-fill\\-clip|graphics/graphics\\-ellipse\\-degenerate|graphics/graphics\\-text\\-ascii\\-bar|graphics/point\\-coordinate\\-type\\-error|graphics/triangle\\-inclusive\\-ccw|graphics/triangle\\-shade\\-three|graphics/triangle\\-shade\\-range\\-error|plotting/plot\\-point\\-marker|plotting/plot\\-filled\\-bars|plotting/plot\\-ohlc|plotting/plot\\-sampling\\-discontinuity|plotting/plot\\-wiremesh\\-both\\-directions|plotting/plot\\-filled\\-polygon\\-viewport\\-clipping|time/time\\-jiffy\\-monotonic|time/time\\-calendar\\-nonnumeric\\-error|time/time\\-call\\-preserves\\-multiple\\-values|time/time\\-continuation\\-reentry\\-reports\\-again|time/time\\-current\\-jiffy\\-arity)$",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 232.035,
+  "tests": [
+    {
+      "name": "float/float-reader-negative",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-default-ratio",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-multiply-mixed",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-compare-all",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-fraction-restriction",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-floor-ceiling",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-division-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-string-number",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-log",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-rationalize",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-sqrt",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-tiny-result",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-negative-zero-large-exponent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-integral-precision",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-quotient",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-gcd",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-dimensions",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(320 200)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-line-horizontal",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-rectangle-fill-clip",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-ellipse-degenerate",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/graphics-text-ascii-bar",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/point-coordinate-type-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-inclusive-ccw",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-shade-three",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "graphics/triangle-shade-range-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 9,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-point-marker",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plotting/plot-filled-bars",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plotting/plot-ohlc",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plotting/plot-sampling-discontinuity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "plotting/plot-wiremesh-both-directions",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "plotting/plot-filled-polygon-viewport-clipping",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "time/time-jiffy-monotonic",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-calendar-nonnumeric-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-call-preserves-multiple-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-continuation-reentry-reports-again",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-current-jiffy-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+[
+  {
+    "name": "audit-core-if-value-shadow",
+    "source": "(let ((if +)) (if 10 20 12))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-core-and-value-shadow",
+    "source": "(let ((and +)) (and 20 22))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-core-begin-value-shadow",
+    "source": "(let ((begin list)) (begin 20 22))",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-cond-shadowed-else",
+    "source": "(let ((else #f)) (cond (else 'wrong) (#t 42)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-cond-shadowed-arrow",
+    "source": "(let ((=> #f)) (cond (#t => 42)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-case-shadowed-arrow",
+    "source": "(let ((=> #f)) (case 2 ((2) => 42)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-guard-shadowed-else",
+    "source": "(let ((else #f)) (guard (e (else 0) (#t 42)) (raise 1)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-guard-shadowed-arrow",
+    "source": "(let ((=> #f)) (guard (e (#t => 42)) (raise 1)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-cond-test-only-value",
+    "source": "(let ((v (list 42))) (eq? (cond (v)) v))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-renamed-core-keyword",
+    "source": "(import (rename (only (scheme base) if) (if choose))) (let ((if +)) (choose #t 42 0))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-literal-renamed-same-binding",
+    "source": "(import (rename (only (scheme base) if) (if choose))) (define-syntax m (syntax-rules (if) ((_ if) 42) ((_ other) 0))) (m choose)",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-literal-underscore-precedence",
+    "source": "(define-syntax m (syntax-rules (_) ((_ _) 42) ((_ x) 0))) (let ((_ 1)) (m _))",
+    "expect": "0",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-literal-unbound-identity",
+    "source": "(define-syntax m (syntax-rules (marker) ((_ marker) 42) ((_ x) 0))) (list (m marker) (let ((marker 1)) (m marker)))",
+    "expect": "(42 0)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-internal-definition-capture",
+    "source": "(let ((x 0)) (let () (define (get) x) (define x 42) (get)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-internal-definition-sequential",
+    "source": "(let () (define x 20) (define y (+ x 22)) y)",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-library-reexport-live-location",
+    "source": "(define-library (audit origin) (export x put) (import (scheme base)) (begin (define x 1) (define (put v) (set! x v)))) (define-library (audit relay) (export y put) (import (rename (audit origin) (x y)))) (import (prefix (audit origin) a:) (prefix (audit relay) b:)) (a:put 42) (list a:x b:y)",
+    "expect": "(42 42)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-library-two-imports-same-loading",
+    "source": "(define-library (audit once) (export x get) (import (scheme base)) (begin (define x (cons 42 0)) (define (get) x))) (import (only (audit once) x)) (import (only (audit once) get)) (eq? x (get))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-standard-map-after-cons-definition",
+    "source": "(define cons (lambda (a b) 0)) (map (lambda (x) x) '(1 2 3))",
+    "expect": "(1 2 3)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-standard-rationalize-after-plus-definition",
+    "source": "(define + (lambda args 0)) (rationalize 42 2)",
+    "expect": "40",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-standard-gcd-after-remainder-definition",
+    "source": "(define remainder (lambda args 0)) (gcd 84 126)",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-if-true",
+    "source": "(call-with-values (lambda () (if #t (values 20 22) 0)) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-if-false",
+    "source": "(call-with-values (lambda () (if #f 0 (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-begin",
+    "source": "(call-with-values (lambda () (begin 0 (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-let",
+    "source": "(call-with-values (lambda () (let ((x 20)) (values x 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-let-star",
+    "source": "(call-with-values (lambda () (let* ((x 20) (y 22)) (values x y))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-letrec",
+    "source": "(call-with-values (lambda () (letrec ((f (lambda () (values 20 22)))) (f))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-letrec-star",
+    "source": "(call-with-values (lambda () (letrec* ((x 20) (y 22)) (values x y))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-and",
+    "source": "(call-with-values (lambda () (and #t (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-or",
+    "source": "(call-with-values (lambda () (or #f (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-cond",
+    "source": "(call-with-values (lambda () (cond (#t (values 20 22)))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-cond-arrow",
+    "source": "(call-with-values (lambda () (cond (20 => (lambda (x) (values x 22))))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-case",
+    "source": "(call-with-values (lambda () (case 1 ((1) (values 20 22)))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-case-arrow",
+    "source": "(call-with-values (lambda () (case 20 ((20) => (lambda (x) (values x 22))))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-when",
+    "source": "(call-with-values (lambda () (when #t (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-unless",
+    "source": "(call-with-values (lambda () (unless #f (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-guard-normal",
+    "source": "(call-with-values (lambda () (guard (e (else 0)) (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-guard-caught",
+    "source": "(call-with-values (lambda () (guard (e (else (values 20 22))) (raise 0))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-parameterize",
+    "source": "(call-with-values (lambda () (parameterize () (values 20 22))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-lambda",
+    "source": "(call-with-values (lambda () ((lambda () (values 20 22)))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-apply",
+    "source": "(call-with-values (lambda () (apply (lambda () (values 20 22)) '())) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-continuation",
+    "source": "(call-with-values (lambda () (call/cc (lambda (k) (k 20 22)))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-do",
+    "source": "(call-with-values (lambda () (do ((n 0 (+ n 1))) ((= n 1) (values 20 22)))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-let-values",
+    "source": "(call-with-values (lambda () (let-values (((x y) (values 20 22))) (values x y))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-values-tail-let-star-values",
+    "source": "(call-with-values (lambda () (let*-values (((x) 20) ((y) 22)) (values x y))) list)",
+    "expect": "(20 22)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-sequence-discards-any-values",
+    "source": "((lambda () (values) (values 1 2 3) 42))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-do-discards-command-values",
+    "source": "(do ((n 0 (+ n 1))) ((= n 1) 42) (values 1 2))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-handler-restored-after-continuable",
+    "source": "(let ((n 0)) (with-exception-handler (lambda (e) (set! n (+ n 1)) n) (lambda () (+ (raise-continuable 0) (raise-continuable 0)))))",
+    "expect": "3",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-wind-parameter-reentry",
+    "source": "(let ((p (make-parameter 0)) (events '()) (k #f) (phase 0)) (define (add x) (set! events (cons (list x (p)) events))) (parameterize ((p 1)) (dynamic-wind (lambda () (add 'b)) (lambda () (call/cc (lambda (c) (set! k c))) (add 't)) (lambda () (add 'a)))) (if (= phase 0) (begin (set! phase 1) (parameterize ((p 2)) (k 0))) (list (reverse events) (p))))",
+    "expect": "(((b 1) (t 1) (a 1) (b 1) (t 1) (a 1)) 0)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-wind-handler-parameter-context",
+    "source": "(call/cc (lambda (finish) (let ((p (make-parameter 0)) (k #f) (again #f)) (with-exception-handler (lambda (e) (finish (list e (p)))) (lambda () (parameterize ((p 1)) (dynamic-wind (lambda () (if again (raise 42))) (lambda () (call/cc (lambda (c) (set! k c)))) (lambda () #f))))) (set! again #t) (parameterize ((p 2)) (k 0)))))",
+    "expect": "(42 1)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-handler-return-parameter-context",
+    "source": "(let ((p (make-parameter 0))) (call/cc (lambda (finish) (with-exception-handler (lambda (e) (finish (list (error-object? e) (p)))) (lambda () (parameterize ((p 42)) (with-exception-handler (lambda (e) 0) (lambda () (raise 1)))))))))",
+    "expect": "(#t 42)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-guard-reraise-original-parameter-env",
+    "source": "(let ((p (make-parameter 0))) (let ((answer (with-exception-handler (lambda (e) (p)) (lambda () (parameterize ((p 42)) (+ 1 (guard (e ((eq? e 'other) 0)) (raise-continuable 'x)))))))) (list answer (p))))",
+    "expect": "(43 0)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-deep-lists",
+    "source": "(equal? (make-list 80 1) (make-list 80 1))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-long-bytevectors",
+    "source": "(equal? (make-bytevector 80 42) (make-bytevector 80 42))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-long-strings",
+    "source": "(equal? (make-string 200 #\\a) (make-string 200 #\\a))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-cycle-different-lengths",
+    "source": "(define a (cons 1 '())) (set-cdr! a a) (define b (list 1 1)) (set-cdr! (cdr b) b) (equal? a b)",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-cycle-difference",
+    "source": "(define a (cons 1 '())) (set-cdr! a a) (define b (list 1 2)) (set-cdr! (cdr b) b) (equal? a b)",
+    "expect": "#f",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-vector-cycles",
+    "source": "(define a (make-vector 1)) (vector-set! a 0 a) (define b (make-vector 1)) (vector-set! b 0 b) (equal? a b)",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-vector-copy-shallow-alias",
+    "source": "(let ((v (make-vector 1))) (vector-set! v 0 v) (let ((w (vector-copy v))) (list (eq? w v) (eq? (vector-ref w 0) v) (equal? w v))))",
+    "expect": "(#f #t #t)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-equal-sharing-irrelevant",
+    "source": "(let ((x (list 1 2))) (equal? (list x x) (list (list 1 2) (list 1 2))))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-parameterized-input-port",
+    "source": "(parameterize ((current-input-port (open-input-string \"42\"))) (read))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-parameterized-output-port",
+    "source": "(let ((p (open-output-string))) (parameterize ((current-output-port p)) (write-char #\\a) (display \"b\")) (get-output-string p))",
+    "expect": "\"ab\"",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-read-error-category-and-reset",
+    "source": "(let ((caught (guard (e (else (read-error? e))) (read (open-input-string \"(\"))))) (list caught (read (open-input-string \"42\"))))",
+    "expect": "(#t 42)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-read-error-handler-can-read-and-write",
+    "source": "(let ((p (open-output-string))) (let ((answer (guard (e (else (begin (display \"x\" p) (read (open-input-string \"42\"))))) (read (open-input-string \"(\"))))) (list answer (get-output-string p))))",
+    "expect": "(42 \"x\")",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-read-char-nul",
+    "source": "(char->integer (read-char (open-input-string (string #\\null))))",
+    "expect": "0",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-read-string-datum-containing-nul",
+    "source": "(string=? (read (open-input-string (string #\\\" #\\a #\\null #\\b #\\\"))) (string #\\a #\\null #\\b))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-port-peek-nul",
+    "source": "(let ((p (open-input-string (string #\\null)))) (list (char->integer (peek-char p)) (char->integer (peek-char p)) (char->integer (read-char p)) (eof-object? (read-char p))))",
+    "expect": "(0 0 0 #t)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-read-adjacent-datums",
+    "source": "(let ((p (open-input-string \"(1)x\"))) (list (read p) (read p)))",
+    "expect": "((1) x)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-label-scope-per-datum",
+    "source": "(let ((p (open-input-string \"#1=(a) #1#\"))) (read p) (guard (e (else (read-error? e))) (read p)))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-write-shared-cycle-roundtrip",
+    "source": "(let ((x (cons 1 '())) (p (open-output-string))) (set-cdr! x x) (write-shared x p) (let ((r (read (open-input-string (get-output-string p))))) (and (= (car r) 1) (eq? (cdr r) r))))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-write-shared-vector-roundtrip",
+    "source": "(let ((v (make-vector 1)) (p (open-output-string))) (vector-set! v 0 v) (write-shared v p) (let ((r (read (open-input-string (get-output-string p))))) (eq? (vector-ref r 0) r)))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-renamed-cond-else-auxiliary",
+    "source": "(import (rename (only (scheme base) else) (else otherwise))) (cond (otherwise 42))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-renamed-cond-arrow-auxiliary",
+    "source": "(import (rename (only (scheme base) =>) (=> then))) (cond (42 then (lambda (v) v)))",
+    "expect": "42",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-latin1-uppercase",
+    "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(192 198 208 214 216 221 222)))))))))",
+    "expect": "(224 230 240 246 248 253 254)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-sharp-s-expansion",
+    "source": "(symbol->string (read (open-input-string (string-append \"#!fold-case Stra\" (string (integer->char 223)) \"e\"))))",
+    "expect": "\"strasse\"",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-latin1-uncased",
+    "source": "(map char->integer (string->list (symbol->string (read (open-input-string (string-append \"#!fold-case \" (list->string (map integer->char '(215 247 224 255)))))))))",
+    "expect": "(215 247 224 255)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-unsupported-micro-sign",
+    "source": "(guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (string (integer->char 181))))))",
+    "expect": "#t",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-port-reset-and-character-literal",
+    "source": "(let* ((c (string (integer->char 192))) (p (open-input-string (string-append \"#!fold-case \" c \" #!no-fold-case \" c \" #\\\\\" c)))) (list (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (string-ref (symbol->string (read p)) 0)) (char->integer (read p))))",
+    "expect": "(224 192 192)",
+    "max_steps": 300000000
+  },
+  {
+    "name": "audit-fold-case-expansion-token-boundary",
+    "source": "(list (string-length (symbol->string (read (open-input-string (string-append \"#!fold-case \" (make-string 127 (integer->char 223))))))) (guard (e (else (error-object? e))) (read (open-input-string (string-append \"#!fold-case \" (make-string 128 (integer->char 223)))))))",
+    "expect": "(254 #t)",
+    "max_steps": 300000000
+  }
+]

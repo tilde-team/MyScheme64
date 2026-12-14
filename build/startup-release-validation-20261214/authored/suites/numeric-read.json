@@ -1,0 +1,422 @@
+[
+  {
+    "name": "read-ratio-decimal",
+    "source": "6/3",
+    "expect": "2",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-negative-min",
+    "source": "-32768/2",
+    "expect": "-16384",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-hex",
+    "source": "#xFF/3",
+    "expect": "85",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-binary",
+    "source": "#b110/10",
+    "expect": "3",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-octal",
+    "source": "#o60/2",
+    "expect": "24",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-exact-prefix",
+    "source": "#e6/3",
+    "expect": "2",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-unsigned-component",
+    "source": "#xFFFF/FFFF",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-zero",
+    "source": "0/32768",
+    "expect": "0",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-one",
+    "source": "#e1.0",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-leading-dot",
+    "source": "#e.0",
+    "expect": "0",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-leading-dot-value",
+    "source": "#e.10e1",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-trailing-dot",
+    "source": "#e1.",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-exponent-positive",
+    "source": "#e1e3",
+    "expect": "1000",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-exponent-uppercase",
+    "source": "#e1E+3",
+    "expect": "1000",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-boundary",
+    "source": "#e32767.0",
+    "expect": "32767",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-min",
+    "source": "#e-32768.0",
+    "expect": "-32768",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-decimal-fraction-cancel",
+    "source": "#e0.001e3",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-negative-exponent-cancel",
+    "source": "#e100e-2",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-large-mantissa-cancel",
+    "source": "#e327670000000000e-10",
+    "expect": "32767",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-many-trailing-zeroes",
+    "source": "#e1.00000000000000000000000",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-zero-large-exponent",
+    "source": "#e0.0e65535",
+    "expect": "0",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-exponent-signnegativezero",
+    "source": "#e-0.000",
+    "expect": "0",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-radix-order",
+    "source": "#d#e1.0",
+    "expect": "1",
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-nonintegral-inexact",
+    "source": "(let ((v 3/2)) (and (inexact? v) (= v 1.5)))",
+    "max_steps": 100000000,
+    "expect": "#t"
+  },
+  {
+    "name": "read-ratio-zero-divisor",
+    "source": "1/0",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-negative-denominator",
+    "source": "1/-2",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-missing-denominator",
+    "source": "1/",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-many-slashes",
+    "source": "1/2/3",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-ratio-component-overflow",
+    "source": "65536/2",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-fractional-decimal",
+    "source": "#e0.1",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-fractional-exponent",
+    "source": "#e1e-1",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-positive-overflow",
+    "source": "#e32768.0",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-large-exponent-overflow",
+    "source": "#e1e65535",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-negative-exponent-fraction",
+    "source": "#e1e-65535",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-malformed-exponent",
+    "source": "#e1e+",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "read-exact-two-dots",
+    "source": "#e1..0",
+    "error": true,
+    "max_steps": 100000000
+  },
+  {
+    "name": "ordinary-division-name",
+    "source": "(/ 84 2)",
+    "expect": "42",
+    "max_steps": 100000000
+  },
+  {
+    "name": "ordinary-slash-symbol",
+    "source": "'foo/bar",
+    "expect": "foo/bar",
+    "max_steps": 100000000
+  },
+  {
+    "name": "ordinary-plus-slash-symbol",
+    "source": "'+foo/bar",
+    "expect": "+foo/bar",
+    "max_steps": 100000000
+  },
+  {
+    "name": "string-ratio-decimal",
+    "source": "(string->number \"6/3\")",
+    "expect": "2",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-negative-min",
+    "source": "(string->number \"-32768/2\")",
+    "expect": "-16384",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-hex",
+    "source": "(string->number \"#xFF/3\")",
+    "expect": "85",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-binary",
+    "source": "(string->number \"#b110/10\")",
+    "expect": "3",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-octal",
+    "source": "(string->number \"#o60/2\")",
+    "expect": "24",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-exact-prefix",
+    "source": "(string->number \"#e6/3\")",
+    "expect": "2",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-unsigned-component",
+    "source": "(string->number \"#xFFFF/FFFF\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-ratio-zero",
+    "source": "(string->number \"0/32768\")",
+    "expect": "0",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-one",
+    "source": "(string->number \"#e1.0\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-leading-dot",
+    "source": "(string->number \"#e.0\")",
+    "expect": "0",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-leading-dot-value",
+    "source": "(string->number \"#e.10e1\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-trailing-dot",
+    "source": "(string->number \"#e1.\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-exponent-positive",
+    "source": "(string->number \"#e1e3\")",
+    "expect": "1000",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-exponent-uppercase",
+    "source": "(string->number \"#e1E+3\")",
+    "expect": "1000",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-boundary",
+    "source": "(string->number \"#e32767.0\")",
+    "expect": "32767",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-min",
+    "source": "(string->number \"#e-32768.0\")",
+    "expect": "-32768",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-decimal-fraction-cancel",
+    "source": "(string->number \"#e0.001e3\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-negative-exponent-cancel",
+    "source": "(string->number \"#e100e-2\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-large-mantissa-cancel",
+    "source": "(string->number \"#e327670000000000e-10\")",
+    "expect": "32767",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-many-trailing-zeroes",
+    "source": "(string->number \"#e1.00000000000000000000000\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-zero-large-exponent",
+    "source": "(string->number \"#e0.0e65535\")",
+    "expect": "0",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-exponent-signnegativezero",
+    "source": "(string->number \"#e-0.000\")",
+    "expect": "0",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-exact-radix-order",
+    "source": "(string->number \"#d#e1.0\")",
+    "expect": "1",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-inexact-fractional-ratio",
+    "source": "(let ((v (string->number \"3/2\"))) (and (inexact? v) (= v 1.5)))",
+    "expect": "#t",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-zero-divisor",
+    "source": "(string->number \"1/0\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-fractional-decimal",
+    "source": "(string->number \"#e0.1\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-malformed-exponent",
+    "source": "(string->number \"#e1e+\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-overflow",
+    "source": "(string->number \"#e32768.0\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-comment-not-number",
+    "source": "(string->number \"#e1.0;ignored\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-false-space-not-number",
+    "source": "(string->number \"#e1.0 2\")",
+    "expect": "#f",
+    "max_steps": 200000000
+  },
+  {
+    "name": "string-default-radix-ratio",
+    "source": "(string->number \"FF/3\" 16)",
+    "expect": "85",
+    "max_steps": 200000000
+  }
+]

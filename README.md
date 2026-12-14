@@ -22,6 +22,8 @@ The release in `MyScheme` contains `myscheme.prg`, the same program in
 `build/myscheme.prg`, and a D64 disk with that program and examples.
 `myscheme-turbo.prg` is the optional Ultimate startup-turbo variant.
 The timing-enabled release disk is also provided as `myscheme-time.d64`.
+The startup-optimized `myscheme-fast.d64` lists `MYSCHEME-TURBO` first, so
+`LOAD"*",8,1` followed by `RUN` selects that build.
 
 ```powershell
 ./run-vice.ps1
@@ -30,9 +32,22 @@ The timing-enabled release disk is also provided as `myscheme-time.d64`.
 The launcher enables the 16 MiB REU and uses VICE warp for initialization,
 then returns to normal speed at the first prompt. Its default executable is
 `../GTK3VICE-3.10-win64/bin/x64sc.exe`; override with `-Vice`.
-On the Ultimate, enable its REU, load the PRG, and `RUN` (`SYS 2064`).
-Initialization executes substantial Scheme code and is slow at stock 1 MHz;
-turbo is recommended. Reset the machine to exit.
+On the Ultimate, enable the **16 MiB REU** and use **`myscheme-turbo.prg`**
+for fast startup. Enable **C64U Turbo Registers** in Turbo Control first
+(called **U64 Turbo Registers** on older Ultimate boards), then load and
+`RUN` the PRG (`SYS 2064`). The ordinary `myscheme.prg` leaves CPU speed
+unchanged and can take many minutes to initialize at 1 MHz. Setting a
+faster CPU speed manually in the Ultimate menu also speeds the ordinary
+build. Reset the machine to exit.
+
+Startup displays heap/library initialization messages before the prompt.
+The current native build initializes the heap with block DMA and uses an
+eight-page heap cache. An exact index accelerates built-in binding lookups
+and installation. Together these changes reduce measured startup CPU cycles
+by **39.4%** compared with the previous timing release. The turbo loader
+verifies register writes, retries
+ignored requests for a bounded interval, and requests the speed again after
+decompression. See [startup settings and measurements](docs/STARTUP.md).
 
 At `>` enter complete forms and press Return. Unclosed parentheses,
 strings, escaped identifiers, and block comments continue across lines.
@@ -118,7 +133,9 @@ Windows VICE configuration, **Alt+W** toggles warp to speed up calculations.
 
 ## Ultimate turbo option
 
-Enable software control in the Ultimate's Turbo Mode menu first.
+Enable software control in the Ultimate's Turbo Mode menu first. On a
+C64 Ultimate, choose **C64U Turbo Registers**; older boards call the option
+**U64 Turbo Registers**.
 
 ```scheme
 (turbo-supported?)
@@ -161,7 +178,7 @@ python tools/make_disk.py
 The build assembles `myscheme-native.prg`, compresses native code and the
 Scheme bootstrap using LZ/Huffman coding, and assembles the self-contained
 `myscheme.prg`. The loader stages both assets in REU before expanding native
-code. Its PRG stays below the C64 I/O area; resident code stays below C000.
+code. Its PRG stays below the C64 I/O area; resident code stays below B800.
 `myscheme-native.prg` is an intermediate image; run the packed PRG.
 The expanded Scheme source streams from REU and definitions are evaluated
 one at a time during initialization. User submissions retain ordinary
@@ -192,11 +209,13 @@ offset 0..32767. The last public byte is `$EFFFFF`; byte values are 0..255.
 | F00000..F1FFFF | Expanded Scheme bootstrap |
 | F20000..F2FFFF | Framebuffer, palette, presentation backups |
 | F30000..F4FFFF | Flood-fill work storage |
-| F50000..F6FFFF | Packed Scheme/native load assets |
+| F50000..F5FFFF | Packed Scheme load asset |
+| F60000..F6FFFF | Native load asset, then exact bootstrap binding index |
 | F70000..FBFFFF | Equality, collector, binding cache, graph writer |
 | FC0000..FFFFFF | Scheme object heap |
 
-CPU RAM C000..CCFF contains token/input buffers, REU cache, bootstrap cache,
+CPU RAM B800..BFFF holds eight REU heap-cache pages. C000..CCFF contains
+token/input buffers, the bootstrap cache,
 symbol buckets and datum labels; E000..EFFF is the Scheme stack and
 F000..FFFF is the embedding source buffer. Display temporarily saves
 CC00..FFFF in REU, presents bitmap RAM at E000, then restores it before

@@ -1,0 +1,1191 @@
+[
+  {
+    "name": "float/float-reader-decimal",
+    "source": "(= 1.25 (/ 5 4))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-leading-dot",
+    "source": "(= .5 (/ 1 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-negative",
+    "source": "(= -0.125 (/ -1 8))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-exponent",
+    "source": "(= 1.25e2 125.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-prefix",
+    "source": "(and (inexact? #i12) (= #i12 12))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-hex",
+    "source": "(and (inexact? #i#x10000) (= #i#x10000 65536.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-prefix-order",
+    "source": "(= #x#i10 #i#x10)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-ratio",
+    "source": "(and (inexact? #i6/3) (= #i6/3 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-default-ratio",
+    "source": "(and (inexact? 1/2) (= 1/2 .5))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-exact-preserved",
+    "source": "(and (exact? #e1.0) (= #e1.0 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-hex-ratio",
+    "source": "(= #x1/2 .5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-add-mixed",
+    "source": "(= (+ 1 .25 2) 3.25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-subtract-mixed",
+    "source": "(= (- 8 1.5 2) 4.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-subtract-unary",
+    "source": "(= (- .5) -.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-multiply-mixed",
+    "source": "(= (* 3 .5 2) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-divide-inexact",
+    "source": "(and (inexact? (/ 1 4)) (= (/ 1 4) .25))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-divide-exact",
+    "source": "(and (exact? (/ 6 3)) (= (/ 6 3) 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-many",
+    "source": "(= (/ 1 2 2) .25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-unary",
+    "source": "(= (/ 4) .25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-compare-negative",
+    "source": "(< -2.5 -2 -1.5 0 0.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-compare-all",
+    "source": "(and (> 3.0 2 1.5) (<= -1.0 -1 0.5) (>= 2.0 2 1.0) (= 1 1.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-tower-predicates",
+    "source": "(and (number? .5) (complex? .5) (real? .5) (rational? .5) (not (integer? .5)) (integer? 3.0) (not (exact-integer? 3.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-type-predicates",
+    "source": "(and (not (number? #t)) (not (inexact? 3)) (exact? 3) (inexact? 3.0) (not (exact? 3.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integral",
+    "source": "(and (integer? 1e20) (not (integer? 1e-20)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-convert-inexact",
+    "source": "(and (inexact? (inexact 1)) (= (inexact 1) 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-convert-exact",
+    "source": "(and (exact? (exact 2.0)) (= (exact 2.0) 2) (= (exact -32768.0) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-fraction-restriction",
+    "source": "(guard (e (else #t)) (exact .5) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-large-restriction",
+    "source": "(guard (e (else #t)) (exact 32768.0) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-overflow-preserved",
+    "source": "(guard (e (else #t)) (+ 32767 1) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-cancellation-preserved",
+    "source": "(and (exact? (+ 32767 1 -1)) (= (+ 32767 1 -1) 32767))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-absolute",
+    "source": "(and (= (abs -.5) .5) (inexact? (abs -.5)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sign-tests",
+    "source": "(and (zero? 0.0) (negative? -.5) (positive? .5))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-floor-ceiling",
+    "source": "(and (= (floor -1.25) -2) (= (ceiling -1.25) -1) (inexact? (floor 1.25)) (= (ceiling -32768) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-truncate",
+    "source": "(and (= (truncate -1.75) -1) (= (truncate 1.75) 1) (= (truncate -32768) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-round-ties-even",
+    "source": "(and (= (round 1.5) 2) (= (round 2.5) 2) (= (round -1.5) -2) (= (round -2.5) -2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-parity",
+    "source": "(and (odd? 3.0) (odd? -3.0) (even? 4.0) (even? 1e20))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax",
+    "source": "(and (= (min 3 2.5 4) 2.5) (= (max 3 2.5 4) 4) (inexact? (max 3 2.5 4)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-quotient-remainder",
+    "source": "(and (= (quotient -7.0 3) -2) (= (remainder -7.0 3) -1) (= (modulo -7.0 3) 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-values",
+    "source": "(call-with-values (lambda () (floor/ -7.0 3)) (lambda (q r) (and (= q -3) (= r 2) (inexact? q))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-gcd-lcm",
+    "source": "(and (= (gcd 6.0 9) 3) (inexact? (gcd 6.0 9)) (= (lcm 6.0 9) 18) (inexact? (lcm 6.0 0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-fraction-parts",
+    "source": "(and (= (numerator 1.25) 5) (= (denominator 1.25) 4) (inexact? (numerator .5)) (= (denominator 0.0) 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-eqv-exactness",
+    "source": "(and (eqv? 1.25 1.25) (equal? (list 1.25) (list 1.25)) (not (eqv? 1 1.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-print-reader-roundtrip-simple",
+    "source": "(let ((x 1.25)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-format-preserves-inexact",
+    "source": "(and (inexact? (string->number (number->string 1.0))) (inexact? (string->number (number->string 0.0))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-string-number",
+    "source": "(and (= (string->number \"1.25\") 1.25) (= (string->number \"#i#x10\") 16.0) (= (string->number \"1/2\") .5) (not (string->number \" 1.0\")) (not (string->number \"1.0;comment\")))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-string-number-radix",
+    "source": "(= (string->number \"#i10\" 16) 16.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sqrt",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (sqrt 2) 1.41421356)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sin",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (sin .5) .479425539)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-cos",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (cos .5) .877582562)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-tan",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (tan .5) .54630249)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan 1) .785398163)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-second",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan 1 -1) 2.35619449)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-third",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan -1 -1) -2.35619449)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-fourth",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan -1 1) -.785398163)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-asin",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (asin .5) .523598776)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-acos",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (acos .5) 1.04719755)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-log",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (log 2) .693147181)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-log-base",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (log 8 2) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exp",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (exp 1) 2.71828183)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-fractional",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt 9 .5) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt 2 -3) .125)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative-base",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt -2 -3) -.125)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-rationalize",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (rationalize .3 .1) (/ 1.0 3))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-finite-predicates",
+    "source": "(and (finite? 1e20) (not (infinite? 1e20)) (not (nan? 1.25)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-inexact-library",
+    "source": "(import (scheme inexact)) (and (procedure? sin) (procedure? asin) (procedure? finite?))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-zero-divisor-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (/ 1.0 0) #f) (= (+ .5 .25) .75))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-domain-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (sqrt -1) #f) (< (abs (- (cos 0) 1)) 1e-6))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-overflow-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (exp 1000) #f) (= (+ 1 2) 3))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-sqrt",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-sin",
+    "source": "(let ((x (sin 1))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-exp",
+    "source": "(let ((x (exp 1))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-literal",
+    "source": "(let ((x 1.234567891)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-large",
+    "source": "(let ((x 1.234567891e20)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-small",
+    "source": "(let ((x 1.234567891e-20)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-tiny-result",
+    "source": "(let ((x (/ 1.0 1e38))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-large-result",
+    "source": "(let ((x (* 1.23456789e20 3.0))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-2",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 2) 2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-8",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 8) 8)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-16",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 16) 16)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-zero-large-exponent",
+    "source": "(and (inexact? 0e65535) (= 0e65535 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-negative-zero-large-exponent",
+    "source": "(= -0.000e65535 0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-display-short",
+    "source": "(list (%float-display-string 1.25) (%float-display-string 1.0) (%float-display-string 42))",
+    "expect": "(\"1.25\" \"1\" \"42\")"
+  },
+  {
+    "name": "float/float-expt-zero-negative-domain",
+    "source": "(guard (e (else #t)) (expt 0 -1) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative-fraction-domain",
+    "source": "(guard (e (else #t)) (expt -1 .5) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-display-alias",
+    "source": "(let ((s (number->decimal-string (sqrt 2)))) (and (not (char=? (string-ref s 0) #\\#)) (< (abs (- (string->number s) (sqrt 2))) 1e-7)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-numeric-library",
+    "source": "(import (myscheme numeric)) (and (procedure? number->decimal-string) (procedure? sin) (inexact? (inexact 1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-integral-precision",
+    "source": "(= 4294967295.0 #i#xffffffff)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-parity",
+    "source": "(and (odd? 4294967295.0) (even? 4294967296.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-mantissa-cancellation",
+    "source": "(= 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-100 1.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-fraction-cancellation",
+    "source": "(= 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-101 .1)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exponent-underflow",
+    "source": "(and (inexact? 1e-65535) (= 1e-65535 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-legacy-rom-integer",
+    "source": "(let ((x #i12345678906785792/1)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-quotient",
+    "source": "(= (quotient #i#x180000002/1 3) #i#x80000000/1)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-remainder",
+    "source": "(= (remainder #i#x180000002/1 3) 2)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-modulo-signs",
+    "source": "(let ((n #i#x180000002/1)) (and (= (modulo n 3) 2) (= (modulo (- n) 3) 1) (= (modulo n -3) -1) (= (modulo (- n) -3) -2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-floor-quotient",
+    "source": "(let ((n #i#x180000002/1)) (and (= (floor-quotient (- n) 3) #i#x-80000001/1) (= (floor-quotient n -3) #i#x-80000001/1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-truncate-values",
+    "source": "(call-with-values (lambda () (truncate/ #i#x-180000002/1 3)) (lambda (q r) (and (= q #i#x-80000000/1) (= r -2) (inexact? q) (inexact? r))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-floor-values",
+    "source": "(call-with-values (lambda () (floor/ #i#x-180000002/1 3)) (lambda (q r) (and (= q #i#x-80000001/1) (= r 1))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-gcd",
+    "source": "(let ((g (gcd #i#x180000002/1 3))) (and (= g 1) (inexact? g)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-integer-quotient-representation-limit",
+    "source": "(guard (e (else #t)) (quotient #i#x3fffffffc00/1 7) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-exact-boundaries",
+    "source": "(and (= (min 32767 -32768 0) -32768) (= (max -32768 32767 0) 32767) (exact-integer? (min 32767 -32768)) (exact-integer? (max -32768 32767)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-mixed-ties",
+    "source": "(and (= (min 2 2.0) 2) (= (min 2.0 2) 2) (= (max 2 2.0) 2) (= (max 2.0 2) 2) (inexact? (min 2 2.0)) (inexact? (min 2.0 2)) (inexact? (max 2 2.0)) (inexact? (max 2.0 2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-type-errors",
+    "source": "(and (guard (e (else #t)) (min 1 'bad) #f) (guard (e (else #t)) (max 'bad 1.0) #f) (guard (e (else #t)) (min) #f) (guard (e (else #t)) (max) #f))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sign-boundaries-and-type-errors",
+    "source": "(and (positive? 32767) (negative? -32768) (not (positive? 0.0)) (not (negative? 0.0)) (guard (e (else #t)) (zero? 'bad) #f) (guard (e (else #t)) (positive? \"bad\") #f) (guard (e (else #t)) (negative? #f) #f))",
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-dimensions",
+    "source": "(list (graphics-width) (graphics-height))",
+    "max_steps": 500000000,
+    "expect": "(320 200)"
+  },
+  {
+    "name": "graphics/graphics-point-corners",
+    "source": "(graphics-clear! 0) (draw-point! 0 0) (draw-point! 319 199) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 319 199)) (= 0 (graphics-pixel 1 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-open-preserves",
+    "source": "(graphics-clear! 0) (draw-point! 10 10) (graphics-open) (graphics-open) (= 1 (graphics-pixel 10 10))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-point-clipping",
+    "source": "(graphics-clear! 0) (draw-point! -1 0) (draw-point! 320 0) (draw-point! 0 -1) (draw-point! 0 200) (and (= 0 (graphics-pixel 0 0)) (= 0 (graphics-pixel -1 0)) (= 0 (graphics-pixel 320 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-erase-point",
+    "source": "(graphics-clear! 0) (draw-point! 10 10) (draw-point! 10 10 0) (= 0 (graphics-pixel 10 10))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-clear-set",
+    "source": "(graphics-clear! 1) (list (graphics-pixel 0 0) (graphics-pixel 319 199))",
+    "max_steps": 500000000,
+    "expect": "(1 1)"
+  },
+  {
+    "name": "graphics/graphics-line-horizontal",
+    "source": "(graphics-clear! 0) (draw-line! 2 4 8 4) (and (= 1 (graphics-pixel 2 4)) (= 1 (graphics-pixel 5 4)) (= 1 (graphics-pixel 8 4)) (= 0 (graphics-pixel 9 4)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-line-steep",
+    "source": "(graphics-clear! 0) (draw-line! 0 0 2 5) (and (= 1 (graphics-pixel 0 1)) (= 1 (graphics-pixel 1 3)) (= 1 (graphics-pixel 2 5)) (= 0 (graphics-pixel 1 1)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-line-negative-clip",
+    "source": "(graphics-clear! 0) (draw-line! -2 -2 2 2) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 2 2)) (= 0 (graphics-pixel 1 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-line-exact16-extremes",
+    "source": "(graphics-clear! 0) (draw-line! -32768 100 32767 100) (and (= 1 (graphics-pixel 0 100)) (= 1 (graphics-pixel 319 100)) (= 0 (graphics-pixel 0 99)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-rectangle-outline",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 3 8 9) (and (= 1 (graphics-pixel 2 5)) (= 1 (graphics-pixel 5 3)) (= 1 (graphics-pixel 8 9)) (= 0 (graphics-pixel 5 5)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-rectangle-fill-reversed",
+    "source": "(graphics-clear! 0) (fill-rectangle! 4 5 2 3) (and (= 1 (graphics-pixel 2 3)) (= 1 (graphics-pixel 3 4)) (= 1 (graphics-pixel 4 5)) (= 0 (graphics-pixel 5 5)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-rectangle-fill-clip",
+    "source": "(graphics-clear! 0) (fill-rectangle! -20 -20 1 1) (and (= 1 (graphics-pixel 0 0)) (= 1 (graphics-pixel 1 1)) (= 0 (graphics-pixel 2 1)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-circle-outline",
+    "source": "(graphics-clear! 0) (draw-circle! 10 10 3) (and (= 1 (graphics-pixel 7 10)) (= 1 (graphics-pixel 13 10)) (= 1 (graphics-pixel 10 7)) (= 1 (graphics-pixel 10 13)) (= 0 (graphics-pixel 10 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-circle-fill",
+    "source": "(graphics-clear! 0) (fill-circle! 10 10 3) (and (= 1 (graphics-pixel 10 10)) (= 1 (graphics-pixel 7 10)) (= 0 (graphics-pixel 6 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-circle-zero-radius",
+    "source": "(graphics-clear! 0) (draw-circle! 10 10 0) (and (= 1 (graphics-pixel 10 10)) (= 0 (graphics-pixel 11 10)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-ellipse-outline",
+    "source": "(graphics-clear! 0) (draw-ellipse! 20 20 5 2) (and (= 1 (graphics-pixel 15 20)) (= 1 (graphics-pixel 25 20)) (= 1 (graphics-pixel 20 18)) (= 1 (graphics-pixel 20 22)) (= 0 (graphics-pixel 20 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-ellipse-fill",
+    "source": "(graphics-clear! 0) (fill-ellipse! 20 20 5 2) (and (= 1 (graphics-pixel 20 20)) (= 1 (graphics-pixel 24 20)) (= 0 (graphics-pixel 26 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-ellipse-degenerate",
+    "source": "(graphics-clear! 0) (draw-ellipse! 20 20 0 2) (and (= 1 (graphics-pixel 20 18)) (= 1 (graphics-pixel 20 22)) (= 0 (graphics-pixel 21 20)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-ellipse-offscreen",
+    "source": "(graphics-clear! 0) (draw-ellipse! 32767 32767 2 2) (= 0 (graphics-pixel 0 0))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-flood-enclosed",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 2 8 8) (flood-fill! 3 3) (and (= 1 (graphics-pixel 3 3)) (= 1 (graphics-pixel 7 7)) (= 0 (graphics-pixel 1 3)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-flood-exterior",
+    "source": "(graphics-clear! 0) (draw-rectangle! 2 2 8 8) (flood-fill! 0 0) (and (= 1 (graphics-pixel 319 199)) (= 1 (graphics-pixel 0 0)) (= 0 (graphics-pixel 3 3)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-flood-four-connected",
+    "source": "(graphics-clear! 1) (draw-point! 1 1 0) (draw-point! 2 2 0) (flood-fill! 1 1 1) (and (= 1 (graphics-pixel 1 1)) (= 0 (graphics-pixel 2 2)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-flood-outside",
+    "source": "(graphics-clear! 0) (flood-fill! -1 0) (= 0 (graphics-pixel 0 0))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-text-ascii-bar",
+    "source": "(graphics-clear! 0) (graphics-text! 0 0 \"|\") (and (= 1 (graphics-pixel 3 0)) (= 1 (graphics-pixel 4 7)) (= 0 (graphics-pixel 0 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-text-transparent-erase",
+    "source": "(graphics-clear! 1) (graphics-text! 0 0 \"|\" 0) (and (= 0 (graphics-pixel 3 0)) (= 1 (graphics-pixel 0 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-text-newline",
+    "source": "(graphics-clear! 0) (graphics-text! 0 0 \"|\\n|\") (and (= 1 (graphics-pixel 3 0)) (= 1 (graphics-pixel 3 8)) (= 0 (graphics-pixel 11 0)))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/graphics-global-palette",
+    "source": "(graphics-color! 6 0) (graphics-clear! 0) (draw-point! 1 1) (= 1 (graphics-pixel 1 1))",
+    "max_steps": 500000000,
+    "expect": "#t"
+  },
+  {
+    "name": "graphics/turbo-vice-fallback",
+    "source": "(list (turbo-supported?) (turbo-mode) (turbo! 15) (turbo-enable! #t))",
+    "max_steps": 500000000,
+    "expect": "(#f #f #f #f)"
+  },
+  {
+    "name": "graphics/point-paint-error",
+    "source": "(draw-point! 1 1 2)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/point-coordinate-type-error",
+    "source": "(draw-point! #t 1)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/palette-range-error",
+    "source": "(graphics-color! 16)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/circle-radius-error",
+    "source": "(draw-circle! 1 1 -1)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/ellipse-radius-type-error",
+    "source": "(draw-ellipse! 1 1 #t 2)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/turbo-index-error",
+    "source": "(turbo! 16)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/turbo-option-type-error",
+    "source": "(turbo! 1 0)",
+    "max_steps": 500000000,
+    "error": true
+  },
+  {
+    "name": "graphics/triangle-inclusive-ccw",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 8 2 2 8) (and (= 1 (graphics-pixel 2 2)) (= 1 (graphics-pixel 8 2)) (= 1 (graphics-pixel 2 8)) (= 1 (graphics-pixel 4 4)) (= 0 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-inclusive-cw",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 8 8 2 2 2) (and (= 1 (graphics-pixel 2 2)) (= 1 (graphics-pixel 4 4)) (= 0 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-short-alias",
+    "source": "(graphics-clear! 0) (fill-triangle! 2 2 8 2 2 8) (= 1 (graphics-pixel 4 4))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-opaque-zero",
+    "source": "(graphics-clear! 1) (graphics-fill-triangle! 2 2 8 2 2 8 0) (and (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 8 8)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-shade-one",
+    "source": "(graphics-clear! 1) (graphics-fill-triangle! 2 2 12 2 2 12 1) (and (= 1 (graphics-pixel 3 4)) (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 15 3)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-shade-two",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 12 2 2 12 2) (and (= 1 (graphics-pixel 3 2)) (= 0 (graphics-pixel 3 3)) (= 1 (graphics-pixel 3 4)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-shade-three",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 12 2 2 12 3) (and (= 0 (graphics-pixel 3 4)) (= 1 (graphics-pixel 3 3)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-horizontal-degenerate",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 8 2 4 2) (and (= 0 (graphics-pixel 2 2)) (= 0 (graphics-pixel 4 2)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-collinear-degenerate",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 2 2 5 5 8 8) (= 0 (graphics-pixel 5 5))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-large-signed24",
+    "source": "(graphics-clear! 0) (graphics-fill-triangle! 0 0 319 0 0 199) (and (= 1 (graphics-pixel 319 0)) (= 1 (graphics-pixel 0 199)) (= 1 (graphics-pixel 159 99)) (= 0 (graphics-pixel 319 199)))",
+    "expect": "#t",
+    "max_steps": 500000000
+  },
+  {
+    "name": "graphics/triangle-x-range-error",
+    "source": "(graphics-fill-triangle! 0 0 320 0 0 10)",
+    "error": true
+  },
+  {
+    "name": "graphics/triangle-y-range-error",
+    "source": "(graphics-fill-triangle! 0 -1 10 0 0 10)",
+    "error": true
+  },
+  {
+    "name": "graphics/triangle-shade-range-error",
+    "source": "(graphics-fill-triangle! 0 0 10 0 0 10 5)",
+    "error": true
+  },
+  {
+    "name": "graphics/triangle-inexact-coordinate-error",
+    "source": "(graphics-fill-triangle! 0.0 0 10 0 0 10)",
+    "error": true
+  },
+  {
+    "name": "plotting/plot-object-and-scene-order",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((1 2))) (plot-lines! p '((3 4) (5 6))) (and (plot? p) (= (length (plot-series p)) 2) (eq? (vector-ref (car (plot-series p)) 0) 'points)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-coordinate-transform",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-coordinate (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))) 5 5) '(60 60))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-logarithmic-transform",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-coordinate (make-plot 1 100 1 100 '((viewport . #(10 10 110 110)) (x-log . #t) (y-log . #t))) 10 10) '(60 60))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-data-bounds",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (equal? (plot-bounds '((2 5) #f (8 -1) (4 3))) '(2 8 -1 5))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-point-marker",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((5 5)) '((marker . dot))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 61 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-line-clipping",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines! p '((-100 5) (100 5))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 9 60) 0) (= (graphics-pixel 111 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-line-gaps",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines! p '((0 0) #f (10 10))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-lines-and-points",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-lines-points! p '((2 2) (8 8)) '((marker . cross))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 29 89) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-post-steps",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-steps! p '((2 2) (8 8))) (plot-render! p) (and (= (graphics-pixel 60 90) 1) (= (graphics-pixel 90 60) 1) (= (graphics-pixel 60 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-impulses",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-impulses! p '((5 8))) (plot-render! p) (and (= (graphics-pixel 60 50) 1) (= (graphics-pixel 59 50) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-filled-bars",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-bars! p '((5 8)) '((width . 2) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 40) 1) (= (graphics-pixel 49 40) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-filled-curves",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((2 5) (8 5)) '((shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 80) 1) (= (graphics-pixel 20 80) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-error-bars",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-error-bars! p '((5 5 2))) (plot-render! p) (and (= (graphics-pixel 60 40) 1) (= (graphics-pixel 60 80) 1) (= (graphics-pixel 60 30) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-vectors-with-arrowheads",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-vectors! p '((2 2 6 6))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 90 30) 1) (= (graphics-pixel 30 30) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-bubble-outline",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-bubbles! p '((5 5 10))) (plot-render! p) (and (= (graphics-pixel 70 60) 1) (= (graphics-pixel 60 50) 1) (= (graphics-pixel 60 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-candlestick",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-candlesticks! p '((5 7 9 1 3)) '((width . 2))) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 60 20) 1) (= (graphics-pixel 49 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-ohlc",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-ohlc! p '((5 3 9 1 7)) '((width . 2))) (plot-render! p) (and (= (graphics-pixel 55 80) 1) (= (graphics-pixel 65 40) 1) (= (graphics-pixel 55 40) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-box-and-whiskers",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-box! p 5 '(1 2 3 4 5 6 7 8 9)) (plot-render! p) (and (= (graphics-pixel 60 20) 1) (= (graphics-pixel 58 60) 1) (= (graphics-pixel 59 70) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-pie-wedges",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-pie! p '(1 1)) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 60 16) 1) (= (graphics-pixel 15 15) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-quantile-linear-interpolation",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (and (= (plot-quantile '(1 3 5 7) 0.25) 2.5) (equal? (plot-summary '(1 2 3 4 5)) '(1 2 3 4 5)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-histogram-last-bin-inclusive",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((h (plot-histogram-data '(0 1 2 3 4 5 6 7 8 9 10 -1 11) 2 0 10))) (and (= (caar h) 2.5) (= (cadar h) 5) (= (caadr h) 7.5) (= (cadr (cadr h)) 6)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-histogram-render",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 5 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-histogram! p '(1 1 1 7 8) 2 '((shade . 4))) (plot-render! p) (and (= (graphics-pixel 35 70) 1) (= (graphics-pixel 85 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-sampling-discontinuity",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((s (plot-sample (lambda (x) (if (= x 1) (error \"gap\") (* x x))) 0 2 3))) (and (= (length s) 3) (not (cadr s)) (= (cadr (caddr s)) 4)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-parametric-sampling",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-parametric! p (lambda (t) t) (lambda (t) (* t t)) 0 2 3) (let ((data (vector-ref (car (plot-series p)) 1))) (and (= (length data) 3) (= (cadr (caddr data)) 4))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-polar-sampling",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-polar! p (lambda (t) 1) 0 1.570796327 3) (let ((last (caddr (vector-ref (car (plot-series p)) 1)))) (and (< (abs (car last)) 0.001) (< (abs (- (cadr last) 1)) 0.001))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-heatmap-dither",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-heatmap! p (plot-grid (lambda (x y) x) 0 10 0 10 3 2)) (plot-render! p) (and (= (graphics-pixel 35 20) 1) (= (graphics-pixel 35 21) 0) (= (graphics-pixel 85 21) 1) (= (graphics-pixel 85 20) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-contour-interpolation",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-contour! p (plot-grid (lambda (x y) x) 0 10 0 10 2 2) '(5)) (plot-render! p) (and (= (graphics-pixel 60 50) 1) (= (graphics-pixel 59 50) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-contour-saddle-determinant",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot -1 1 -1 1 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-contour! p (plot-grid (lambda (x y) (* x y)) -1 1 -1 1 2 2) '(0)) (plot-render! p) (and (= (graphics-pixel 85 85) 1) (= (graphics-pixel 35 35) 1) (= (graphics-pixel 35 85) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-wiremesh-both-directions",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-wireframe! p (plot-grid (lambda (x y) 0) 0 10 0 10 3 3)) (plot-render! p) (and (= (graphics-pixel 60 60) 1) (= (graphics-pixel 20 20) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-surface-fill",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-surface! p (plot-grid (lambda (x y) 0) 0 10 0 10 2 2)) (plot-render! p) (and (= (graphics-pixel 59 60) 1) (= (graphics-pixel 59 61) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-multiplot-preserves-panels-and-options",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110))))) (old (plot-options p))) (plot-multiplot! (list p p) 1 2) (and (eq? old (plot-options p)) (= (graphics-pixel 28 12) 1) (= (graphics-pixel 188 12) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-invalid-range-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (make-plot 1 1 0 1))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-invalid-pie-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (plot-pie! (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))) '(0 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-invalid-viewport-error",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (guard (e (else (error-object? e))) (plot-render! (make-plot 0 1 0 1 '((viewport . #(10 10 400 100))))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-filled-polygon-viewport-clipping",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((-10 5) (20 5)) '((baseline . -10) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 60 80) 1) (= (graphics-pixel 60 40) 0) (= (graphics-pixel 9 80) 0) (= (graphics-pixel 111 80) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-filled-polygon-fully-outside",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-filled-curves! p '((-10 15) (-5 15)) '((baseline . 12) (shade . 4))) (plot-render! p) (and (= (graphics-pixel 20 20) 0) (= (graphics-pixel 0 0) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-parametric-exception-gap",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 2 0 2))) (plot-parametric! p (lambda (t) t) (lambda (t) (if (= t 1) (error \"gap\") t)) 0 2 3) (let ((data (vector-ref (car (plot-series p)) 1))) (and (= (length data) 3) (not (cadr data)) (= (cadr (caddr data)) 2))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plotting/plot-mapping-overflow-gap",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 0.01 0 1 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((1e38 0.5))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "time/time-library-registration",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (and (procedure? current-jiffy) (procedure? jiffies-per-second) (procedure? current-second) (procedure? time-call) (procedure? set-current-second!) (procedure? clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-jiffy-exact-profile",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((j (current-jiffy)) (rate (jiffies-per-second))) (and (exact-integer? j) (>= j 0) (exact-integer? rate) (= rate 1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-jiffy-monotonic",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (let loop ((n 20)) (if (> n 0) (loop (- n 1)))) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-clock-starts-unset",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (not (clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-current-second-unset-restriction",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (current-second) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-set-current-second",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (let ((now (current-second))) (and (clock-set?) (inexact? now) (<= 10000.0 now 10030.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-reset-calendar-clock",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (set-current-second! 42.0) (let ((now (current-second))) (<= 42.0 now 72.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-calendar-set-does-not-reset-jiffy",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (set-current-second! 42.0) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-calendar-nonnumeric-error",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! \"today\")",
+    "error": true
+  },
+  {
+    "name": "time/time-macro-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (+ 20 22)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-call-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time-call (lambda () 42)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-expression-evaluated-once",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define calls 0) (define answer (parameterize ((current-output-port out)) (time (begin (set! calls (+ calls 1)) 42)))) (list calls answer (timing-report? (get-output-string out)))",
+    "expect": "(1 42 #t)"
+  },
+  {
+    "name": "time/time-preserves-zero-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values)))) (lambda xs (null? xs))) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values 20 22)))) +) 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-call-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time-call (lambda () (values 20 22))))) +) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-macro-hygiene",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (let ((time-call (lambda args (error \"hijacked\"))) (start 999) (results 999)) (parameterize ((current-output-port out)) (time (+ 20 22))))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-body-lexical-environment",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (let ((answer 42)) (= (parameterize ((current-output-port out)) (time answer)) 42))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-exception-propagates-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define caught (guard (e (else (and (error-object? e) (string=? (error-object-message e) \"stop\")))) (parameterize ((current-output-port out)) (time (error \"stop\"))) #f)) (and caught (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-continuation-escape-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (call/cc (lambda (escape) (parameterize ((current-output-port out)) (time (escape 42)))))) (and (= answer 42) (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-nested-reports",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (time 42)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-continuation-reentry-reports-again",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define resume #f) (define count 0) (define answer (parameterize ((current-output-port out)) (let ((value (time (call/cc (lambda (k) (set! resume k) 1))))) (set! count (+ count 1)) (if (= count 1) (resume 42) value)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= count 2) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-custom-library-prefix",
+    "source": "(import (scheme base) (prefix (myscheme time) tm:)) (define out (open-output-string)) (= (parameterize ((current-output-port out)) (tm:time 42)) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-standard-library-excludes-macro",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (environment '(only (scheme time) time)) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-macro-missing-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time)",
+    "error": true
+  },
+  {
+    "name": "time/time-macro-requires-one-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time 1 2)",
+    "error": true
+  },
+  {
+    "name": "time/time-call-requires-procedure",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time-call 42)",
+    "error": true
+  },
+  {
+    "name": "time/time-current-jiffy-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-jiffy 1)",
+    "error": true
+  },
+  {
+    "name": "time/time-jiffy-rate-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (jiffies-per-second 1)",
+    "error": true
+  },
+  {
+    "name": "time/time-current-second-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-second 1)",
+    "error": true
+  }
+]

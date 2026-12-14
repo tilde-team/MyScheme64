@@ -1,0 +1,1938 @@
+[
+  [
+    "core.json",
+    {
+      "name": "integer-zero",
+      "source": "0",
+      "expect": "0"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "integer-negative",
+      "source": "-1234",
+      "expect": "-1234"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "integer-bound-min",
+      "source": "-32768",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "integer-bound-max",
+      "source": "32767",
+      "expect": "32767"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "true",
+      "source": "#t",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "false",
+      "source": "#f",
+      "expect": "#f"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "quote-empty",
+      "source": "'()",
+      "expect": "()"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "quote-symbol",
+      "source": "'hello",
+      "expect": "hello"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "quote-list",
+      "source": "'(1 two (3))",
+      "expect": "(1 two (3))"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "quote-dotted-pair",
+      "source": "'(a . b)",
+      "expect": "(a . b)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "string-literal",
+      "source": "\"Hello, C64!\"",
+      "expect": "\"Hello, C64!\""
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "comment-reader",
+      "source": "; a full-line comment\n(+ 2 ; inline comment\n 3)",
+      "expect": "5"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "add-empty",
+      "source": "(+)",
+      "expect": "0"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "add-many",
+      "source": "(+ 1 2 3 4)",
+      "expect": "10"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "add-signed",
+      "source": "(+ -12 5)",
+      "expect": "-7"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "subtract",
+      "source": "(- 10 3 2)",
+      "expect": "5"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "unary-minus",
+      "source": "(- 42)",
+      "expect": "-42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "multiply-empty",
+      "source": "(*)",
+      "expect": "1"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "multiply-signed",
+      "source": "(* -7 6)",
+      "expect": "-42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "numeric-equal",
+      "source": "(= 3 3 3)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "numeric-not-equal",
+      "source": "(= 3 4)",
+      "expect": "#f"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "numeric-less",
+      "source": "(< -5 0 9)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "numeric-greater",
+      "source": "(> 9 0 -5)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "false-only-false",
+      "source": "(if #f 1 2)",
+      "expect": "2"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "zero-is-true",
+      "source": "(if 0 1 2)",
+      "expect": "1"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "nil-is-true",
+      "source": "(if '() 1 2)",
+      "expect": "1"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "if-does-not-eval-unselected",
+      "source": "(if #t 42 nonexistent)",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "begin-sequencing",
+      "source": "(begin 1 2 3)",
+      "expect": "3"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "lambda-application",
+      "source": "((lambda (x) (+ x 1)) 41)",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "lexical-scope",
+      "source": "(define x 10) (define f (lambda (y) (+ x y))) ((lambda (x) (f 2)) 100)",
+      "expect": "12"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "closure-capture",
+      "source": "(define make-adder (lambda (x) (lambda (y) (+ x y)))) (define add7 (make-adder 7)) (add7 35)",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "closure-mutation",
+      "source": "(define make-counter (lambda (n) (lambda () (set! n (+ n 1)) n))) (define c (make-counter 40)) (c) (c)",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "global-mutation",
+      "source": "(define x 3) (set! x 42) x",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "recursive-factorial",
+      "source": "(define fact (lambda (n) (if (= n 0) 1 (* n (fact (- n 1)))))) (fact 7)",
+      "expect": "5040"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "variadic-lambda",
+      "source": "((lambda xs xs) 1 2 3)",
+      "expect": "(1 2 3)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "dotted-lambda",
+      "source": "((lambda (x . xs) xs) 1 2 3)",
+      "expect": "(2 3)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "cons",
+      "source": "(cons 1 2)",
+      "expect": "(1 . 2)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "car",
+      "source": "(car '(1 2 3))",
+      "expect": "1"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "cdr",
+      "source": "(cdr '(1 2 3))",
+      "expect": "(2 3)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "set-car",
+      "source": "(define p (cons 1 2)) (set-car! p 42) (car p)",
+      "expect": "42"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "set-cdr",
+      "source": "(define p (cons 1 2)) (set-cdr! p '()) p",
+      "expect": "(1)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "list",
+      "source": "(list 1 2 3)",
+      "expect": "(1 2 3)"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "null-predicate",
+      "source": "(null? '())",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "pair-predicate",
+      "source": "(pair? '(1))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "symbol-predicate",
+      "source": "(symbol? 'a)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "integer-predicate",
+      "source": "(integer? -12)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "number-predicate-false",
+      "source": "(number? 'twelve)",
+      "expect": "#f"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "boolean-predicate",
+      "source": "(boolean? #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "procedure-predicate",
+      "source": "(procedure? (lambda () 1))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "not-false",
+      "source": "(not #f)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "not-empty-list",
+      "source": "(not '())",
+      "expect": "#f"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "symbol-interning",
+      "source": "(eq? 'same 'same)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "pair-identity-distinct",
+      "source": "(eq? (cons 1 2) (cons 1 2))",
+      "expect": "#f"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "pair-identity-shared",
+      "source": "(define p (cons 1 2)) (eq? p p)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "tail-call-2000",
+      "source": "(define loop (lambda (n) (if (= n 0) 42 (loop (- n 1))))) (loop 2000)",
+      "expect": "42",
+      "max_steps": 60000000,
+      "require_gc": true,
+      "max_vstack_bytes": 256
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "mutual-tail-call",
+      "source": "(define even-loop (lambda (n) (if (= n 0) #t (odd-loop (- n 1))))) (define odd-loop (lambda (n) (if (= n 0) #f (even-loop (- n 1))))) (even-loop 2000)",
+      "expect": "#t",
+      "max_steps": 60000000,
+      "require_gc": true,
+      "max_vstack_bytes": 256
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-unbound-variable",
+      "source": "no-such-binding",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-car-type",
+      "source": "(car 1)",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-too-few-args",
+      "source": "((lambda (x) x))",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-too-many-args",
+      "source": "((lambda (x) x) 1 2)",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-add-overflow",
+      "source": "(+ 32767 1)",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-integer-overflow",
+      "source": "32768",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-unexpected-close",
+      "source": ")",
+      "error": true
+    }
+  ],
+  [
+    "core.json",
+    {
+      "name": "error-unclosed-list",
+      "source": "(1 2",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-binary",
+      "source": "#b101010",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-octal",
+      "source": "#o52",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-decimal",
+      "source": "#d42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-hexadecimal",
+      "source": "#x2a",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-exact-prefix",
+      "source": "#e42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-exact-hex-min",
+      "source": "#e#x-8000",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-hex-exact",
+      "source": "#x#e2a",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-explicit-plus",
+      "source": "+42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-long-true",
+      "source": "#true",
+      "expect": "#t"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-long-false",
+      "source": "#false",
+      "expect": "#f"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-boolean-case",
+      "source": "#TRUE",
+      "expect": "#t"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-datum-comment",
+      "source": "#;(ignored (nested)) 42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-nested-datum-comment",
+      "source": "#;#;ignored discarded 42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-nested-block-comment",
+      "source": "#| outer #| inner |# outer |# 42",
+      "expect": "42"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-escaped-symbol-number",
+      "source": "'|123|",
+      "expect": "|123|"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-escaped-symbol-space",
+      "source": "'|hello world|",
+      "expect": "|hello world|"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-escaped-symbol-empty",
+      "source": "'||",
+      "expect": "||"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-escaped-symbol-bar",
+      "source": "'|a\\|b|",
+      "expect": "|a\\|b|"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character",
+      "source": "#\\a",
+      "expect": "#\\a"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character-space",
+      "source": "#\\space",
+      "expect": "#\\space"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character-newline",
+      "source": "#\\newline",
+      "expect": "#\\newline"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character-null",
+      "source": "#\\null",
+      "expect": "#\\null"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character-open-paren",
+      "source": "#\\(",
+      "expect": "#\\("
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-character-hex",
+      "source": "#\\x41",
+      "expect": "#\\A"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-string-escapes",
+      "source": "\"a\\\"b\\\\c\\n\\r\\t\"",
+      "expect": "\"a\\\"b\\\\c\\n\\r\\t\""
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-string-nul",
+      "source": "\"a\\x00;b\"",
+      "expect": "\"a\\x00;b\""
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-string-control",
+      "source": "\"\\a\\b\"",
+      "expect": "\"\\x07;\\x08;\""
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-empty-string",
+      "source": "\"\"",
+      "expect": "\"\""
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "read-nested-dotted",
+      "source": "'((1 . 2) . 3)",
+      "expect": "((1 . 2) . 3)"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "print-cyclic-cdr",
+      "source": "(define p (cons 1 '())) (set-cdr! p p) p",
+      "expect": "#0=(1 . #0#)"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "print-cyclic-car",
+      "source": "(define p (cons 1 '())) (set-car! p p) p",
+      "expect": "#0=(#0#)"
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-dotted-no-head",
+      "source": "'(. a)",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-dotted-no-tail",
+      "source": "'(a .)",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-dotted-extra-tail",
+      "source": "'(a . b c)",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-unclosed-string",
+      "source": "\"unclosed",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-unclosed-escaped-symbol",
+      "source": "'|unclosed",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-unclosed-block-comment",
+      "source": "#| unclosed",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-datum-comment-eof",
+      "source": "#;",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-binary-invalid",
+      "source": "#b102",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-hex-positive-overflow",
+      "source": "#x8000",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-negative-overflow",
+      "source": "-32769",
+      "error": true
+    }
+  ],
+  [
+    "reader.json",
+    {
+      "name": "error-nested-datum-comment-depth",
+      "source": "#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;#;42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 42 ",
+      "error": true
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-negative-positive",
+      "source": "(* -128 255)",
+      "expect": "-32640"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-negative-negative",
+      "source": "(* -128 -255)",
+      "expect": "32640"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-min-one",
+      "source": "(* -32768 1)",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-min-zero",
+      "source": "(* -32768 0)",
+      "expect": "0"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-overflow",
+      "source": "(* -32768 -1)",
+      "error": true
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "mul-many",
+      "source": "(* -3 -4 -5)",
+      "expect": "-60"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-pos",
+      "source": "(quotient 12345 17)",
+      "expect": "726"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-negative",
+      "source": "(quotient -12345 17)",
+      "expect": "-726"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-negative-divisor",
+      "source": "(quotient 12345 -17)",
+      "expect": "-726"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-both-negative",
+      "source": "(quotient -12345 -17)",
+      "expect": "726"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-min",
+      "source": "(quotient -32768 1)",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "quotient-overflow",
+      "source": "(quotient -32768 -1)",
+      "error": true
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "divzero",
+      "source": "(quotient 1 0)",
+      "error": true
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "remainder-negative",
+      "source": "(remainder -13 4)",
+      "expect": "-1"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "remainder-negative-divisor",
+      "source": "(remainder 13 -4)",
+      "expect": "1"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "modulo-negative",
+      "source": "(modulo -13 4)",
+      "expect": "3"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "modulo-negative-divisor",
+      "source": "(modulo 13 -4)",
+      "expect": "-3"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "modulo-min",
+      "source": "(modulo -32768 32767)",
+      "expect": "32766"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "abs-min-error",
+      "source": "(abs -32768)",
+      "error": true
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "min",
+      "source": "(min 7 -3 2)",
+      "expect": "-3"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "max",
+      "source": "(max -3 7 2)",
+      "expect": "7"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "less-boundary",
+      "source": "(< -32768 -1 0 32767)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "le-equal",
+      "source": "(<= 1 1 2)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "ge-equal",
+      "source": "(>= 2 2 1)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "eqv-int",
+      "source": "(eqv? 123 123)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "equal-structure",
+      "source": "(equal? (list 1 (list 2 3) \"abcdXYZ\") (list 1 (list 2 3) \"abcdXYZ\"))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "equal-different",
+      "source": "(equal? (list 1 2) (list 1 3))",
+      "expect": "#f"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "reverse",
+      "source": "(reverse (list 1 2 3))",
+      "expect": "(3 2 1)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "append-dotted",
+      "source": "(append (list 1 2) (list 3) 4)",
+      "expect": "(1 2 3 . 4)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "append-empty",
+      "source": "(append)",
+      "expect": "()"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "list-ref",
+      "source": "(list-ref (list 1 2 3) 2)",
+      "expect": "3"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "list-tail",
+      "source": "(list-tail (list 1 2 3) 2)",
+      "expect": "(3)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "list-improper",
+      "source": "(list? (cons 1 2))",
+      "expect": "#f"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "list-cycle",
+      "source": "(define p (list 1 2)) (set-cdr! (cdr p) p) (list? p)",
+      "expect": "#f"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-length",
+      "source": "(string-length \"abcXYZ\")",
+      "expect": "6"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-mutation",
+      "source": "(define s (string-copy \"abcdXYZ\")) (string-set! s 4 #\\q) s",
+      "expect": "\"abcdqYZ\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-ref",
+      "source": "(string-ref \"abcde\" 4)",
+      "expect": "#\\e"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "make-string",
+      "source": "(make-string 5 #\\z)",
+      "expect": "\"zzzzz\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-constructor",
+      "source": "(string #\\a #\\B #\\c)",
+      "expect": "\"aBc\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-append",
+      "source": "(string-append \"abcd\" \"XYZ\" \"12\")",
+      "expect": "\"abcdXYZ12\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "substring",
+      "source": "(substring \"abcdXYZ\" 2 6)",
+      "expect": "\"cdXY\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-copy-range",
+      "source": "(string-copy \"abcdXYZ\" 2 6)",
+      "expect": "\"cdXY\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-equal",
+      "source": "(string=? \"abcdXYZ\" (string-append \"abc\" \"dXYZ\"))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "symbol-string-roundtrip",
+      "source": "(eq? (string->symbol \"hello\") (string->symbol (symbol->string (quote hello))))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "char-case",
+      "source": "(char-upcase #\\q)",
+      "expect": "#\\Q"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "char-integer",
+      "source": "(char->integer (integer->char 123))",
+      "expect": "123"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "cycle-equal",
+      "source": "(define x (cons 1 (quote ()))) (set-cdr! x x) (define y (cons 1 (quote ()))) (set-cdr! y y) (equal? x y)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-compare",
+      "source": "(list (string<? \"abc\" \"abcd\") (string>? \"b\" \"a\") (string<=? \"\" \"\") (string>=? \"b\" \"b\") (string-ci=? \"ABC\" \"abc\"))",
+      "expect": "(#t #t #t #t #t)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "num-string-min",
+      "source": "(number->string -32768)",
+      "expect": "\"-32768\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "num-string-binary",
+      "source": "(number->string -32768 2)",
+      "expect": "\"-1000000000000000\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "num-string-hex",
+      "source": "(number->string 32767 16)",
+      "expect": "\"7fff\""
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-num-min",
+      "source": "(string->number \"-32768\")",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-num-max",
+      "source": "(string->number \"+32767\")",
+      "expect": "32767"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-num-overflow",
+      "source": "(string->number \"32768\")",
+      "expect": "#f"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-num-binary",
+      "source": "(string->number \"-1000000000000000\" 2)",
+      "expect": "-32768"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-num-invalid",
+      "source": "(string->number \"12z\")",
+      "expect": "#f"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "memq",
+      "source": "(memq (quote b) (quote (a b c)))",
+      "expect": "(b c)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "memv",
+      "source": "(memv 2 (list 1 2 3))",
+      "expect": "(2 3)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "member",
+      "source": "(member (list 2) (list (list 1) (list 2) (list 3)))",
+      "expect": "((2) (3))"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "member-comparator",
+      "source": "(member 2 (list 1 2 3) =)",
+      "expect": "(2 3)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "assq",
+      "source": "(assq (quote b) (quote ((a 1) (b 2))))",
+      "expect": "(b 2)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "assv",
+      "source": "(assv 2 (quote ((1 a) (2 b))))",
+      "expect": "(2 b)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "assoc",
+      "source": "(assoc (list 2) (list (list (list 1) 10) (list (list 2) 20)))",
+      "expect": "((2) 20)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "make-list-derived",
+      "source": "(make-list 4 7)",
+      "expect": "(7 7 7 7)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "list-set-derived",
+      "source": "(define xs (list 1 2 3)) (list-set! xs 1 42) xs",
+      "expect": "(1 42 3)"
+    }
+  ],
+  [
+    "runtime.json",
+    {
+      "name": "string-list-roundtrip",
+      "source": "(list->string (string->list \"abcXYZ\" 1 5))",
+      "expect": "\"bcXY\""
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-dependent-bindings",
+      "source": "(let* ((x 2) (y (+ x 3))) (* x y))",
+      "expect": "10"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-shadowed-location",
+      "source": "(let* ((x 1) (f (lambda () x)) (x 2)) (f))",
+      "expect": "1"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-empty-bindings",
+      "source": "(let* () 3 42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-lexical-parent",
+      "source": "(let ((x 40)) (let* ((y (+ x 2))) y))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-initializer-side-effects",
+      "source": "(define x 0) (let* ((a (begin (set! x (+ x 1)) x)) (b (begin (set! x (+ x 1)) x))) (list a b x))",
+      "expect": "(1 2 2)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-invalid-binding",
+      "source": "(let* ((x 1 2)) x)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letstar-missing-body",
+      "source": "(let* ((x 1)))",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letrec-mutual-recursion",
+      "source": "(letrec ((even? (lambda (n) (if (= n 0) #t (odd? (- n 1))))) (odd? (lambda (n) (if (= n 0) #f (even? (- n 1)))))) (even? 20))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letrec-local-recursion",
+      "source": "(letrec ((fact (lambda (n) (if (= n 0) 1 (* n (fact (- n 1))))))) (fact 6))",
+      "expect": "720"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letrec-multiple-initializers",
+      "source": "(letrec ((x 1) (y 2) (z 3)) (list x y z))",
+      "expect": "(1 2 3)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letrec-empty-bindings",
+      "source": "(letrec () 42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "letrec-missing-body",
+      "source": "(letrec ((x 1)))",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-select-clause",
+      "source": "(cond ((= 2 3) 0) ((= 2 2) 42) (else 99))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-test-only-value",
+      "source": "(cond ((+ 40 2)))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-else-sequence",
+      "source": "(cond (#f 0) (else 1 42))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-arrow",
+      "source": "(cond ((+ 20 1) => (lambda (x) (* x 2))) (else 0))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-arrow-single-evaluation",
+      "source": "(define n 0) (cond ((begin (set! n (+ n 1)) n) => (lambda (x) (+ x n))))",
+      "expect": "2"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-short-circuit",
+      "source": "(cond (#t 42) (nonexistent 0))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-else-must-be-last",
+      "source": "(cond (else 1) (#t 2))",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "cond-arrow-arity",
+      "source": "(cond (#t => (lambda (x) x) 1))",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "when-true-sequence",
+      "source": "(when #t 1 42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "when-false-short-circuit",
+      "source": "(define n 42) (when #f (set! n 0) nonexistent) n",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "unless-false-sequence",
+      "source": "(unless #f 1 42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "unless-true-short-circuit",
+      "source": "(define n 42) (unless 0 (set! n 0) nonexistent) n",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "syntax-tail-mutual-recursion",
+      "source": "(letrec ((f (lambda (n) (cond ((= n 0) 42) (else (g (- n 1)))))) (g (lambda (n) (let* ((k (- n 1))) (if (< k 0) 42 (f k)))))) (f 300))",
+      "expect": "42",
+      "max_steps": 60000000
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "and-empty",
+      "source": "(and)",
+      "expect": "#t"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "and-value",
+      "source": "(and 1 2 42)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "and-short-circuit",
+      "source": "(and #f nonexistent)",
+      "expect": "#f"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "or-empty",
+      "source": "(or)",
+      "expect": "#f"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "or-short-circuit",
+      "source": "(or #f 42 nonexistent)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "let-parallel-bindings",
+      "source": "(define x 10) (let ((x 20) (y x)) (+ x y))",
+      "expect": "30"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "named-let-local-recursion",
+      "source": "(let loop ((n 10) (r 32)) (if (= n 0) r (loop (- n 1) (+ r 1))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "apply-list",
+      "source": "(apply + '(20 22))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "apply-fixed-prefix",
+      "source": "(apply + 10 10 '(20 2))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "apply-closure",
+      "source": "(apply (lambda (a b) (+ a b)) '(20 22))",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-ordinary",
+      "source": "`(list ,(+ 1 2) 4)",
+      "expect": "(list 3 4)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-top",
+      "source": "`,(+ 20 22)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-dotted-tail",
+      "source": "`(a . ,(+ 40 2))",
+      "expect": "(a . 42)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-list-splice",
+      "source": "`(a ,@'(b c) d)",
+      "expect": "(a b c d)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-empty-splice",
+      "source": "`(a ,@'() b)",
+      "expect": "(a b)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-only-splice",
+      "source": "`(,@'(1 2))",
+      "expect": "(1 2)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-nested-level",
+      "source": "`(a `(b ,(+ 1 2) ,,(+ 3 4)) ,(+ 5 6))",
+      "expect": "(a (quasiquote (b (unquote (+ 1 2)) (unquote 7))) 11)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-nested-splice",
+      "source": "`(a `(b ,@'(c d)))",
+      "expect": "(a (quasiquote (b (unquote-splicing (quote (c d))))))"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-shadowed-procedures",
+      "source": "(let ((cons #f) (append #f)) `(1 ,@'(2 3) 4))",
+      "expect": "(1 2 3 4)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-side-effects",
+      "source": "(define n 0) `(,(begin (set! n (+ n 1)) n) ,(begin (set! n (+ n 1)) n))",
+      "expect": "(1 2)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-splice-not-list",
+      "source": "`(a ,@42 b)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-splice-as-whole",
+      "source": "`,@'(1 2)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-arity",
+      "source": "`(unquote 1 2)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-circular-splice",
+      "source": "(let ((x (cons 1 '()))) (set-cdr! x x) `(,@x))",
+      "error": true
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-hygienic-macro",
+      "source": "(define-syntax when (syntax-rules () ((_ test body ...) (if test (begin body ...))))) (define x 0) (when #t (set! x 42)) x",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-local-syntax",
+      "source": "(let-syntax ((answer (syntax-rules () ((_ ignored) 42)))) (answer 0))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-continuation",
+      "source": "(call/cc (lambda (escape) (+ 1 (escape 42))))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-multiple-values",
+      "source": "(call-with-values (lambda () (values 20 22)) +)",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-guard-and-raise",
+      "source": "(guard (condition (else 42)) (raise 'test))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-parameter",
+      "source": "(define p (make-parameter 1)) (parameterize ((p 42)) (p))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-dynamic-wind",
+      "source": "(define x 0) (dynamic-wind (lambda () (set! x (+ x 1))) (lambda () (set! x (+ x 40))) (lambda () (set! x (+ x 1)))) x",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-record",
+      "source": "(define-record-type point (make-point x) point? (x point-x)) (point-x (make-point 42))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-vector",
+      "source": "(vector-ref (vector 20 42) 1)",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-bytevector",
+      "source": "(bytevector-u8-ref (bytevector 20 42) 1)",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-string-port",
+      "source": "(define p (open-output-string)) (write-char #\\a p) (get-output-string p)",
+      "expect": "\"a\""
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-string-input-port",
+      "source": "(read-char (open-input-string \"a\"))",
+      "expect": "#\\a"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-quasiquote",
+      "source": "`(answer ,(+ 20 22))",
+      "expect": "(answer 42)"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-datum-comment",
+      "source": "#;ignored 42",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-nested-comment",
+      "source": "#| outer #| inner |# outer |# 42",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-datum-label-identity",
+      "source": "(define x '(#1=(a) #1#)) (eq? (car x) (car (cdr x)))",
+      "expect": "#t"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-equal-cyclic",
+      "source": "(define x (cons 1 '())) (set-cdr! x x) (define y (cons 1 '())) (set-cdr! y y) (equal? x y)",
+      "expect": "#t",
+      "max_steps": 8000000
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-let-values",
+      "source": "(let-values (((a b) (values 20 22))) (+ a b))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-do",
+      "source": "(do ((i 0 (+ i 1))) ((= i 42) i))",
+      "expect": "42"
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-case",
+      "source": "(case 2 ((1) 0) ((2 3) 42) (else -1))",
+      "expect": "42"
+    }
+  ]
+]

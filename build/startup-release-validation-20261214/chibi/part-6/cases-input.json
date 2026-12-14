@@ -1,0 +1,2142 @@
+[
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0054",
+      "source": "(let ((%chibi-ok-L54 #t)) (if (equal? #(a b c) '#(a b c)) #t (set! %chibi-ok-L54 #f)) %chibi-ok-L54)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        54
+      ],
+      "section": "4.1 Primitive expression types",
+      "expected_expressions": [
+        "#(a b c)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0061",
+      "source": "(let ((%chibi-ok-L61 #t)) (if (equal? \"abc\" \"abc\") #t (set! %chibi-ok-L61 #f)) %chibi-ok-L61)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        61
+      ],
+      "section": "4.1 Primitive expression types",
+      "expected_expressions": [
+        "\"abc\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0073",
+      "source": "(define reverse-subtract\n  (lambda (x y) (- y x)))\n(let ((%chibi-ok-L73 #t)) (if (equal? 3 (reverse-subtract 7 10)) #t (set! %chibi-ok-L73 #f)) %chibi-ok-L73)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        73
+      ],
+      "section": "4.1 Primitive expression types",
+      "expected_expressions": [
+        "3"
+      ],
+      "setup_lines": [
+        71
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0085",
+      "source": "(let ((%chibi-ok-L85 #t)) (if (equal? 1 (if (> 3 2)\n    (- 3 2)\n    (+ 3 2))) #t (set! %chibi-ok-L85 #f)) %chibi-ok-L85)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        85
+      ],
+      "section": "4.1 Primitive expression types",
+      "expected_expressions": [
+        "1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0114",
+      "source": "(let ((%chibi-ok-L114 #t)) (if (equal? 'c (case (car '(c d))\n      ((a e i o u) 'vowel)\n      ((w y) 'semivowel)\n      (else => (lambda (x) x)))) #t (set! %chibi-ok-L114 #f)) %chibi-ok-L114)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        114
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "'c"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0134",
+      "source": "(let ((%chibi-ok-L134 #t)) (if (equal? #t (or (= 2 2) (> 2 1))) #t (set! %chibi-ok-L134 #f)) %chibi-ok-L134)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        134
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0148",
+      "source": "(let ((%chibi-ok-L148 #t)) (if (equal? 70 (let ((x 2) (y 3))\n  (let* ((x 7)\n         (z (+ x y)))\n    (* z x)))) #t (set! %chibi-ok-L148 #f)) %chibi-ok-L148)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        148
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "70"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0242",
+      "source": "(let ((%chibi-ok-L242 #t)) (if (equal? 1 (let ((x 1))\n\t  (let*-values ()\n\t    (define x 2)\n\t    #f)\n\t  x)) #t (set! %chibi-ok-L242 #f)) %chibi-ok-L242)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        242
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0340",
+      "source": "(define radix\n  (make-parameter\n   10\n   (lambda (x)\n     (if (and (integer? x) (<= 2 x 16))\n         x\n         (error \"invalid radix\")))))\n(define (f n) (number->string n (radix)))\n(let ((%chibi-ok-L340 #t)) (if (equal? \"1100\" (parameterize ((radix 2))\n  (f 12))) #t (set! %chibi-ok-L340 #f)) %chibi-ok-L340)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        340
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "\"1100\""
+      ],
+      "setup_lines": [
+        331,
+        338
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0349",
+      "source": "(let ((%chibi-ok-L349 #t)) (if (equal? '(a `(b ,(+ 1 2) ,(foo 4 d) e) f) `(a `(b ,(+ 1 2) ,(foo ,(+ 1 3) d) e) f)) #t (set! %chibi-ok-L349 #f)) %chibi-ok-L349)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        349
+      ],
+      "section": "4.2 Derived expression types",
+      "expected_expressions": [
+        "'(a `(b ,(+ 1 2) ,(foo 4 d) e) f)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0413",
+      "source": "(let ((%chibi-ok-L413 #t)) (if (equal? 7 (letrec-syntax\n  ((my-or (syntax-rules ()\n            ((my-or) #f)\n            ((my-or e) e)\n            ((my-or e1 e2 ...)\n             (let ((temp e1))\n               (if temp\n                   temp\n                   (my-or e2 ...)))))))\n  (let ((x #f)\n        (y 7)\n        (temp 8)\n        (let odd?)\n        (if even?))\n    (my-or x\n           (let temp)\n           (if y)\n           y)))) #t (set! %chibi-ok-L413 #f)) %chibi-ok-L413)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        413
+      ],
+      "section": "4.3 Macros",
+      "expected_expressions": [
+        "7"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0474",
+      "source": "(define-syntax elli-esc-1\n  (syntax-rules ()\n    ((_)\n     '(... ...))\n    ((_ x)\n     '(... (x ...)))\n    ((_ x y)\n     '(... (... x y)))))\n(let ((%chibi-ok-L474 #t)) (if (equal? '(... 100 200) (elli-esc-1 100 200)) #t (set! %chibi-ok-L474 #f)) %chibi-ok-L474)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        474
+      ],
+      "section": "4.3 Macros",
+      "expected_expressions": [
+        "'(... 100 200)"
+      ],
+      "setup_lines": [
+        463
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0514",
+      "source": "(define-syntax count-to-2\n  (syntax-rules ()\n    ((_) 0)\n    ((_ _) 1)\n    ((_ _ _) 2)\n    ((_ . _) 'many)))\n(let ((%chibi-ok-L514 #t)) (if (equal? '(2 0 many) (list (count-to-2 a b) (count-to-2) (count-to-2 a b c d))) #t (set! %chibi-ok-L514 #f)) %chibi-ok-L514)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        514
+      ],
+      "section": "4.3 Macros",
+      "expected_expressions": [
+        "'(2 0 many)"
+      ],
+      "setup_lines": [
+        508
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0557",
+      "source": "(let ((%chibi-ok-L557 #t)) (begin\n  (define-syntax ffoo\n    (syntax-rules ()\n      ((ffoo ff)\n       (begin\n         (define (ff x)\n           (gg x))\n         (define (gg x)\n           (* x x))))))\n  (ffoo ff)\n  (if (equal? 100 (ff 10)) #t (set! %chibi-ok-L557 #f))) %chibi-ok-L557)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        567
+      ],
+      "section": "4.3 Macros",
+      "expected_expressions": [
+        "100"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0636",
+      "source": "(define add3\n  (lambda (x) (+ x 3)))\n(let ((%chibi-ok-L636 #t)) (if (equal? 6 (add3 3)) #t (set! %chibi-ok-L636 #f)) %chibi-ok-L636)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        636
+      ],
+      "section": "5 Program structure",
+      "expected_expressions": [
+        "6"
+      ],
+      "setup_lines": [
+        634
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0657",
+      "source": "(let ((%chibi-ok-L657 #t)) (if (equal? 3 (let ()\n      (define-values (x y) (values 1 2))\n      (+ x y))) #t (set! %chibi-ok-L657 #f)) %chibi-ok-L657)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        657
+      ],
+      "section": "5 Program structure",
+      "expected_expressions": [
+        "3"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0690",
+      "source": "(define-record-type <pare>\n  (kons x y)\n  pare?\n  (x kar set-kar!)\n  (y kdr))\n(let ((%chibi-ok-L690 #t)) (if (equal? 1 (kar (kons 1 2))) #t (set! %chibi-ok-L690 #f)) %chibi-ok-L690)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        690
+      ],
+      "section": "5 Program structure",
+      "expected_expressions": [
+        "1"
+      ],
+      "setup_lines": [
+        682
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0706",
+      "source": "(let ((%chibi-ok-L706 #t)) (if (equal? #t (eqv? '() '())) #t (set! %chibi-ok-L706 #f)) %chibi-ok-L706)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        706
+      ],
+      "section": "6.1 Equivalence Predicates",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0725",
+      "source": "(define gen-loser\n  (lambda ()\n    (let ((n 0))\n      (lambda () (set! n (+ n 1)) 27))))\n(let ((%chibi-ok-L725 #t)) (if (equal? #t (let ((g (gen-loser)))\n  (eqv? g g))) #t (set! %chibi-ok-L725 #f)) %chibi-ok-L725)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        725
+      ],
+      "section": "6.1 Equivalence Predicates",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": [
+        721
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0740",
+      "source": "(let ((%chibi-ok-L740 #t)) (if (equal? #t (let ((x '(a)))\n      (eq? x x))) #t (set! %chibi-ok-L740 #f)) %chibi-ok-L740)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        740
+      ],
+      "section": "6.1 Equivalence Predicates",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0754",
+      "source": "(let ((%chibi-ok-L754 #t)) (if (equal? #t (equal? \"abc\" \"abc\")) #t (set! %chibi-ok-L754 #f)) %chibi-ok-L754)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        754
+      ],
+      "section": "6.1 Equivalence Predicates",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0779",
+      "source": "(let ((%chibi-ok-L779 #t)) (if (equal? #t (integer? 8/4)) #t (set! %chibi-ok-L779 #f)) %chibi-ok-L779)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        779
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0815",
+      "source": "(let ((%chibi-ok-L815 #t)) (if (equal? #f (<= 1 2 1)) #t (set! %chibi-ok-L815 #f)) %chibi-ok-L815)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        815
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0863",
+      "source": "(let ((%chibi-ok-L863 #t)) (if (equal? #f (zero? -1)) #t (set! %chibi-ok-L863 #f)) %chibi-ok-L863)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        863
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0879",
+      "source": "(let ((%chibi-ok-L879 #t)) (if (equal? #t (negative? -1)) #t (set! %chibi-ok-L879 #f)) %chibi-ok-L879)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        879
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0891",
+      "source": "(let ((%chibi-ok-L891 #t)) (if (equal? #f (even? 1)) #t (set! %chibi-ok-L891 #f)) %chibi-ok-L891)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        891
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0901",
+      "source": "(let ((%chibi-ok-L901 #t)) (if (equal? 3 (min 3 4)) #t (set! %chibi-ok-L901 #f)) %chibi-ok-L901)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        901
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "3"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0911",
+      "source": "(let ((%chibi-ok-L911 #t)) (if (equal? -1 (- 3 4)) #t (set! %chibi-ok-L911 #f)) %chibi-ok-L911)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        911
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "-1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0935",
+      "source": "(let ((%chibi-ok-L935 #t)) (if (equal? (call-with-values (lambda () (values -3 1)) list) (call-with-values (lambda () (floor/ -5 2)) list)) #t (set! %chibi-ok-L935 #f)) %chibi-ok-L935)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        935
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "(values -3 1)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0941",
+      "source": "(let ((%chibi-ok-L941 #t)) (if (equal? (call-with-values (lambda () (values 2 -1)) list) (call-with-values (lambda () (truncate/ -5 -2)) list)) #t (set! %chibi-ok-L941 #f)) %chibi-ok-L941)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        941
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "(values 2 -1)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0951",
+      "source": "(let ((%chibi-ok-L951 #t)) (if (equal? 1 (remainder 13 -4)) #t (set! %chibi-ok-L951 #f)) %chibi-ok-L951)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        951
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L0962",
+      "source": "(let ((%chibi-ok-L962 #t)) (if (equal? 1 (lcm)) #t (set! %chibi-ok-L962 #f)) %chibi-ok-L962)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        962
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1037",
+      "source": "(let ((%chibi-ok-L1037 #t)) (if (equal? '(2 1) (call-with-values (lambda () (exact-integer-sqrt 5)) list)) #t (set! %chibi-ok-L1037 #f)) %chibi-ok-L1037)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1037
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "'(2 1)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1067",
+      "source": "(let ((%chibi-ok-L1067 #t)) (if (equal? #f (string->number \"1 2\")) #t (set! %chibi-ok-L1067 #f)) %chibi-ok-L1067)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1067
+      ],
+      "section": "6.2 Numbers",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1079",
+      "source": "(let ((%chibi-ok-L1079 #t)) (if (equal? #f (not (list 3))) #t (set! %chibi-ok-L1079 #f)) %chibi-ok-L1079)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1079
+      ],
+      "section": "6.3 Booleans",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1086",
+      "source": "(let ((%chibi-ok-L1086 #t)) (if (equal? #f (boolean? 0)) #t (set! %chibi-ok-L1086 #f)) %chibi-ok-L1086)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1086
+      ],
+      "section": "6.3 Booleans",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1093",
+      "source": "(let ((%chibi-ok-L1093 #t)) (if (equal? #f (boolean=? #t #t #f)) #t (set! %chibi-ok-L1093 #f)) %chibi-ok-L1093)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1093
+      ],
+      "section": "6.3 Booleans",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1115",
+      "source": "(let ((%chibi-ok-L1115 #t)) (if (equal? '(a) (cons 'a '())) #t (set! %chibi-ok-L1115 #f)) %chibi-ok-L1115)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1115
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'(a)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1122",
+      "source": "(let ((%chibi-ok-L1122 #t)) (if (equal? '(a) (car '((a) b c d))) #t (set! %chibi-ok-L1122 #f)) %chibi-ok-L1122)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1122
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'(a)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1131",
+      "source": "(let ((%chibi-ok-L1131 #t)) (if (equal? #f (list? '(a . b))) #t (set! %chibi-ok-L1131 #f)) %chibi-ok-L1131)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1131
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1140",
+      "source": "(let ((%chibi-ok-L1140 #t)) (if (equal? 3 (length '(a (b) (c d e)))) #t (set! %chibi-ok-L1140 #f)) %chibi-ok-L1140)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1140
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "3"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1148",
+      "source": "(let ((%chibi-ok-L1148 #t)) (if (equal? 'a (append '() 'a)) #t (set! %chibi-ok-L1148 #f)) %chibi-ok-L1148)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1148
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'a"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1164",
+      "source": "(let ((%chibi-ok-L1164 #t)) (if (equal? '(a b c) (memq 'a '(a b c))) #t (set! %chibi-ok-L1164 #f)) %chibi-ok-L1164)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1164
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'(a b c)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1172",
+      "source": "(let ((%chibi-ok-L1172 #t)) (let ()\n  (define e '((a 1) (b 2) (c 3)))\n  (if (equal? '(a 1) (assq 'a e)) #t (set! %chibi-ok-L1172 #f))\n  (if (equal? '(b 2) (assq 'b e)) #t (set! %chibi-ok-L1172 #f))\n  (if (equal? #f (assq 'd e)) #t (set! %chibi-ok-L1172 #f))) %chibi-ok-L1172)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1174,
+        1175,
+        1176
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'(a 1)",
+        "'(b 2)",
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1185",
+      "source": "(let ((%chibi-ok-L1185 #t)) (if (equal? '() (list-copy '())) #t (set! %chibi-ok-L1185 #f)) %chibi-ok-L1185)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1185
+      ],
+      "section": "6.4 Lists",
+      "expected_expressions": [
+        "'()"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1202",
+      "source": "(let ((%chibi-ok-L1202 #t)) (if (equal? #f (symbol? \"bar\")) #t (set! %chibi-ok-L1202 #f)) %chibi-ok-L1202)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1202
+      ],
+      "section": "6.5 Symbols",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1209",
+      "source": "(let ((%chibi-ok-L1209 #t)) (if (equal? #t (symbol=? 'a 'a 'a)) #t (set! %chibi-ok-L1209 #f)) %chibi-ok-L1209)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1209
+      ],
+      "section": "6.5 Symbols",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1218",
+      "source": "(let ((%chibi-ok-L1218 #t)) (if (equal? #t (eq? 'bitBlt (string->symbol \"bitBlt\"))) #t (set! %chibi-ok-L1218 #f)) %chibi-ok-L1218)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1218
+      ],
+      "section": "6.5 Symbols",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1230",
+      "source": "(let ((%chibi-ok-L1230 #t)) (if (equal? #f (char? 0)) #t (set! %chibi-ok-L1230 #f)) %chibi-ok-L1230)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1230
+      ],
+      "section": "6.6 Characters",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1237",
+      "source": "(let ((%chibi-ok-L1237 #t)) (if (equal? #f (char>? #\\a #\\b)) #t (set! %chibi-ok-L1237 #f)) %chibi-ok-L1237)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1237
+      ],
+      "section": "6.6 Characters",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1243",
+      "source": "(let ((%chibi-ok-L1243 #t)) (if (equal? #f (char>=? #\\a #\\b)) #t (set! %chibi-ok-L1243 #f)) %chibi-ok-L1243)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1243
+      ],
+      "section": "6.6 Characters",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1320",
+      "source": "(let ((%chibi-ok-L1320 #t)) (if (equal? #t (string? \" \")) #t (set! %chibi-ok-L1320 #f)) %chibi-ok-L1320)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1320
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1328",
+      "source": "(let ((%chibi-ok-L1328 #t)) (if (equal? \"---\" (string #\\- #\\- #\\-)) #t (set! %chibi-ok-L1328 #f)) %chibi-ok-L1328)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1328
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"---\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1336",
+      "source": "(let ((%chibi-ok-L1336 #t)) (if (equal? #\\b (string-ref \"abc\" 1)) #t (set! %chibi-ok-L1336 #f)) %chibi-ok-L1336)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1336
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#\\b"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1349",
+      "source": "(let ((%chibi-ok-L1349 #t)) (if (equal? #f (string=? \"abc\" \"aBc\")) #t (set! %chibi-ok-L1349 #f)) %chibi-ok-L1349)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1349
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1357",
+      "source": "(let ((%chibi-ok-L1357 #t)) (if (equal? #f (string>? \"\" \"\")) #t (set! %chibi-ok-L1357 #f)) %chibi-ok-L1357)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1357
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1364",
+      "source": "(let ((%chibi-ok-L1364 #t)) (if (equal? #t (string<=? \"abc\" \"abc\")) #t (set! %chibi-ok-L1364 #f)) %chibi-ok-L1364)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1364
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1371",
+      "source": "(let ((%chibi-ok-L1371 #t)) (if (equal? #f (string>=? \"abc\" \"abcd\")) #t (set! %chibi-ok-L1371 #f)) %chibi-ok-L1371)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1371
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1446",
+      "source": "(let ((%chibi-ok-L1446 #t)) (if (equal? \"ab\" (substring \"abc\" 0 2)) #t (set! %chibi-ok-L1446 #f)) %chibi-ok-L1446)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1446
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"ab\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1453",
+      "source": "(let ((%chibi-ok-L1453 #t)) (if (equal? \"abcde\" (string-append \"abc\" \"de\")) #t (set! %chibi-ok-L1453 #f)) %chibi-ok-L1453)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1453
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"abcde\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1460",
+      "source": "(let ((%chibi-ok-L1460 #t)) (if (equal? '(#\\b #\\c) (string->list \"abc\" 1)) #t (set! %chibi-ok-L1460 #f)) %chibi-ok-L1460)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1460
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "'(#\\b #\\c)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1468",
+      "source": "(let ((%chibi-ok-L1468 #t)) (if (equal? \"\" (string-copy \"\" 0 0)) #t (set! %chibi-ok-L1468 #f)) %chibi-ok-L1468)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1468
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1475",
+      "source": "(let ((%chibi-ok-L1475 #t)) (if (equal? \"-----\" (let ((str (make-string 5 #\\x))) (string-fill! str #\\-) str)) #t (set! %chibi-ok-L1475 #f)) %chibi-ok-L1475)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1475
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"-----\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1488",
+      "source": "(let ((%chibi-ok-L1488 #t)) (if (equal? \"xx---\" (let ((str (make-string 5 #\\x))) (string-copy! str 2 \"-----\" 0 3) str)) #t (set! %chibi-ok-L1488 #f)) %chibi-ok-L1488)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1488
+      ],
+      "section": "6.7 Strings",
+      "expected_expressions": [
+        "\"xx---\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1505",
+      "source": "(let ((%chibi-ok-L1505 #t)) (if (equal? #t (vector? '#(1 2 3))) #t (set! %chibi-ok-L1505 #f)) %chibi-ok-L1505)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1505
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1521",
+      "source": "(let ((%chibi-ok-L1521 #t)) (if (equal? #(0 (\"Sue\" \"Sue\") \"Anna\") (let ((vec (vector 0 '(2 2 2 2) \"Anna\")))\n  (vector-set! vec 1 '(\"Sue\" \"Sue\"))\n  vec)) #t (set! %chibi-ok-L1521 #f)) %chibi-ok-L1521)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1521
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#(0 (\"Sue\" \"Sue\") \"Anna\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1531",
+      "source": "(let ((%chibi-ok-L1531 #t)) (if (equal? #(#\\A #\\B #\\C) (string->vector \"ABC\")) #t (set! %chibi-ok-L1531 #f)) %chibi-ok-L1531)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1531
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#(#\\A #\\B #\\C)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1538",
+      "source": "(let ((%chibi-ok-L1538 #t)) (if (equal? \"2\" (vector->string #(#\\1 #\\2 #\\3) 1 2)) #t (set! %chibi-ok-L1538 #f)) %chibi-ok-L1538)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1538
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "\"2\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1546",
+      "source": "(let ((%chibi-ok-L1546 #t)) (if (equal? #() (vector-append #() #())) #t (set! %chibi-ok-L1546 #f)) %chibi-ok-L1546)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1546
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#()"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1554",
+      "source": "(let ((%chibi-ok-L1554 #t)) (if (equal? #(x x x x x) (let ((vec (vector 1 2 3 4 5))) (vector-fill! vec 'x) vec)) #t (set! %chibi-ok-L1554 #f)) %chibi-ok-L1554)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1554
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#(x x x x x)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1567",
+      "source": "(let ((%chibi-ok-L1567 #t)) (if (equal? #(1 2 a b c) (let ((vec (vector 1 2 3 4 5))) (vector-copy! vec 2 #(a b c d e) 0 3) vec)) #t (set! %chibi-ok-L1567 #f)) %chibi-ok-L1567)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1567
+      ],
+      "section": "6.8 Vectors",
+      "expected_expressions": [
+        "#(1 2 a b c)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1584",
+      "source": "(let ((%chibi-ok-L1584 #t)) (if (equal? #f (bytevector? #())) #t (set! %chibi-ok-L1584 #f)) %chibi-ok-L1584)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1584
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1591",
+      "source": "(let ((%chibi-ok-L1591 #t)) (if (equal? 1024 (bytevector-length (make-bytevector 1024 255))) #t (set! %chibi-ok-L1591 #f)) %chibi-ok-L1591)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1591
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "1024"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1602",
+      "source": "(let ((%chibi-ok-L1602 #t)) (if (equal? #u8() (bytevector-copy #u8())) #t (set! %chibi-ok-L1602 #f)) %chibi-ok-L1602)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1602
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "#u8()"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1615",
+      "source": "(let ((%chibi-ok-L1615 #t)) (if (equal? #u8(8 9 10 4 5) (let ((bv (bytevector 1 2 3 4 5)))\n      (bytevector-copy! bv 0 #u8(6 7 8 9 10) 2)\n      bv)) #t (set! %chibi-ok-L1615 #f)) %chibi-ok-L1615)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1615
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "#u8(8 9 10 4 5)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1639",
+      "source": "(let ((%chibi-ok-L1639 #t)) (if (equal? #u8() (bytevector-append #u8() #u8())) #t (set! %chibi-ok-L1639 #f)) %chibi-ok-L1639)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1639
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "#u8()"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1646",
+      "source": "(let ((%chibi-ok-L1646 #t)) (if (equal? \"ABC\" (utf8->string #u8(0 #x41 #x42 #x43) 1)) #t (set! %chibi-ok-L1646 #f)) %chibi-ok-L1646)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1646
+      ],
+      "section": "6.9 Bytevectors",
+      "expected_expressions": [
+        "\"ABC\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1659",
+      "source": "(let ((%chibi-ok-L1659 #t)) (if (equal? #f (procedure? 'car)) #t (set! %chibi-ok-L1659 #f)) %chibi-ok-L1659)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1659
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1666",
+      "source": "(let ((%chibi-ok-L1666 #t)) (if (guard (%chibi-exn (else #t)) (apply +) #f) #t (set! %chibi-ok-L1666 #f)) %chibi-ok-L1666)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1666
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "an exception"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1682",
+      "source": "(let ((%chibi-ok-L1682 #t)) (if (equal? '(1 4 27 256 3125) (map (lambda (n) (expt n n)) '(1 2 3 4 5))) #t (set! %chibi-ok-L1682 #f)) %chibi-ok-L1682)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1682
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "'(1 4 27 256 3125)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1716",
+      "source": "(let ((%chibi-ok-L1716 #t)) (if (equal? #(1 4 27 256 3125) (vector-map (lambda (n) (expt n n))\n                '#(1 2 3 4 5))) #t (set! %chibi-ok-L1716 #f)) %chibi-ok-L1716)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1716
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "#(1 4 27 256 3125)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1754",
+      "source": "(let ((%chibi-ok-L1754 #t)) (if (equal? '(0 1 4 9 16) (let ((v (make-list 5)))\n  (vector-for-each\n   (lambda (i) (list-set! v i (* i i)))\n   '#(0 1 2 3 4))\n  v)) #t (set! %chibi-ok-L1754 #f)) %chibi-ok-L1754)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1754
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "'(0 1 4 9 16)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1789",
+      "source": "(let ((%chibi-ok-L1789 #t)) (if (equal? '(connect talk1 disconnect\n        connect talk2 disconnect) (let ((path '())\n          (c #f))\n      (let ((add (lambda (s)\n                   (set! path (cons s path)))))\n        (dynamic-wind\n          (lambda () (add 'connect))\n          (lambda ()\n            (add (call-with-current-continuation\n                  (lambda (c0)\n                    (set! c c0)\n                    'talk1))))\n          (lambda () (add 'disconnect)))\n        (if (< (length path) 4)\n            (c 'talk2)\n            (reverse path))))) #t (set! %chibi-ok-L1789 #f)) %chibi-ok-L1789)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1789
+      ],
+      "section": "6.10 Control Features",
+      "expected_expressions": [
+        "'(connect talk1 disconnect\n        connect talk2 disconnect)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1830",
+      "source": "(let ((%chibi-ok-L1830 #t)) (if (equal? #f (read-error? (guard (exn (else exn)) (error \"BOOM!\")))) #t (set! %chibi-ok-L1830 #f)) %chibi-ok-L1830)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1830
+      ],
+      "section": "6.11 Exceptions",
+      "expected_expressions": [
+        "#f"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1850",
+      "source": "(define something-went-wrong #f)\n(define (test-exception-handler-1 v)\n  (call-with-current-continuation\n   (lambda (k)\n     (with-exception-handler\n      (lambda (x)\n        (set! something-went-wrong (list \"condition: \" x))\n        (k 'exception))\n      (lambda ()\n        (+ 1 (if (> v 0) (+ v 100) (raise 'an-error))))))))\n(test-exception-handler-1 -1)\n(let ((%chibi-ok-L1850 #t)) (if (equal? '(\"condition: \" an-error) something-went-wrong) #t (set! %chibi-ok-L1850 #f)) %chibi-ok-L1850)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1850
+      ],
+      "section": "6.11 Exceptions",
+      "expected_expressions": [
+        "'(\"condition: \" an-error)"
+      ],
+      "setup_lines": [
+        1837,
+        1838,
+        1849
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1895",
+      "source": "(define (test-exception-handler-3 v out)\n  (guard (condition\n          (else\n           (display \"condition: \" out)\n           (write condition out)\n           (display #\\! out)\n           'exception))\n         (+ 1 (if (= v 0) (raise 'an-error) (/ 10 v)))))\n(let ((%chibi-ok-L1895 #t)) (let* ((out (open-output-string))\n       (value (test-exception-handler-3 0 out)))\n  (if (equal? 'exception value) #t (set! %chibi-ok-L1895 #f))\n  (if (equal? \"condition: an-error!\" (get-output-string out)) #t (set! %chibi-ok-L1895 #f))) %chibi-ok-L1895)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1897,
+        1898
+      ],
+      "section": "6.11 Exceptions",
+      "expected_expressions": [
+        "'exception",
+        "\"condition: an-error!\""
+      ],
+      "setup_lines": [
+        1887
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1967",
+      "source": "(let ((%chibi-ok-L1967 #t)) (if (equal? 1024 (eval '(expt 2 10) (environment '(scheme base)))) #t (set! %chibi-ok-L1967 #f)) %chibi-ok-L1967)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1967
+      ],
+      "section": "6.12 Environments and evaluation",
+      "expected_expressions": [
+        "1024"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1983",
+      "source": "(let ((%chibi-ok-L1983 #t)) (if (equal? #t (output-port? (open-output-string))) #t (set! %chibi-ok-L1983 #f)) %chibi-ok-L1983)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1983
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L1991",
+      "source": "(let ((%chibi-ok-L1991 #t)) (if (equal? #t (output-port-open? (open-output-string))) #t (set! %chibi-ok-L1991 #f)) %chibi-ok-L1991)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        1991
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2018",
+      "source": "(let ((%chibi-ok-L2018 #t)) (if (equal? #t (eof-object? (eof-object))) #t (set! %chibi-ok-L2018 #f)) %chibi-ok-L2018)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2018
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2026",
+      "source": "(let ((%chibi-ok-L2026 #t)) (if (equal? #t (eof-object? (read-line (open-input-string \"\")))) #t (set! %chibi-ok-L2026 #f)) %chibi-ok-L2026)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2026
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2049",
+      "source": "(let ((%chibi-ok-L2049 #t)) (if (equal? \"abc\" (let ((out (open-output-string)))\n      (write 'abc out)\n      (get-output-string out))) #t (set! %chibi-ok-L2049 #f)) %chibi-ok-L2049)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2049
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "\"abc\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2081",
+      "source": "(let ((%chibi-ok-L2081 #t)) (if (equal? \"c d\" (let ((out (open-output-string)))\n      (write-string \"abc def\" out 2 5)\n      (get-output-string out))) #t (set! %chibi-ok-L2081 #f)) %chibi-ok-L2081)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2081
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "\"c d\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2096",
+      "source": "(let ((%chibi-ok-L2096 #t)) (if (equal? #u8(1) (read-bytevector 3 (open-input-bytevector #u8(1)))) #t (set! %chibi-ok-L2096 #f)) %chibi-ok-L2096)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2096
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#u8(1)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2110",
+      "source": "(let ((%chibi-ok-L2110 #t)) (if (equal? #u8(6 7 8 4 5) (let ((bv (bytevector 1 2 3 4 5)))\n    (read-bytevector! bv (open-input-bytevector #u8(6 7 8 9 10)) 0 3)\n    bv)) #t (set! %chibi-ok-L2110 #f)) %chibi-ok-L2110)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2110
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#u8(6 7 8 4 5)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2142",
+      "source": "(let ((%chibi-ok-L2142 #t)) (if (equal? #u8() (let ((out (open-output-bytevector)))\n    (flush-output-port out)\n    (get-output-bytevector out))) #t (set! %chibi-ok-L2142 #f)) %chibi-ok-L2142)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2142
+      ],
+      "section": "6.13 Input and output",
+      "expected_expressions": [
+        "#u8()"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2182",
+      "source": "(let ((%chibi-ok-L2182 #t)) (if (equal? #t (read (open-input-string \"#true\"))) #t (set! %chibi-ok-L2182 #f)) %chibi-ok-L2182)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2182
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2192",
+      "source": "(define (read2 port)\n  (let* ((o1 (read port)) (o2 (read port)))\n    (cons o1 o2)))\n(let ((%chibi-ok-L2192 #t)) (if (equal? '(#f . \"8\") (read2 (open-input-string \"#false\\\"8\\\"\"))) #t (set! %chibi-ok-L2192 #f)) %chibi-ok-L2192)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2192
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'(#f . \"8\")"
+      ],
+      "setup_lines": [
+        2185
+      ]
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2199",
+      "source": "(let ((%chibi-ok-L2199 #t)) (if (equal? '1 (cadr (read (open-input-string \"#0=(1 . #0#)\")))) #t (set! %chibi-ok-L2199 #f)) %chibi-ok-L2199)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2199
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'1"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2206",
+      "source": "(let ((%chibi-ok-L2206 #t)) (if (equal? '(quasiquote (1 (unquote 2))) (read (open-input-string \"`(1 ,2)\"))) #t (set! %chibi-ok-L2206 #f)) %chibi-ok-L2206)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2206
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'(quasiquote (1 (unquote 2)))"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2215",
+      "source": "(let ((%chibi-ok-L2215 #t)) (if (equal? 'abc (read (open-input-string \"abc def\"))) #t (set! %chibi-ok-L2215 #f)) %chibi-ok-L2215)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2215
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'abc"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2223",
+      "source": "(let ((%chibi-ok-L2223 #t)) (if (equal? 'def (read (open-input-string \"; abc \\ndef\"))) #t (set! %chibi-ok-L2223 #f)) %chibi-ok-L2223)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2223
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'def"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2229",
+      "source": "(let ((%chibi-ok-L2229 #t)) (if (equal? '(a e) (read (open-input-string \"(a #;(b #;c d) e)\"))) #t (set! %chibi-ok-L2229 #f)) %chibi-ok-L2229)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2229
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "'(a e)"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2242",
+      "source": "(let ((%chibi-ok-L2242 #t)) (if (guard (%chibi-exn (else #t)) (read (open-input-string \"(#;x #;y . z)\")) #f) #t (set! %chibi-ok-L2242 #f)) %chibi-ok-L2242)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2242
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "an exception"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2249",
+      "source": "(let ((%chibi-ok-L2249 #t)) (if (equal? 7 (char->integer (read (open-input-string \"#\\\\alarm\")))) #t (set! %chibi-ok-L2249 #f)) %chibi-ok-L2249)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2249
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "7"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2255",
+      "source": "(let ((%chibi-ok-L2255 #t)) (if (equal? #x1B (char->integer (read (open-input-string \"#\\\\escape\")))) #t (set! %chibi-ok-L2255 #f)) %chibi-ok-L2255)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2255
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "#x1B"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2264",
+      "source": "(let ((%chibi-ok-L2264 #t)) (if (equal? 8 (char->integer (string-ref (read (open-input-string \"\\\"\\\\b\\\"\")) 0))) #t (set! %chibi-ok-L2264 #f)) %chibi-ok-L2264)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2264
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "8"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2270",
+      "source": "(let ((%chibi-ok-L2270 #t)) (if (equal? \"line 1\\nline 2\\n\" (read (open-input-string \"\\\"line 1\\nline 2\\n\\\"\"))) #t (set! %chibi-ok-L2270 #f)) %chibi-ok-L2270)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2270
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "\"line 1\\nline 2\\n\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2285",
+      "source": "(let ((%chibi-ok-L2285 #t)) (if (equal? \"|.|\" (let ((%chibi-out (open-output-string))) (write '|.| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2285 #f)) %chibi-ok-L2285)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2285
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "\"|.|\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2291",
+      "source": "(let ((%chibi-ok-L2291 #t)) (if (equal? \"|\\\\\\\\123|\" (let ((%chibi-out (open-output-string))) (write '|\\\\123| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2291 #f)) %chibi-ok-L2291)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2291
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "\"|\\\\\\\\123|\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2298",
+      "source": "(let ((%chibi-ok-L2298 #t)) (if (equal? \"|-i|\" (let ((%chibi-out (open-output-string))) (write '|-i| %chibi-out) (get-output-string %chibi-out))) #t (set! %chibi-ok-L2298 #f)) %chibi-ok-L2298)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2298
+      ],
+      "section": "Read syntax",
+      "expected_expressions": [
+        "\"|-i|\""
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2341",
+      "source": "(let ((%chibi-ok-L2341 #t)) (if (let* ((%chibi-z (read (open-input-string \"1\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 1 (values %chibi-z)) (if (member %chibi-repr (list \"1\")) #t #f))) #t (set! %chibi-ok-L2341 #f)) %chibi-ok-L2341)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2341
+      ],
+      "section": "Numeric syntax",
+      "expected_expressions": [
+        "1",
+        "written representation in (list \"1\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2383",
+      "source": "(let ((%chibi-ok-L2383 #t)) (if (let* ((%chibi-z (read (open-input-string \"10/2\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 5 (values %chibi-z)) (if (member %chibi-repr (list \"10/2\" \"5\")) #t #f))) #t (set! %chibi-ok-L2383 #f)) %chibi-ok-L2383)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2383
+      ],
+      "section": "Numeric syntax",
+      "expected_expressions": [
+        "5",
+        "written representation in (list \"10/2\" \"5\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2427",
+      "source": "(let ((%chibi-ok-L2427 #t)) (if (let* ((%chibi-z (read (open-input-string \"#D11\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 11 (values %chibi-z)) (if (member %chibi-repr (list \"#D11\" \"11\")) #t #f))) #t (set! %chibi-ok-L2427 #f)) %chibi-ok-L2427)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2427
+      ],
+      "section": "Numeric syntax",
+      "expected_expressions": [
+        "11",
+        "written representation in (list \"#D11\" \"11\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2433",
+      "source": "(let ((%chibi-ok-L2433 #t)) (if (let* ((%chibi-z (read (open-input-string \"#xa\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? 10 (values %chibi-z)) (if (member %chibi-repr (list \"#xa\" \"10\")) #t #f))) #t (set! %chibi-ok-L2433 #f)) %chibi-ok-L2433)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2433
+      ],
+      "section": "Numeric syntax",
+      "expected_expressions": [
+        "10",
+        "written representation in (list \"#xa\" \"10\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2439",
+      "source": "(let ((%chibi-ok-L2439 #t)) (if (let* ((%chibi-z (read (open-input-string \"#b-10\"))) (%chibi-out (open-output-string)) (%chibi-repr (begin (write %chibi-z %chibi-out) (get-output-string %chibi-out)))) (and (equal? -2 (values %chibi-z)) (if (member %chibi-repr (list \"#b-10\" \"-2\")) #t #f))) #t (set! %chibi-ok-L2439 #f)) %chibi-ok-L2439)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2439
+      ],
+      "section": "Numeric syntax",
+      "expected_expressions": [
+        "-2",
+        "written representation in (list \"#b-10\" \"-2\")"
+      ],
+      "setup_lines": []
+    }
+  ],
+  [
+    "chibi-profile.json",
+    {
+      "name": "chibi-L2526",
+      "source": "(let ((%chibi-ok-L2526 #t)) (if (equal? #t (and (memq 'r7rs (features)) #t)) #t (set! %chibi-ok-L2526 #f)) %chibi-ok-L2526)",
+      "expect": "#t",
+      "max_steps": 500000000,
+      "upstream": "chibi/r7rs-tests.scm",
+      "upstream_lines": [
+        2526
+      ],
+      "section": "6.14 System interface",
+      "expected_expressions": [
+        "#t"
+      ],
+      "setup_lines": []
+    }
+  ]
+]
