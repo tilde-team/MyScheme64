@@ -1,5 +1,6 @@
 """Execute native REPL buffer boundaries without bootstrapping Scheme."""
 from pathlib import Path
+import argparse
 import hashlib
 import json
 
@@ -7,8 +8,13 @@ from test_scheme import Machine, read_labels
 
 root = Path(__file__).resolve().parents[1]
 build = root / 'build'
-program = (build / 'myscheme.prg').read_bytes()
-labels = read_labels(build / 'myscheme.labels')
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--prg', type=Path, default=build / 'myscheme.prg')
+parser.add_argument('--labels', type=Path, default=build / 'myscheme.labels')
+parser.add_argument('--json', type=Path, default=build / 'repl-boundary-results.json')
+options = parser.parse_args()
+program = options.prg.read_bytes()
+labels = read_labels(options.labels)
 results = []
 
 
@@ -57,5 +63,6 @@ exercise('full-submission-terminator', 'repl_line', 0xC7FF,
 report = dict(program_sha256=hashlib.sha256(program).hexdigest(),
               engine='py65 NMOS 6502 / assembled REPL editor / ROM output bypassed',
               passed=len(results), total=len(results), tests=results)
-(build / 'repl-boundary-results.json').write_text(
+options.json.parent.mkdir(parents=True, exist_ok=True)
+options.json.write_text(
     json.dumps(report, indent=2) + '\n', encoding='utf-8')

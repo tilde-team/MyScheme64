@@ -138,6 +138,10 @@ Unshifted PETSCII letters are normalized to ASCII lower case for Scheme;
 shifted letters can supply uppercase. This normalization also applies
 inside typed strings. Use escapes such as `\x41;` when an exact character
 value matters. Existing source files use their actual source bytes.
+On the C64/C64U keyboard, Shift+asterisk supplies Scheme backquote. Its
+PETSCII graphics glyph is normalized to ASCII 96 before reading the form,
+including inside typed strings and character literals. The left-arrow key
+supplies underscore (ASCII 95). The displayed glyphs remain C64 glyphs.
 The KERNAL screen editor handles ordinary current-line editing before
 Return. Do not assume a command history or multi-line editing facility.
 

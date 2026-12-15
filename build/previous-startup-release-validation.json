@@ -1,0 +1,168 @@
+{
+  "release": "2026-12-14 startup update",
+  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+  "turbo_program_sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648",
+  "native_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
+  "program_bytes": 50332,
+  "turbo_program_bytes": 50416,
+  "native_end": 45886,
+  "compiler": "64tass 1.60.3243",
+  "target": "6510 C64/Ultimate with 16 MiB REU",
+  "physical_Ultimate_turbo_tested": false,
+  "all_calculation_and_rendering_on_C64": true,
+  "complete_gnuplot_compatibility": false,
+  "verified_disk_image": "myscheme-fast.d64",
+  "disk_roundtrip_matches_both_tested_binaries": true,
+  "authored_scheme_cases": 717,
+  "independent_exact16_ASCII_baseline_groups": 702,
+  "floating_point_cases": 104,
+  "graphics_cases": 50,
+  "plotting_cases": 38,
+  "timing_scheme_cases": 29,
+  "bootstrap_index_scheme_cases": 5,
+  "startup": {
+    "engine": "VICE x64sc PAL / actual BASIC SYS to first keyboard request",
+    "previous_program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+    "before_cycles": 1437470497,
+    "after_cycles": 871334753,
+    "fewer_cycles_percent": 39.38416441808892,
+    "same_clock_speedup": 1.6497339191978724,
+    "excludes_file_transfer": true
+  },
+  "heap_cache": {
+    "c64_start": 47104,
+    "pages": 8,
+    "page_bytes": 256
+  },
+  "bootstrap_binding_index": {
+    "reu_start": 16121856,
+    "bytes": 65536
+  },
+  "reports": [
+    {
+      "report": "build/startup-authored-results.json",
+      "passed": 717,
+      "total": 717,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "a78465892a09a24a8afa76b4b50d8f431dabcb670ad654b252dfcdfe956d8cb5",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / four parallel groups"
+    },
+    {
+      "report": "build/startup-chibi-results.json",
+      "passed": 702,
+      "total": 702,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "ec68998f1b55f173a371c3d0426d56a7dfc4b9cca49f32be0c34c5dc8b24d0b5",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
+    },
+    {
+      "report": "build/startup-extended-results.json",
+      "passed": 221,
+      "total": 221,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "fcae860fad9389c9dba6b39ca9b979164b3e52dbfd15bf00ed1a81d4007338ef",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
+    },
+    {
+      "report": "build/startup-bootstrap-index-scheme-results.json",
+      "passed": 5,
+      "total": 5,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "953e61b94446d74c11210a05eb2e95204ce3183039c08a0ee232adba28d84a6c",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
+    },
+    {
+      "report": "build/startup-runtime-init-results.json",
+      "passed": 9,
+      "total": 9,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "12550fa6e249c3aaecfc6726635da5ec4c319ce7800549dc636f34e29f835a1d",
+      "engine": "py65 NMOS 6502 / assembled runtime initializer / modeled 16 MiB REU"
+    },
+    {
+      "report": "build/startup-gc-graph-results.json",
+      "passed": 3,
+      "total": 3,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "9501595a68133e7b06dddd52d60ca1d037c73c83e51f2f982e1e78e31a3b4fa7",
+      "engine": "py65 NMOS 6502 / assembled collector / modeled 16 MiB REU DMA"
+    },
+    {
+      "report": "build/startup-heap-cache-results.json",
+      "passed": 7,
+      "total": 7,
+      "program_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
+      "report_sha256": "7e59372d5628c7c149f38b5adc5615ee0bbff03d0c54bcc43d05cfebcce12f77",
+      "engine": "py65 NMOS6502 / actual assembled cache / modeled 16 MiB REU DMA"
+    },
+    {
+      "report": "build/startup-bootstrap-index-native-results.json",
+      "passed": 8,
+      "total": 8,
+      "program_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
+      "report_sha256": "264e620e9bc7d68f2ec4c6a775cb83e594430b5ebf168b296b8f214f77e2222f",
+      "engine": "py65 NMOS6502 / assembled binding index and GC / 16 MiB REU"
+    },
+    {
+      "report": "build/startup-loader-turbo-results.json",
+      "passed": 17,
+      "total": 17,
+      "program_sha256": null,
+      "report_sha256": "9299179de7799fafd3881378178a0f0066160b5281c964350c72a91a0a9c5f15",
+      "engine": "py65 NMOS 6502 / actual loader assembly / modeled Ultimate registers and REU"
+    },
+    {
+      "report": "build/startup-turbo-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648",
+      "report_sha256": "e9ff1f5fe54a19e69b70715c4e1d82dfe98e02efed3256366d73cb47089bae8b",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/startup-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "b9b2bd50ce5707f7d3f99cf3cb6a190cdd046af88efbe082e6b3da5c9e1bff5f",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/startup-disk-results.json",
+      "passed": 13,
+      "total": 13,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "cab29ca7b80f01711d7b3e721af138fe241555222f37f064a2355854583dcc63",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
+    },
+    {
+      "report": "build/startup-disk-raw-results.json",
+      "passed": 3,
+      "total": 3,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "50bb613facc44440d47c598f80c2d0f2c3d4bf95ee47c9494d1ec23c6d09b90b",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
+    },
+    {
+      "report": "build/startup-viewer-results.json",
+      "passed": 4,
+      "total": 4,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "04f1071c88a2885bf263d0885e42cd47a77fbdf643165f389ab1774c7b47beee",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
+    },
+    {
+      "report": "build/startup-disk-roundtrip-results.json",
+      "passed": 5,
+      "total": 5,
+      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+      "report_sha256": "76232875ccb8e35ff278c09563a89f5a4367355400a9b98d3d2748071e45aa54",
+      "engine": "VICE c1541 / D64 creation and byte-exact extraction"
+    }
+  ],
+  "usage_guide": {
+    "note": "The included PDF documents the previous timing release; current startup settings are in docs/STARTUP.md."
+  },
+  "rebuild_in_MyScheme_matches_tested_binary": true,
+  "rebuilt_labels_semantically_match": true
+}

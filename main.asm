@@ -47,6 +47,13 @@ repl_read:
     beq repl_line
     cmp #20
     beq repl_delete
+    ; Shift+* is PETSCII $C0. Translate it to Scheme's ASCII backquote.
+    ; Source files bypass this interactive keyboard normalization.
+    cmp #$c0
+    bne repl_letters
+    lda #$60
+    jmp repl_store
+repl_letters:
     ; PETSCII shifted upper case is normalized to Scheme ASCII lower case.
     cmp #$c1
     bcc repl_ascii

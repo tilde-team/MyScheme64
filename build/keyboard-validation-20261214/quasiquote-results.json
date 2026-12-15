@@ -1,0 +1,134 @@
+{
+  "passed": 15,
+  "total": 15,
+  "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+  "suite_sha256": {
+    "tests\\syntax.json": "50cf27690d71dd0392def2da628892509d372903f93f14c408c75b13b78408a5",
+    "tests\\r7rs-required.json": "7fba987210db8981e683bf4b9859918bd98f3cd4c44b770501fa4eb04fad9704"
+  },
+  "case_selector": "quasiquote",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 2.068,
+  "tests": [
+    {
+      "name": "quasiquote-ordinary",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(list 3 4)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-unquote-top",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "42",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-unquote-dotted-tail",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a . 42)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-list-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a b c d)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-empty-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a b)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-only-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-nested-level",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a (quasiquote (b (unquote (+ 1 2)) (unquote 7))) 11)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-nested-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(a (quasiquote (b (unquote-splicing (quote (c d))))))",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-shadowed-procedures",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2 3 4)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-unquote-side-effects",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "(1 2)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-splice-not-list",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-splice-as-whole",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-unquote-arity",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "quasiquote-circular-splice",
+      "suite": "syntax.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "r7rs-quasiquote",
+      "suite": "r7rs-required.json",
+      "passed": true,
+      "actual": "(answer 42)",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

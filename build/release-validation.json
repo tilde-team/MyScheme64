@@ -1,32 +1,32 @@
 {
-  "release": "2026-12-14 startup update",
-  "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-  "turbo_program_sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648",
-  "native_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
-  "program_bytes": 50332,
-  "turbo_program_bytes": 50416,
-  "native_end": 45886,
+  "release": "2026-12-14 Shift+asterisk keyboard shortcut",
+  "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+  "turbo_program_sha256": "9b3549e9f7be77d33c1d049ed3915541a4fe371c19aba32c3b54bbfc8c05551b",
+  "native_sha256": "5babcbb63ccd00f7d8481f821e3b97d5fa2ff0d9f50c6a1dba7e6ed1b825c6f3",
+  "program_bytes": 50314,
+  "turbo_program_bytes": 50398,
+  "native_end": 45896,
   "compiler": "64tass 1.60.3243",
   "target": "6510 C64/Ultimate with 16 MiB REU",
-  "physical_Ultimate_turbo_tested": false,
   "all_calculation_and_rendering_on_C64": true,
+  "physical_Ultimate_turbo_tested": false,
   "complete_gnuplot_compatibility": false,
   "verified_disk_image": "myscheme-fast.d64",
   "disk_roundtrip_matches_both_tested_binaries": true,
-  "authored_scheme_cases": 717,
-  "independent_exact16_ASCII_baseline_groups": 702,
-  "floating_point_cases": 104,
-  "graphics_cases": 50,
-  "plotting_cases": 38,
-  "timing_scheme_cases": 29,
-  "bootstrap_index_scheme_cases": 5,
+  "keyboard": {
+    "petscii": 192,
+    "ascii": 96,
+    "scope": "interactive REPL only",
+    "shift_asterisk_is_backquote": true,
+    "source_file_bytes_preserved": true
+  },
   "startup": {
     "engine": "VICE x64sc PAL / actual BASIC SYS to first keyboard request",
     "previous_program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
     "before_cycles": 1437470497,
-    "after_cycles": 871334753,
-    "fewer_cycles_percent": 39.38416441808892,
-    "same_clock_speedup": 1.6497339191978724,
+    "after_cycles": 871113777,
+    "fewer_cycles_percent": 39.39953697707091,
+    "same_clock_speedup": 1.6501524082772026,
     "excludes_file_transfer": true
   },
   "heap_cache": {
@@ -40,128 +40,62 @@
   },
   "reports": [
     {
-      "report": "build/startup-authored-results.json",
-      "passed": 717,
-      "total": 717,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "a78465892a09a24a8afa76b4b50d8f431dabcb670ad654b252dfcdfe956d8cb5",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU / four parallel groups"
+      "report": "build/keyboard-keyboard-results.json",
+      "passed": 11,
+      "total": 11,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "62adb1e658e4a95345ce3b171b1c32e9559a95f75d5af45fb05f61bcbc8e7cb8",
+      "engine": "VICE x64sc / actual C64 ROM keyboard editor, native REPL and evaluation / 16 MiB REU"
     },
     {
-      "report": "build/startup-chibi-results.json",
-      "passed": 702,
-      "total": 702,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "ec68998f1b55f173a371c3d0426d56a7dfc4b9cca49f32be0c34c5dc8b24d0b5",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
-    },
-    {
-      "report": "build/startup-extended-results.json",
-      "passed": 221,
-      "total": 221,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "fcae860fad9389c9dba6b39ca9b979164b3e52dbfd15bf00ed1a81d4007338ef",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
-    },
-    {
-      "report": "build/startup-bootstrap-index-scheme-results.json",
-      "passed": 5,
-      "total": 5,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "953e61b94446d74c11210a05eb2e95204ce3183039c08a0ee232adba28d84a6c",
+      "report": "build/keyboard-quasiquote-results.json",
+      "passed": 15,
+      "total": 15,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "953306977abe6ffc45a9dbc1cae67d16ac31bb68a1aa4baf4f700f7e557ed9f8",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU"
     },
     {
-      "report": "build/startup-runtime-init-results.json",
-      "passed": 9,
-      "total": 9,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "12550fa6e249c3aaecfc6726635da5ec4c319ce7800549dc636f34e29f835a1d",
-      "engine": "py65 NMOS 6502 / assembled runtime initializer / modeled 16 MiB REU"
-    },
-    {
-      "report": "build/startup-gc-graph-results.json",
-      "passed": 3,
-      "total": 3,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "9501595a68133e7b06dddd52d60ca1d037c73c83e51f2f982e1e78e31a3b4fa7",
-      "engine": "py65 NMOS 6502 / assembled collector / modeled 16 MiB REU DMA"
-    },
-    {
-      "report": "build/startup-heap-cache-results.json",
+      "report": "build/keyboard-repl-boundary-results.json",
       "passed": 7,
       "total": 7,
-      "program_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
-      "report_sha256": "7e59372d5628c7c149f38b5adc5615ee0bbff03d0c54bcc43d05cfebcce12f77",
-      "engine": "py65 NMOS6502 / actual assembled cache / modeled 16 MiB REU DMA"
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "7a9955fbabd3ea06469d138af0c8e73bf6d48c292e2397560d43c455f6bf4129",
+      "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed"
     },
     {
-      "report": "build/startup-bootstrap-index-native-results.json",
-      "passed": 8,
-      "total": 8,
-      "program_sha256": "78a299b2cd9630565580b6bb3af740963c801f86a09cdc671140bd39e714a3b9",
-      "report_sha256": "264e620e9bc7d68f2ec4c6a775cb83e594430b5ebf168b296b8f214f77e2222f",
-      "engine": "py65 NMOS6502 / assembled binding index and GC / 16 MiB REU"
-    },
-    {
-      "report": "build/startup-loader-turbo-results.json",
-      "passed": 17,
-      "total": 17,
-      "program_sha256": null,
-      "report_sha256": "9299179de7799fafd3881378178a0f0066160b5281c964350c72a91a0a9c5f15",
-      "engine": "py65 NMOS 6502 / actual loader assembly / modeled Ultimate registers and REU"
-    },
-    {
-      "report": "build/startup-turbo-loader-results.json",
+      "report": "build/keyboard-loader-results.json",
       "passed": 1,
       "total": 1,
-      "program_sha256": "d8d17a2af48fd856b3b5243dc25b2c10f94792fafdfed6398912390bca9d1648",
-      "report_sha256": "e9ff1f5fe54a19e69b70715c4e1d82dfe98e02efed3256366d73cb47089bae8b",
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "a07036e75fa3a65af9116d9fb910f8a287954275c704acb1d46d40fb67c7af53",
       "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
     },
     {
-      "report": "build/startup-loader-results.json",
+      "report": "build/keyboard-turbo-loader-results.json",
       "passed": 1,
       "total": 1,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "b9b2bd50ce5707f7d3f99cf3cb6a190cdd046af88efbe082e6b3da5c9e1bff5f",
+      "program_sha256": "9b3549e9f7be77d33c1d049ed3915541a4fe371c19aba32c3b54bbfc8c05551b",
+      "report_sha256": "43d8403d86ef5d81b1c25e8edd10cab9fc118f69f4af159067ab84359ae6272f",
       "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
     },
     {
-      "report": "build/startup-disk-results.json",
-      "passed": 13,
-      "total": 13,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "cab29ca7b80f01711d7b3e721af138fe241555222f37f064a2355854583dcc63",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
-    },
-    {
-      "report": "build/startup-disk-raw-results.json",
-      "passed": 3,
-      "total": 3,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "50bb613facc44440d47c598f80c2d0f2c3d4bf95ee47c9494d1ec23c6d09b90b",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
-    },
-    {
-      "report": "build/startup-viewer-results.json",
-      "passed": 4,
-      "total": 4,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "04f1071c88a2885bf263d0885e42cd47a77fbdf643165f389ab1774c7b47beee",
-      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
-    },
-    {
-      "report": "build/startup-disk-roundtrip-results.json",
+      "report": "build/keyboard-disk-roundtrip-results.json",
       "passed": 5,
       "total": 5,
-      "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
-      "report_sha256": "76232875ccb8e35ff278c09563a89f5a4367355400a9b98d3d2748071e45aa54",
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "bd549325d480999b06825d1fd23534c115c3d22e6606eefa6bbe23e55e448264",
       "engine": "VICE c1541 / D64 creation and byte-exact extraction"
     }
   ],
+  "prior_release_validation": {
+    "report": "build/previous-startup-release-validation.json",
+    "report_sha256": "78ddf2f22cb208f1dfce33431a423c0b33644db87ac611273a18276f0935d375",
+    "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+    "note": "The full 1645 Scheme-case regression and previous component reports belong to the prior startup build. Current keyboard-only changes have the fresh focused reports listed above."
+  },
   "usage_guide": {
-    "note": "The included PDF documents the previous timing release; current startup settings are in docs/STARTUP.md."
+    "note": "The included PDF documents the earlier timing release; current keyboard notes are in README.md and docs/guide-core.md."
   },
   "rebuild_in_MyScheme_matches_tested_binary": true,
   "rebuilt_labels_semantically_match": true

@@ -77,7 +77,7 @@ Scheme keyboard request, gives:
 | Build | C64 cycles |
 | --- | ---: |
 | Previous timing release (`02189e31`) | 1,437,470,497 |
-| Startup update (`be265dbf`) | 871,334,753 |
+| Startup update with keyboard shortcut (`046c751b`) | 871,113,777 |
 
 This is **39.4% fewer startup cycles**, or about 1.65 times the startup
 throughput at the same clock rate. File-transfer time is excluded. These

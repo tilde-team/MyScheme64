@@ -52,6 +52,11 @@ decompression. See [startup settings and measurements](docs/STARTUP.md).
 At `>` enter complete forms and press Return. Unclosed parentheses,
 strings, escaped identifiers, and block comments continue across lines.
 
+On the C64/C64U keyboard, **Shift+\*** enters Scheme backquote (quasiquote).
+The C64 font still displays its graphics glyph, but MyScheme reads ASCII
+backtick. The **left-arrow key** supplies underscore. These conversions
+apply to interactive keyboard input; source files retain their source bytes.
+
 ## Floating point
 
 ```scheme

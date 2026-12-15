@@ -1,0 +1,122 @@
+[
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-ordinary",
+      "source": "`(list ,(+ 1 2) 4)",
+      "expect": "(list 3 4)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-top",
+      "source": "`,(+ 20 22)",
+      "expect": "42"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-dotted-tail",
+      "source": "`(a . ,(+ 40 2))",
+      "expect": "(a . 42)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-list-splice",
+      "source": "`(a ,@'(b c) d)",
+      "expect": "(a b c d)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-empty-splice",
+      "source": "`(a ,@'() b)",
+      "expect": "(a b)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-only-splice",
+      "source": "`(,@'(1 2))",
+      "expect": "(1 2)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-nested-level",
+      "source": "`(a `(b ,(+ 1 2) ,,(+ 3 4)) ,(+ 5 6))",
+      "expect": "(a (quasiquote (b (unquote (+ 1 2)) (unquote 7))) 11)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-nested-splice",
+      "source": "`(a `(b ,@'(c d)))",
+      "expect": "(a (quasiquote (b (unquote-splicing (quote (c d))))))"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-shadowed-procedures",
+      "source": "(let ((cons #f) (append #f)) `(1 ,@'(2 3) 4))",
+      "expect": "(1 2 3 4)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-side-effects",
+      "source": "(define n 0) `(,(begin (set! n (+ n 1)) n) ,(begin (set! n (+ n 1)) n))",
+      "expect": "(1 2)"
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-splice-not-list",
+      "source": "`(a ,@42 b)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-splice-as-whole",
+      "source": "`,@'(1 2)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-unquote-arity",
+      "source": "`(unquote 1 2)",
+      "error": true
+    }
+  ],
+  [
+    "syntax.json",
+    {
+      "name": "quasiquote-circular-splice",
+      "source": "(let ((x (cons 1 '()))) (set-cdr! x x) `(,@x))",
+      "error": true
+    }
+  ],
+  [
+    "r7rs-required.json",
+    {
+      "name": "r7rs-quasiquote",
+      "source": "`(answer ,(+ 20 22))",
+      "expect": "(answer 42)"
+    }
+  ]
+]
