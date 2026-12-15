@@ -1,0 +1,26 @@
+{
+  "pages": 60,
+  "rendered_pages": 60,
+  "contact_sheets": 4,
+  "reviewed_all_page_layouts": true,
+  "new_performance_pages": [
+    52,
+    53
+  ],
+  "encoding_issues": 0,
+  "page_bound_overflows": 0,
+  "render_tool": "Poppler pdftoppm",
+  "text_check_tool": "PyMuPDF",
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "pdf_sha256": "02947dcba44dd02e3f379ebf7890ede24b45425d4e3a8653978847ec0388e89b",
+  "pdf_bytes": 287854,
+  "issues": [],
+  "visually_reviewed_pages": 60,
+  "full_size_reviewed_pages": [
+    52,
+    53,
+    59
+  ],
+  "validation_report_sets": 22,
+  "total_checks": 1812
+}

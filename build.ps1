@@ -44,7 +44,8 @@ try {
             'base-more', 'bootstrap-index', 'conformance-audit', 'console-encoding', 'control', 'core', 'data',
             'derived', 'gc', 'heap', 'libraries', 'macros', 'numeric-read',
             'ports', 'r7rs-required', 'reader', 'reu',
-            'runtime', 'syntax', 'float', 'graphics', 'plotting', 'time'
+            'runtime', 'syntax', 'float', 'graphics', 'plotting',
+            'plotting-performance', 'plotting-grid-memory', 'time'
         )) {
             $testArguments += @('--tests', (Join-Path 'tests' ($suite + '.json')))
         }

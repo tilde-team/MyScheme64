@@ -135,6 +135,12 @@ each key advances to the next calculation, and the prompt returns after
 the final chart. Progress messages appear between pictures. In the supplied
 Windows VICE configuration, **Alt+W** toggles warp to speed up calculations.
 
+Rendering caches coordinate transforms and shared mesh vertices, and native
+drawing batches bitmap-byte updates and horizontal spans. Public drawing
+calls commit their changes before returning. See [plotting benchmarks and
+performance settings](docs/PLOTTING-PERFORMANCE.md) for measured comparisons,
+memory tradeoffs, and the distinction between VICE cycles and Ultimate timing.
+
 ## Ultimate turbo option
 
 Enable software control in the Ultimate's Turbo Mode menu first. On a

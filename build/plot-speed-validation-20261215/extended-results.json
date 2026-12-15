@@ -1,0 +1,1534 @@
+{
+  "passed": 166,
+  "total": 166,
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "suite_sha256": {
+    "build\\plot-speed-validation-20261215\\extended-suite.json": "3350725bd5eee84bb3a861198f9482caef60e6c595b523b18ea44609d5dbfc82"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards",
+  "seconds": 218.001,
+  "timing_note": "Sum of completed-prefix duration and parallel-shard duration; orchestration gap excluded.",
+  "source_reports": [
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\extended-corrected\\part-1\\results.json",
+      "sha256": "8929e3f440a6b442c5ab34209192f9474d698fad12e256d3b595d901df99b5cd",
+      "selected_indices": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\extended-corrected\\part-2\\results.json",
+      "sha256": "5317627f478c7086f7131f8665ca3bf4b82ac045d8833cba2e9e56b4a83feb15",
+      "selected_indices": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49,
+        53,
+        57,
+        61,
+        65,
+        69,
+        73,
+        77,
+        81,
+        85,
+        89,
+        93,
+        97,
+        101,
+        105,
+        109,
+        113,
+        117,
+        121,
+        125,
+        129,
+        133,
+        137,
+        141,
+        145,
+        149,
+        153,
+        157,
+        161,
+        165
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\extended-corrected\\part-3\\results.json",
+      "sha256": "8fcb790a072dfaea0228e5bfb42b9e2fb8d506d0dc98af033ed8c4115a92f74c",
+      "selected_indices": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        126,
+        130,
+        134,
+        138,
+        142,
+        146,
+        150,
+        154,
+        158,
+        162
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\extended-corrected\\part-4\\results.json",
+      "sha256": "3be73cbad3f1999e0b11b012b2c3aa377122fa304850241bc281f39003db6dc5",
+      "selected_indices": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47,
+        51,
+        55,
+        59,
+        63,
+        67,
+        71,
+        75,
+        79,
+        83,
+        87,
+        91,
+        95,
+        99,
+        103,
+        107,
+        111,
+        115,
+        119,
+        123,
+        127,
+        131,
+        135,
+        139,
+        143,
+        147,
+        151,
+        155,
+        159,
+        163
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "float/float-reader-decimal",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-leading-dot",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-negative",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-exponent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-inexact-prefix",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-inexact-hex",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-inexact-prefix-order",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-inexact-ratio",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-default-ratio",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-exact-preserved",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-reader-hex-ratio",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-add-mixed",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-subtract-mixed",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-subtract-unary",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-multiply-mixed",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-divide-inexact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-divide-exact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-division-many",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-division-unary",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-compare-negative",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-compare-all",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-tower-predicates",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-type-predicates",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integral",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-convert-inexact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-convert-exact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-fraction-restriction",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-large-restriction",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-overflow-preserved",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exact-cancellation-preserved",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-absolute",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-sign-tests",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-floor-ceiling",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-truncate",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-round-ties-even",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-parity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-minmax",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-quotient-remainder",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-division-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-gcd-lcm",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-fraction-parts",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-eqv-exactness",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-print-reader-roundtrip-simple",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-format-preserves-inexact",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-string-number",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-string-number-radix",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-sqrt",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-sin",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-cos",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-tan",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan2-second",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan2-third",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-atan2-fourth",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-asin",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-acos",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-log",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-log-base",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exp",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-fractional",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-negative",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-negative-base",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-rationalize",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-finite-predicates",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-inexact-library",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-zero-divisor-handler-restores",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-domain-handler-restores",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-overflow-handler-restores",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-sqrt",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-sin",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-exp",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-literal",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-large",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-roundtrip-small",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-roundtrip-tiny-result",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-roundtrip-large-result",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-radix-2",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-roundtrip-radix-8",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-roundtrip-radix-16",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-zero-large-exponent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-negative-zero-large-exponent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-display-short",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(\"1.25\" \"1\" \"42\")",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-zero-negative-domain",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-expt-negative-fraction-domain",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-display-alias",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-numeric-library",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-integral-precision",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-parity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-mantissa-cancellation",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-decimal-fraction-cancellation",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-exponent-underflow",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-roundtrip-legacy-rom-integer",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-quotient",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-remainder",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-modulo-signs",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-floor-quotient",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-truncate-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-floor-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-large-integer-gcd",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-integer-quotient-representation-limit",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-minmax-exact-boundaries",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-minmax-mixed-ties",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "float/float-minmax-type-errors",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "float/float-sign-boundaries-and-type-errors",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-library-registration",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-jiffy-exact-profile",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-jiffy-monotonic",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-clock-starts-unset",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-current-second-unset-restriction",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-set-current-second",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-reset-calendar-clock",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-calendar-set-does-not-reset-jiffy",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-calendar-nonnumeric-error",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-macro-normal-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-call-normal-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-expression-evaluated-once",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(1 42 #t)",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-preserves-zero-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-preserves-multiple-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-call-preserves-multiple-values",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-macro-hygiene",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-body-lexical-environment",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-exception-propagates-without-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-continuation-escape-without-report",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-nested-reports",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-continuation-reentry-reports-again",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-custom-library-prefix",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-standard-library-excludes-macro",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "time/time-macro-missing-expression",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-macro-requires-one-expression",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 10,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-call-requires-procedure",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 2,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-current-jiffy-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-jiffy-rate-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "time/time-current-second-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-library-registration",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-library-isolated-environment",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-snapshot-keys-and-invariants",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "heap/heap-individual-counter-ranges",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-allocation-consumes-free-cells",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "heap/heap-gc-reclaims-cleared-vector-elements",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "heap/heap-gc-counter-increments",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap/heap-scalar-statistics-do-not-force-gc",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap/heap-snapshot-survives-allocations-and-gc",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "heap/heap-gc-return-range",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap/heap-total-cells-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-free-cells-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-used-cells-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-gc-count-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-stats-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-type-counts-match-coherent-snapshot",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "heap/heap-byte-counters-cover-full-capacity-without-overflow",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-by-type-locates-vector-header-and-backing-pairs",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "heap/heap-by-type-locates-string-text-storage",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "heap/heap-type-report-survives-later-collection",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "heap/heap-by-type-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-total-bytes-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-free-bytes-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap/heap-used-bytes-arity",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "bootstrap-index/all-bootstrap-root-bindings-have-index-locations",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "bootstrap-index/root-definition-after-child-miss",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "bootstrap-index/child-definition-shadows-indexed-parent",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "bootstrap-index/indexed-root-alias-is-readable",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "bootstrap-index/indexed-root-alias-is-readonly",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "",
+      "error": 1,
+      "garbage_collections": 0
+    },
+    {
+      "name": "console-encoding/underscore-text-port-preserves-ascii",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(95 95 95)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "console-encoding/underscore-current-output-port-preserves-ascii",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(95 95 95)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "console-encoding/underscore-and-petscii-bytevector-values-stay-distinct",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "#u8(95 164)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "console-encoding/underscore-symbol-string-roundtrip-remains-ascii",
+      "suite": "extended-suite.json",
+      "passed": true,
+      "actual": "(#t (97 95 98))",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

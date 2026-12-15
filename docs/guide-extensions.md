@@ -850,6 +850,39 @@ Ultimate turbo help execution speed; neither increases the number of
 Scheme object handles. Begin with about 24 curve samples, 5 by 5 grids, and
 a few contour levels. Increase them only after checking the result.
 
+The optimized renderer combines adjacent pixels in a cached bitmap byte and
+updates horizontal spans by byte. Every public drawing call commits its
+pending changes before returning. Plot rendering also caches coordinate
+transforms for that render and projects each mesh vertex once. Changing a
+scene's options or data takes effect on the next render. Shared wireframe
+edges are still drawn in both original directions, preserving their
+Bresenham pixel patterns.
+
+The transform and projected-vertex caches use additional temporary heap
+cells. Large grids can therefore need more working memory while rendering,
+even though they perform fewer repeated calculations. Reduce grid dimensions
+if rendering raises a storage error. Benchmark cases, measured speedups,
+bitmap comparisons, and limitations are in
+[Plotting performance](PLOTTING-PERFORMANCE.md).
+
+The four chart-rendering benchmarks recorded speedups of 1.25x to 2.44x
+in PAL VICE cycle counts. The separate sampling workload was essentially
+unchanged. These measurements do not establish physical Ultimate wall-clock
+speedups.
+
+For an existing scene named `p`, measure rendering separately from waiting
+for a key:
+
+```scheme
+(import (myscheme time) (myscheme graphics))
+(time (begin (plot-render! p) #t))
+(graphics-show!)
+```
+
+Returning `#t` avoids printing the full plot object after the timed call.
+Use `graphics-show!` again to redisplay the unchanged framebuffer;
+`plot-show!` renders the scene again before displaying it.
+
 The REU framebuffer does not consume the Scheme object heap, but plot
 scenes, sampled numbers, lists, vectors, and temporary calculation frames
 do. Reuse a small grid for several views rather than constructing several
@@ -870,10 +903,3 @@ largest allowed grid will fit in the remaining heap.
 | A chart exhausts storage | Reduce samples, grid dimensions, contour levels, or retained series. Turbo changes speed, not heap capacity. |
 | `turbo-supported?` is false in VICE | Expected for ordinary C64 VICE. Use emulator warp for faster calculation. |
 | A gnuplot command is unrecognized | Use the Scheme plotting API; the gnuplot command language is not implemented. |
-
-These chapters describe the shipped implementation. The focused release
-checks passed 104 floating-point cases, 50 graphics cases, 38 plotting cases,
-and four display-preservation checks on VICE with the 16 MiB REU. The native
-four-panel gallery was also rendered on the emulated VIC and returned to
-Scheme after a keyboard event. These results are regression evidence,
-not formal certification or a physical Ultimate hardware test.

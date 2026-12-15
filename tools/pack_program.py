@@ -1,7 +1,7 @@
 """Wrap native 6510 code and Scheme bootstrap in one REU-loading PRG."""
 from pathlib import Path
 import argparse,hashlib,json,subprocess,os
-from lzpack import compress,decompress
+from lzpack import compress,compress_optimized,decompress
 import huffpack
 from build_labels import read_labels
 
@@ -30,6 +30,11 @@ def main():
             packed=huffpack.compress(plain)
             assert huffpack.decompress(packed)==plain
             choices.append(packed)
+    plain=compress_optimized(payload)
+    assert decompress(plain,65535)==payload
+    optimized=huffpack.compress(plain)
+    assert huffpack.decompress(optimized)==plain
+    choices.append(optimized)
     packed=min(choices,key=len)
     scheme=(ROOT/'build/prelude.pack').read_bytes()
     (out/'native.pack').write_bytes(packed)

@@ -1,0 +1,36 @@
+{
+  "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+  "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed",
+  "passed": 7,
+  "total": 7,
+  "tests": [
+    {
+      "name": "character-before-last-page",
+      "passed": true
+    },
+    {
+      "name": "last-payload-character",
+      "passed": true
+    },
+    {
+      "name": "reject-character-in-terminator-slot",
+      "passed": true
+    },
+    {
+      "name": "reject-character-at-cache",
+      "passed": true
+    },
+    {
+      "name": "last-continuation-newline",
+      "passed": true
+    },
+    {
+      "name": "reject-continuation-in-terminator-slot",
+      "passed": true
+    },
+    {
+      "name": "full-submission-terminator",
+      "passed": true
+    }
+  ]
+}

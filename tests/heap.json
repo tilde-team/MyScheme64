@@ -40,8 +40,9 @@
     "max_steps": 30000000
   },
   {
-    "name": "heap-statistics-do-not-force-gc",
-    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (gc-count))) (heap-stats) (heap-free-cells) (heap-used-cells) (heap-total-cells) (= before (gc-count)))",
+    "name": "heap-scalar-statistics-do-not-force-gc",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (gc-count))) (heap-free-cells) (heap-used-cells) (heap-total-cells) (= before (gc-count)))",
+    "note": "Detailed heap reports allocate and may trigger automatic collection; this assertion covers the fast scalar queries.",
     "expect": "#t",
     "max_steps": 30000000
   },

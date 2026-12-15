@@ -1,0 +1,44 @@
+[
+  {
+    "name": "graphics-spans-lines-text",
+    "setup": "(import (scheme base) (myscheme graphics)) (graphics-open) (graphics-clear 0) (gc)",
+    "source": "(fill-rectangle! 8 8 159 71) (fill-rectangle! 20 20 100 50 0) (do ((y 80 (+ y 8))) ((>= y 152)) (draw-line! 8 y 311 y)) (draw-line! 8 8 311 151) (graphics-text! 8 168 \"PLOTTING BENCHMARK\") #t",
+    "expect_bitmap_nonzero": true,
+    "setup_explicit_gc": true
+  },
+  {
+    "name": "sample-sine-24",
+    "setup": "(import (scheme base) (scheme inexact) (myscheme plot) (myscheme graphics)) (graphics-open) (graphics-clear 0) (define p (make-plot -3.2 3.2 -1.2 1.2)) (gc)",
+    "source": "(plot-function! p sin -3.14 3.14 24) #t",
+    "expect_bitmap_nonzero": false,
+    "setup_explicit_gc": true
+  },
+  {
+    "name": "render-sine-24-axes",
+    "setup": "(import (scheme base) (scheme inexact) (myscheme plot) (myscheme graphics)) (define p (make-plot -3.2 3.2 -1.2 1.2 '((title . \"SINE\") (grid . #t)))) (plot-function! p sin -3.14 3.14 24) (gc)",
+    "source": "(plot-render! p) #t",
+    "expect_bitmap_nonzero": true,
+    "setup_explicit_gc": true
+  },
+  {
+    "name": "render-wireframe-5x5",
+    "setup": "(import (scheme base) (myscheme plot) (myscheme graphics)) (define g (plot-grid (lambda (x y) (- (* x x) (* y y))) -2 2 -2 2 5 5)) (define p (make-plot -2 2 -2 2 '((axes . #f)))) (plot-wireframe! p g '((azimuth . 45) (elevation . 30))) (gc)",
+    "source": "(plot-render! p) #t",
+    "expect_bitmap_nonzero": true,
+    "setup_explicit_gc": true
+  },
+  {
+    "name": "render-contour-5x5-three-levels",
+    "setup": "(import (scheme base) (myscheme plot) (myscheme graphics)) (define g (plot-grid (lambda (x y) (+ (* x x) (* y y))) -2 2 -2 2 5 5)) (define p (make-plot -2 2 -2 2 '((axes . #f)))) (plot-contour! p g '(1 3 5)) (gc)",
+    "source": "(plot-render! p) #t",
+    "expect_bitmap_nonzero": true,
+    "setup_explicit_gc": true
+  },
+  {
+    "name": "render-surface-5x5",
+    "setup": "(import (scheme base) (myscheme plot) (myscheme graphics)) (define g (plot-grid (lambda (x y) (- (* x x) (* y y))) -2 2 -2 2 5 5)) (define p (make-plot -2 2 -2 2 '((axes . #f)))) (plot-surface! p g '((azimuth . 45) (elevation . 30) (mesh . #t))) (gc)",
+    "source": "(plot-render! p) #t",
+    "expect_bitmap_nonzero": true,
+    "setup_explicit_gc": true
+  }
+]

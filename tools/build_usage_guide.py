@@ -179,6 +179,8 @@ def table_from_tokens(tokens, start):
     elif columns==3: widths=[BODY_WIDTH*.26,BODY_WIDTH*.34,BODY_WIDTH*.40]
     elif columns==4: widths=[BODY_WIDTH*.19,BODY_WIDTH*.20,BODY_WIDTH*.25,BODY_WIDTH*.36]
     else: widths=[BODY_WIDTH/columns]*columns
+    if columns==2 and rows[0][0].getPlainText()=='Packaged report':
+        widths=[BODY_WIDTH*.78,BODY_WIDTH*.22]
     table=LongTable(rows,colWidths=widths,repeatRows=1,hAlign='LEFT',spaceBefore=4,spaceAfter=12)
     table.setStyle(TableStyle([
         ('BACKGROUND',(0,0),(-1,0),INK),('VALIGN',(0,0),(-1,-1),'TOP'),
@@ -244,7 +246,7 @@ def appendix(validation):
 
 ## Release identity and rebuilding
 
-This guide describes the unified release compiled with 64tass 1.60.3243.
+This guide describes the optimized plotting release compiled with 64tass 1.60.3243.
 The same myscheme.prg runs on the C64 Ultimate and VICE. The packed PRG is self-contained.
 The intermediate myscheme-native.prg is not the program to launch.
 
@@ -276,8 +278,8 @@ to leave startup speed unchanged on every device.
 
 ## Validation record
 
-The {len(validation['reports'])} report sets below record the binaries identified in their reports.
-Use the program hashes to match validation to an executable. Sharded
+The {len(validation['reports'])} report sets below identify their tested programs or build-tool inputs.
+Use program hashes to match runtime validation to an executable. Sharded
 runs preserve the original case indices and order. Their retained prefix
 provenance can contain unexecuted rows; canonical reports use only completed,
 disjoint cases. This is regression evidence, not exhaustive proof or formal
@@ -301,7 +303,8 @@ libraries.scm, float.scm/float.asm, graphics.scm/graphics.asm, plotting.scm,
 time.scm/time.asm, heap.scm/heap_stats.asm,
 ports.asm/data.scm, architecture.inc, and the focused tests. Companion
 references are README.md, GRAPHICS.txt, docs/FLOATING-POINT.md,
-docs/PLOTTING.md, docs/TIMING.md, docs/HEAP.md, and docs/CONFORMANCE.md. Example files are on the D64 and
+docs/PLOTTING.md, docs/PLOTTING-PERFORMANCE.md, docs/TIMING.md, docs/HEAP.md,
+and docs/CONFORMANCE.md. Example files are on the D64 and
 in examples/. These describe the shipped implementation's behavior.
 
 - [R7RS-small corrected report and standard libraries](https://standards.scheme.org/corrected-r7rs/)
@@ -356,7 +359,7 @@ and practical restrictions; passing tests do not imply formal certification.
         image=Image(str(gallery),width=430,height=430*ih/iw)
         image.hAlign='LEFT';story.append(image)
         story.append(Paragraph('Native four-panel output captured from the C64 VIC in VICE.',styles['caption']))
-    story.extend([Spacer(1,8),Paragraph('Unified C64 Ultimate / VICE release<br/>6510 assembly / 64tass 1.60.3243 / 16 MiB REU required',styles['body']),PageBreak(),
+    story.extend([Spacer(1,8),Paragraph('Optimized plotting / unified C64 Ultimate and VICE release<br/>6510 assembly / 64tass 1.60.3243 / 16 MiB REU required',styles['body']),PageBreak(),
                   Paragraph('Contents',styles['h1'])])
     toc=TableOfContents()
     toc.levelStyles=[ParagraphStyle('TOC0',fontName='BodyBold',fontSize=10.2,leading=15,

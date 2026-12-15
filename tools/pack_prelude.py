@@ -1,6 +1,6 @@
 """Build a bounded-window LZ stream for the assembly bootstrap decoder."""
 from pathlib import Path
-from lzpack import compress, decompress
+from lzpack import compress, compress_optimized, decompress
 import huffpack
 ROOT = Path(__file__).resolve().parents[1]
 names = ['library.scm','library_extra.scm','data.scm','base_more.scm','float.scm','graphics.scm','macros.scm','libraries.scm','time.scm','heap.scm','plotting.scm']
@@ -66,6 +66,11 @@ for minimum in (3,4):
         packed=huffpack.compress(plain)
         assert huffpack.decompress(packed)==plain
         choices.append(packed)
+plain=compress_optimized(source)
+assert decompress(plain,65535)==source
+packed=huffpack.compress(plain)
+assert huffpack.decompress(packed)==plain
+choices.append(packed)
 out=min(choices,key=len)
 if len(out)>65535: raise SystemExit('Packed bootstrap exceeds 64 KiB')
 (ROOT/'build').mkdir(exist_ok=True)

@@ -7,6 +7,8 @@ gfx_init:
     sta gfx_initialized
     sta gfx_enabled
     sta gfx_background
+    sta gfx_cache_valid
+    sta gfx_cache_dirty
     lda #1
     sta gfx_foreground
     rts
@@ -131,7 +133,7 @@ gfx_point:
     jsr gfx_paint_argument
     jsr gfx_ensure
     jsr gfx_putpixel
-    jmp pm_unspecified
+    jmp gfx_finish
 gfx_pixel:
     jsr gfx_xy
     jsr gfx_ensure
@@ -225,19 +227,49 @@ gfx_put_clear:
     and gfx_byte
 gfx_put_store:
     sta gfx_byte
-    lda #$90
-    sta gfx_dma_command
-    jsr gfx_dma
+    lda #1
+    sta gfx_cache_dirty
 gfx_put_done:
     rts
+; A single write-back byte coalesces adjacent pixels without transferring
+; unused bitmap bytes. Public drawing calls commit it before returning.
 gfx_byte_read:
+    lda gfx_cache_valid
+    beq gfx_cache_miss
+    lda gfx_address
+    cmp gfx_cache_address
+    bne gfx_cache_miss
+    lda gfx_address+1
+    cmp gfx_cache_address+1
+    beq gfx_put_done
+gfx_cache_miss:
+    jsr gfx_cache_flush
+    lda gfx_address
+    sta gfx_cache_address
+    lda gfx_address+1
+    sta gfx_cache_address+1
+    lda #1
+    sta gfx_cache_valid
+    lda #$91
+    bne gfx_cache_transfer
+gfx_finish:
+    jsr gfx_cache_flush
+    jmp pm_unspecified
+gfx_cache_flush:
+    lda gfx_cache_dirty
+    beq gfx_put_done
+    lda #0
+    sta gfx_cache_dirty
+    lda #$90
+gfx_cache_transfer:
+    sta gfx_dma_command
     lda #<gfx_byte
     sta gfx_dma_c64
     lda #>gfx_byte
     sta gfx_dma_c64+1
-    lda gfx_address
+    lda gfx_cache_address
     sta gfx_dma_reu
-    lda gfx_address+1
+    lda gfx_cache_address+1
     sta gfx_dma_reu+1
     lda #$f2
     sta gfx_dma_bank
@@ -246,11 +278,11 @@ gfx_byte_read:
     lda #0
     sta gfx_dma_length+1
     sta gfx_dma_control
-    lda #$91
-    sta gfx_dma_command
     jmp gfx_dma
 gfx_bitmap_fill:
     lda #0
+    sta gfx_cache_valid
+    sta gfx_cache_dirty
     sta gfx_dma_reu
     sta gfx_dma_reu+1
     sta gfx_dma_length
@@ -324,8 +356,22 @@ gfx_line:
     jsr gfx_paint_argument
     jsr gfx_ensure
     jsr gfx_line_core
-    jmp pm_unspecified
+    jmp gfx_finish
 gfx_line_core:
+    lda gfx_y0
+    cmp gfx_y1
+    bne gfx_line_sloped
+    lda gfx_y0+1
+    cmp gfx_y1+1
+    bne gfx_line_sloped
+    jsr gfx_clip_rectangle
+    bcc gfx_line_done
+    lda gfx_y0
+    sta gfx_y
+    lda #0
+    sta gfx_y+1
+    jmp gfx_hspan
+gfx_line_sloped:
     lda gfx_x0
     sta gfx_x
     lda gfx_x0+1
@@ -545,25 +591,72 @@ gfx_fill_rectangle_row:
     inc gfx_y
     jmp gfx_fill_rectangle_row
 gfx_fill_rectangle_done:
-    jmp pm_unspecified
+    jmp gfx_finish
 ; Ordered, clipped inclusive span x0..x1 at y. Does not change endpoints/y.
 gfx_hspan:
+    lda gfx_x1
+    sta gfx_x
+    lda gfx_x1+1
+    sta gfx_x+1
+    jsr gfx_locate
+    lda gfx_address
+    sta gfx_span_end
+    lda gfx_address+1
+    sta gfx_span_end+1
+    lda #0
+    sec
+    sbc gfx_mask
+    sta gfx_span_right
     lda gfx_x0
     sta gfx_x
     lda gfx_x0+1
     sta gfx_x+1
+    jsr gfx_locate
+    lda gfx_mask
+    asl a
+    sec
+    sbc #1
+    sta gfx_span_mask
 gfx_hspan_loop:
-    jsr gfx_putpixel
-    lda gfx_x
-    cmp gfx_x1
-    bne gfx_hspan_step
-    lda gfx_x+1
-    cmp gfx_x1+1
-    beq gfx_hspan_done
+    lda #0
+    sta gfx_span_last
+    lda gfx_address
+    cmp gfx_span_end
+    bne gfx_hspan_byte
+    lda gfx_address+1
+    cmp gfx_span_end+1
+    bne gfx_hspan_byte
+    inc gfx_span_last
+    lda gfx_span_mask
+    and gfx_span_right
+    sta gfx_span_mask
+gfx_hspan_byte:
+    jsr gfx_byte_read
+    lda gfx_paint
+    beq gfx_hspan_clear
+    lda gfx_byte
+    ora gfx_span_mask
+    bne gfx_hspan_store
+gfx_hspan_clear:
+    lda gfx_span_mask
+    eor #255
+    and gfx_byte
+gfx_hspan_store:
+    sta gfx_byte
+    lda #1
+    sta gfx_cache_dirty
+    lda gfx_span_last
+    bne gfx_hspan_done
 gfx_hspan_step:
-    inc gfx_x
-    bne gfx_hspan_loop
-    inc gfx_x+1
+    clc
+    lda gfx_address
+    adc #8
+    sta gfx_address
+    bcc gfx_hspan_full
+    inc gfx_address+1
+gfx_hspan_full:
+    lda #255
+    sta gfx_span_mask
     jmp gfx_hspan_loop
 gfx_hspan_done:
     rts
@@ -980,7 +1073,7 @@ gfx_tri_add_y_byte:
     inc gfx_y
     jmp gfx_tri_row_start
 gfx_tri_done:
-    jmp pm_unspecified
+    jmp gfx_finish
 gfx_tri_repeat:
     lda gfx_tri_count
     ora gfx_tri_count+1
@@ -1072,7 +1165,7 @@ gfx_flood_below:
     jsr gfx_flood_scan
     jmp gfx_flood_pop
 gfx_flood_done:
-    jmp pm_unspecified
+    jmp gfx_finish
 gfx_flood_scan:
     lda gfx_flood_parent_left
     sta gfx_flood_scan_x
@@ -1306,7 +1399,7 @@ gfx_text_next:
     inc gfx_text_index
     jmp gfx_text_loop
 gfx_text_done:
-    jmp pm_unspecified
+    jmp gfx_finish
 ; ROM lower/upper-case character set, supplemented for ASCII punctuation.
 gfx_font_glyph:
     cmp #32
@@ -1393,6 +1486,7 @@ gfx_font_blank_loop:
 ; Scheme again, including the live Scheme value stack and source buffer.
 gfx_show:
     jsr gfx_ensure
+    jsr gfx_cache_flush
     lda $01
     sta gfx_saved_port
     lda $d011
@@ -1586,6 +1680,13 @@ gfx_background: .byte 0
 gfx_paint: .byte 1
 gfx_fill_byte: .byte 0
 gfx_byte: .byte 0
+gfx_cache_valid: .byte 0
+gfx_cache_dirty: .byte 0
+gfx_cache_address: .word 0
+gfx_span_end: .word 0
+gfx_span_right: .byte 0
+gfx_span_mask: .byte 0
+gfx_span_last: .byte 0
 gfx_mask: .byte 0
 gfx_row: .byte 0
 gfx_compare: .byte 0

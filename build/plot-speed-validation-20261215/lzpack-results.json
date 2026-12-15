@@ -1,0 +1,80 @@
+{
+  "passed": 9,
+  "total": 9,
+  "engine": "Python / independent token bounds and format round trips",
+  "seconds": 6.338,
+  "tests": [
+    {
+      "name": "empty",
+      "passed": true,
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lz_bytes": 0,
+      "max_distance": 0
+    },
+    {
+      "name": "one-byte",
+      "passed": true,
+      "source_bytes": 1,
+      "source_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+      "lz_bytes": 2,
+      "max_distance": 0
+    },
+    {
+      "name": "two-bytes",
+      "passed": true,
+      "source_bytes": 2,
+      "source_sha256": "769a4e6d0003189c7e96c5d9b7e810a0d11c3a12832527ec94b0f86d277f51ca",
+      "lz_bytes": 3,
+      "max_distance": 0
+    },
+    {
+      "name": "all-symbols",
+      "passed": true,
+      "source_bytes": 512,
+      "source_sha256": "110009dcee21620b166f3abfecb5eff7a873be729d1c2d53822e7acc5f34eb9b",
+      "lz_bytes": 264,
+      "max_distance": 256
+    },
+    {
+      "name": "literal-boundary",
+      "passed": true,
+      "source_bytes": 128,
+      "source_sha256": "471fb943aa23c511f6f72f8d1652d9c880cfa392ad80503120547703e56a2be5",
+      "lz_bytes": 129,
+      "max_distance": 0
+    },
+    {
+      "name": "overlapping-run",
+      "passed": true,
+      "source_bytes": 1000,
+      "source_sha256": "44f8354494a5ba03ba1792a8d3e9c534c47a9181980fde7a3f44b06ef2ae7c7f",
+      "lz_bytes": 26,
+      "max_distance": 1
+    },
+    {
+      "name": "overlapping-pattern",
+      "passed": true,
+      "source_bytes": 5000,
+      "source_sha256": "4f920ec061f6bf0e55975f995574dc62196bf2826d29ceb4df6941dc52661403",
+      "lz_bytes": 123,
+      "max_distance": 5
+    },
+    {
+      "name": "small-window",
+      "passed": true,
+      "source_bytes": 500,
+      "source_sha256": "0e56d598ea63bf94a95858295bf50972ba524d81a032fd17259bd396ee47ae3d",
+      "lz_bytes": 222,
+      "max_distance": 10
+    },
+    {
+      "name": "window-edge",
+      "passed": true,
+      "source_bytes": 65665,
+      "source_sha256": "93dc48581a1f9438199c8c8e1ac10269dfb7e1df10d48ec149fee36b9d7010bb",
+      "lz_bytes": 66050,
+      "max_distance": 65535
+    }
+  ]
+}

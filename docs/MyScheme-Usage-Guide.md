@@ -2053,6 +2053,39 @@ Ultimate turbo help execution speed; neither increases the number of
 Scheme object handles. Begin with about 24 curve samples, 5 by 5 grids, and
 a few contour levels. Increase them only after checking the result.
 
+The optimized renderer combines adjacent pixels in a cached bitmap byte and
+updates horizontal spans by byte. Every public drawing call commits its
+pending changes before returning. Plot rendering also caches coordinate
+transforms for that render and projects each mesh vertex once. Changing a
+scene's options or data takes effect on the next render. Shared wireframe
+edges are still drawn in both original directions, preserving their
+Bresenham pixel patterns.
+
+The transform and projected-vertex caches use additional temporary heap
+cells. Large grids can therefore need more working memory while rendering,
+even though they perform fewer repeated calculations. Reduce grid dimensions
+if rendering raises a storage error. Benchmark cases, measured speedups,
+bitmap comparisons, and limitations are in
+[Plotting performance](PLOTTING-PERFORMANCE.md).
+
+The four chart-rendering benchmarks recorded speedups of 1.25x to 2.44x
+in PAL VICE cycle counts. The separate sampling workload was essentially
+unchanged. These measurements do not establish physical Ultimate wall-clock
+speedups.
+
+For an existing scene named `p`, measure rendering separately from waiting
+for a key:
+
+```scheme
+(import (myscheme time) (myscheme graphics))
+(time (begin (plot-render! p) #t))
+(graphics-show!)
+```
+
+Returning `#t` avoids printing the full plot object after the timed call.
+Use `graphics-show!` again to redisplay the unchanged framebuffer;
+`plot-show!` renders the scene again before displaying it.
+
 The REU framebuffer does not consume the Scheme object heap, but plot
 scenes, sampled numbers, lists, vectors, and temporary calculation frames
 do. Reuse a small grid for several views rather than constructing several
@@ -2073,13 +2106,6 @@ largest allowed grid will fit in the remaining heap.
 | A chart exhausts storage | Reduce samples, grid dimensions, contour levels, or retained series. Turbo changes speed, not heap capacity. |
 | `turbo-supported?` is false in VICE | Expected for ordinary C64 VICE. Use emulator warp for faster calculation. |
 | A gnuplot command is unrecognized | Use the Scheme plotting API; the gnuplot command language is not implemented. |
-
-These chapters describe the shipped implementation. The focused release
-checks passed 104 floating-point cases, 50 graphics cases, 38 plotting cases,
-and four display-preservation checks on VICE with the 16 MiB REU. The native
-four-panel gallery was also rendered on the emulated VIC and returned to
-Scheme after a keyboard event. These results are regression evidence,
-not formal certification or a physical Ultimate hardware test.
 
 # Timing calls on the C64
 
@@ -2311,14 +2337,14 @@ long uptimes. None of these clocks provides persistent time across reset.
 
 ## Release identity and rebuilding
 
-This guide describes the unified release compiled with 64tass 1.60.3243.
+This guide describes the optimized plotting release compiled with 64tass 1.60.3243.
 The same myscheme.prg runs on the C64 Ultimate and VICE. The packed PRG is self-contained.
 The intermediate myscheme-native.prg is not the program to launch.
 
 | Artifact | Verified identity |
 | --- | --- |
-| Unified PRG | 51,141 bytes; requests Ultimate speed index 15 when exposed. |
-| SHA-256 | `3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11` |
+| Unified PRG | 50,392 bytes; requests Ultimate speed index 15 when exposed. |
+| SHA-256 | `f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882` |
 
 From the source folder in PowerShell, using Python 3 and the supplied
 neighboring assembler and VICE folders:
@@ -2343,8 +2369,8 @@ to leave startup speed unchanged on every device.
 
 ## Validation record
 
-The 16 report sets below record the binaries identified in their reports.
-Use the program hashes to match validation to an executable. Sharded
+The 22 report sets below identify their tested programs or build-tool inputs.
+Use program hashes to match runtime validation to an executable. Sharded
 runs preserve the original case indices and order. Their retained prefix
 provenance can contain unexecuted rows; canonical reports use only completed,
 disjoint cases. This is regression evidence, not exhaustive proof or formal
@@ -2352,22 +2378,28 @@ R7RS certification. Physical Ultimate clock changes have not been tested.
 
 | Packaged report | Passed / total |
 | --- | --- |
-| `unified-heap-validation-20261215/authored-results.json` | 717 / 717 |
-| `unified-heap-validation-20261215/chibi-results.json` | 702 / 702 |
-| `unified-heap-validation-20261215/extended-results.json` | 230 / 230 |
-| `unified-heap-validation-20261215/heap-results.json` | 24 / 24 |
-| `unified-heap-validation-20261215/runtime-init-results.json` | 9 / 9 |
-| `unified-heap-validation-20261215/gc-graphs-results.json` | 3 / 3 |
-| `unified-heap-validation-20261215/heap-cache-results.json` | 7 / 7 |
-| `unified-heap-validation-20261215/bootstrap-index-results.json` | 8 / 8 |
-| `unified-heap-validation-20261215/heap-native-results.json` | 13 / 13 |
-| `unified-heap-validation-20261215/display-results.json` | 4 / 4 |
-| `unified-heap-validation-20261215/keyboard-results.json` | 18 / 18 |
-| `unified-heap-validation-20261215/disk-results.json` | 13 / 13 |
-| `unified-heap-validation-20261215/repl-boundary-results.json` | 7 / 7 |
-| `unified-heap-validation-20261215/loader-results.json` | 1 / 1 |
-| `unified-heap-validation-20261215/loader-turbo-results.json` | 16 / 16 |
-| `unified-heap-validation-20261215/disk-roundtrip-results.json` | 4 / 4 |
+| `plot-speed-validation-20261215/authored-results.json` | 717 / 717 |
+| `plot-speed-validation-20261215/chibi-results.json` | 702 / 702 |
+| `plot-speed-validation-20261215/extended-results.json` | 166 / 166 |
+| `plot-speed-validation-20261215/graphics-results.json` | 50 / 50 |
+| `plot-speed-validation-20261215/plotting-results.json` | 38 / 38 |
+| `plot-speed-validation-20261215/plotting-performance-results.json` | 10 / 10 |
+| `plot-speed-validation-20261215/grid-memory-results.json` | 1 / 1 |
+| `plot-speed-validation-20261215/runtime-init-results.json` | 9 / 9 |
+| `plot-speed-validation-20261215/gc-graphs-results.json` | 3 / 3 |
+| `plot-speed-validation-20261215/heap-cache-results.json` | 7 / 7 |
+| `plot-speed-validation-20261215/bootstrap-index-results.json` | 8 / 8 |
+| `plot-speed-validation-20261215/heap-native-results.json` | 13 / 13 |
+| `plot-speed-validation-20261215/graphics-cache-results.json` | 10 / 10 |
+| `plot-speed-validation-20261215/display-results.json` | 4 / 4 |
+| `plot-speed-validation-20261215/keyboard-results.json` | 18 / 18 |
+| `plot-speed-validation-20261215/disk-results.json` | 13 / 13 |
+| `plot-speed-validation-20261215/repl-boundary-results.json` | 7 / 7 |
+| `plot-speed-validation-20261215/loader-results.json` | 1 / 1 |
+| `plot-speed-validation-20261215/loader-turbo-results.json` | 16 / 16 |
+| `plot-speed-validation-20261215/disk-roundtrip-results.json` | 4 / 4 |
+| `plot-speed-validation-20261215/lzpack-results.json` | 9 / 9 |
+| `plot-speed-validation-20261215/plot-benchmark-results.json` | 6 / 6 |
 
 ## Sources and companion material
 
@@ -2383,7 +2415,8 @@ libraries.scm, float.scm/float.asm, graphics.scm/graphics.asm, plotting.scm,
 time.scm/time.asm, heap.scm/heap_stats.asm,
 ports.asm/data.scm, architecture.inc, and the focused tests. Companion
 references are README.md, GRAPHICS.txt, docs/FLOATING-POINT.md,
-docs/PLOTTING.md, docs/TIMING.md, docs/HEAP.md, and docs/CONFORMANCE.md. Example files are on the D64 and
+docs/PLOTTING.md, docs/PLOTTING-PERFORMANCE.md, docs/TIMING.md, docs/HEAP.md,
+and docs/CONFORMANCE.md. Example files are on the D64 and
 in examples/. These describe the shipped implementation's behavior.
 
 - [R7RS-small corrected report and standard libraries](https://standards.scheme.org/corrected-r7rs/)

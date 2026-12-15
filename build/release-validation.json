@@ -1,9 +1,9 @@
 {
-  "release": "2026-12-15 unified executable and heap statistics",
-  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-  "native_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-  "program_bytes": 51141,
-  "native_end": 46457,
+  "release": "2026-12-15 plotting performance optimization",
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "native_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+  "program_bytes": 50392,
+  "native_end": 46688,
   "compiler": "64tass 1.60.3243",
   "target": "6510 C64/Ultimate with 16 MiB REU",
   "all_calculation_and_rendering_on_C64": true,
@@ -12,7 +12,7 @@
   "public_executable": "myscheme.prg",
   "ultimate_startup_turbo_index": 15,
   "verified_disk_image": "myscheme.d64",
-  "disk_sha256": "776057229917e983fd7514136829f53e349ac69c7fb486d9150fa3d0db128644",
+  "disk_sha256": "90464236b32fe331425ad7bbb446b80df9364f564671bca646e8531cf1e88b06",
   "disk_executable_count": 1,
   "disk_roundtrip_matches_tested_binary": true,
   "keyboard": {
@@ -28,7 +28,7 @@
   },
   "startup": {
     "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU",
-    "native_boot_cycles": 887447165,
+    "native_boot_cycles": 891144420,
     "excludes_file_transfer": true
   },
   "heap_cache": {
@@ -51,149 +51,217 @@
     "coherent_reports": true,
     "collection_counter_saturates": 65535
   },
+  "plotting_optimization": {
+    "bitmap_byte_cache": true,
+    "horizontal_byte_spans": true,
+    "per_render_coordinate_cache": true,
+    "reused_adjacent_endpoints": true,
+    "shared_projected_vertices": true,
+    "wire_edge_directions_preserved": true,
+    "public_scene_layout_preserved": true
+  },
+  "performance": {
+    "report": "build/plot-speed-validation-20261215/plot-benchmark-results.json",
+    "baseline_report": "build/plot-speed-validation-20261215/baseline-benchmark-results.json",
+    "baseline_commit": "6288defcd07f4c92cebe2011a2b5ef7307e3feda",
+    "baseline_program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+    "framebuffer_equality_cases": 6,
+    "aggregate_speedup": 1.5633460222374882,
+    "physical_Ultimate_measured": false,
+    "cycle_counter": "64-bit CLOCK from VICE MAINCPU snapshots",
+    "setup_gc_outside_timed_interval": true
+  },
   "reports": [
     {
-      "report": "build/unified-heap-validation-20261215/authored-results.json",
+      "report": "build/plot-speed-validation-20261215/authored-results.json",
       "passed": 717,
       "total": 717,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "072e2ca7a77eb34e9d4395e0eef15e502cf65816a54cbdc46d578ace13e14c9d",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "c2b4a0886de6b8dc9ecdc004847d1b136f049bb7ead5002fecf7ffa34ea83a68",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU / four parallel groups"
     },
     {
-      "report": "build/unified-heap-validation-20261215/chibi-results.json",
+      "report": "build/plot-speed-validation-20261215/chibi-results.json",
       "passed": 702,
       "total": 702,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "d7febf4965a0d652d142dcca2dae11a581d85176cbed536c3ff6d044696d6eef",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "cb66c41b1e06d578ff179d3ebd2ee3f8cebffee81ede85864b79ab71a79637dd",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
     },
     {
-      "report": "build/unified-heap-validation-20261215/extended-results.json",
-      "passed": 230,
-      "total": 230,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "02a5f14471805bdac3a8b4b10f40d73a2a4197d6d0d4aa15772748a1238fb255",
+      "report": "build/plot-speed-validation-20261215/extended-results.json",
+      "passed": 166,
+      "total": 166,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "36783e07e0586c7f22de423c0a404330cdd674f8d171236d9e8c647e6652d6b1",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
     },
     {
-      "report": "build/unified-heap-validation-20261215/heap-results.json",
-      "passed": 24,
-      "total": 24,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "f2f095bd242f85366159ec9a861cc8f91e284f63fe081e9ba40d84aa9616a588",
+      "report": "build/plot-speed-validation-20261215/graphics-results.json",
+      "passed": 50,
+      "total": 50,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "3d2c54289926e1de014394dfa44c8a2b5081b86d6c94bfe2e4b75a6dccf487ab",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
     },
     {
-      "report": "build/unified-heap-validation-20261215/runtime-init-results.json",
+      "report": "build/plot-speed-validation-20261215/plotting-results.json",
+      "passed": 38,
+      "total": 38,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "ab91f0650bf8f5e02b73b0bd25798fa75a56e2d80d77d6a31eb5f391a2cb4fdf",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/plotting-performance-results.json",
+      "passed": 10,
+      "total": 10,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "9ca6da27250d27add270dbc64ad3d1b37e9a5b7ba2f1511e247e7d27f52b50ff",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/grid-memory-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "f207a00ccbeddd80561ca540c3666a5ce0cad7fba58bc5bda742b585c3f84bbd",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/runtime-init-results.json",
       "passed": 9,
       "total": 9,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "176f4ef1c50993b424679cb710a9688395c25c78aee828ec83b15123bc07328f",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "cc1bbc1b92703295aaa8231129585395a1b5f8dcb9763df31739ac5829aa3782",
       "engine": "py65 NMOS 6502 / assembled runtime initializer / modeled 16 MiB REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/gc-graphs-results.json",
+      "report": "build/plot-speed-validation-20261215/gc-graphs-results.json",
       "passed": 3,
       "total": 3,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "6ada9a5211b6feb4f9ab46f60ddaa002c916cc4dbf6ecfe0cc54df9da73e44cd",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "9b51aad67930dac005c93cb8ef4c670af2f206595a48264eaffc105b5aa3b5b8",
       "engine": "py65 NMOS 6502 / assembled collector / modeled 16 MiB REU DMA"
     },
     {
-      "report": "build/unified-heap-validation-20261215/heap-cache-results.json",
+      "report": "build/plot-speed-validation-20261215/heap-cache-results.json",
       "passed": 7,
       "total": 7,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "fafa6604bcc820063a0025fd9406318f1987ff4182a1393d991b23dd3ae872c6",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "b017663ce577f9bcf4e1c7dea8639118dbb3900b266a439b2bf7d20e6d8ffe8b",
       "engine": "py65 NMOS6502 / actual assembled cache / modeled 16 MiB REU DMA"
     },
     {
-      "report": "build/unified-heap-validation-20261215/bootstrap-index-results.json",
+      "report": "build/plot-speed-validation-20261215/bootstrap-index-results.json",
       "passed": 8,
       "total": 8,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "2faecc6d9e0192ab7fc951290f5744ef7d1d42d0924054f3e966fd177f63114d",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "a55aa3518947efc053edfadd2778033714aae56bc0c5c39be66bc4276947d6d4",
       "engine": "py65 NMOS6502 / assembled binding index and GC / 16 MiB REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/heap-native-results.json",
+      "report": "build/plot-speed-validation-20261215/heap-native-results.json",
       "passed": 13,
       "total": 13,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "d933439d04b603f07286e420d042446b117fbba1264e93925d66890ba9abf7ea",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "ad1485ccbd53ea9152bcadb34045c3ca73793262cd4dae4b0d7bc9267ae7ff5d",
       "engine": "py65 NMOS 6502 / assembled heap runtime / modeled 16 MiB REU DMA"
     },
     {
-      "report": "build/unified-heap-validation-20261215/display-results.json",
+      "report": "build/plot-speed-validation-20261215/graphics-cache-results.json",
+      "passed": 10,
+      "total": 10,
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "5bb89140af37397b0f9aeb0eba69602233c1c05a4bbd676993eb9a66021ac21e",
+      "engine": "py65 NMOS6502 / assembled native graphics / modeled REU"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/display-results.json",
       "passed": 4,
       "total": 4,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "6213139d0a10e440c4e0c7cad99f4fca751e18dd47736be0e9d7f85c0f666df8",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "4ad24ee46635fef0fb82e1799bf1b0053b06a730abc945174cc7165eb18f45b3",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/keyboard-results.json",
+      "report": "build/plot-speed-validation-20261215/keyboard-results.json",
       "passed": 18,
       "total": 18,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "1e33d6834ce6ffe60abea79605e1c989e7d872c5929974bafed3876d87ddf2fd",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "198a260f8aff58b266163a6a1f21ddec96321988c0a8bb48178994c05d6119a0",
       "engine": "VICE x64sc / actual C64 ROM keyboard editor, native REPL and evaluation / 16 MiB REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/disk-results.json",
+      "report": "build/plot-speed-validation-20261215/disk-results.json",
       "passed": 13,
       "total": 13,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "6eb307159d705779fcbe67dc98d72250dff4a59ce9cf9e7ad8df26448690de9a",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "ea90179062bb8548d7feaeee061a14a1c573e08a6442d7f7d417bc0f23e5c69e",
       "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
     },
     {
-      "report": "build/unified-heap-validation-20261215/repl-boundary-results.json",
+      "report": "build/plot-speed-validation-20261215/repl-boundary-results.json",
       "passed": 7,
       "total": 7,
-      "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
-      "report_sha256": "3f6ae5605ea3f9cf85ad13376289ffd1fcb7b02d0a0fca171c70c2ec257e3bff",
+      "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+      "report_sha256": "b21dcc210f4aba6ffd98bc0a03b9c30afaa24b03b98f686f7fa6b47d715c296d",
       "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed"
     },
     {
-      "report": "build/unified-heap-validation-20261215/loader-results.json",
+      "report": "build/plot-speed-validation-20261215/loader-results.json",
       "passed": 1,
       "total": 1,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "4001355a35d5e02d470a14a53f63404e94955ddf5c3d67f8871053d36d038872",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "fed4e5e687dc72c1ea5e681c1f84eac6a746e0b9526c8f093827c8ff26836290",
       "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/loader-turbo-results.json",
+      "report": "build/plot-speed-validation-20261215/loader-turbo-results.json",
       "passed": 16,
       "total": 16,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "56649b9e17e95a0e08c79f79d98149f9866165d204f4fbed1a69b93ebab82c0f",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "141e946b52f5c802adc7224a204973fb8f56d99ade30b012b82c2040ac12090b",
       "engine": "py65 NMOS 6502 / actual loader assembly / modeled Ultimate registers and REU"
     },
     {
-      "report": "build/unified-heap-validation-20261215/disk-roundtrip-results.json",
+      "report": "build/plot-speed-validation-20261215/disk-roundtrip-results.json",
       "passed": 4,
       "total": 4,
-      "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-      "report_sha256": "7a771a1546f8648f1a753b8671d6723187fd0654a0230af87b9f4b8fcf7c16da",
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "aec84795febeffe00e44a8b650aaf891e68437d6e09a3770eb98c0fbb4804567",
       "engine": "VICE c1541 / D64 creation and byte-exact extraction"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/lzpack-results.json",
+      "passed": 9,
+      "total": 9,
+      "report_sha256": "63e877e21a113a7ee2ec9c7b2ca19dddcb91664a6d6a176fb249742a1defe45a",
+      "engine": "Python / independent token bounds and format round trips"
+    },
+    {
+      "report": "build/plot-speed-validation-20261215/plot-benchmark-results.json",
+      "passed": 6,
+      "total": 6,
+      "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+      "report_sha256": "c2d8afca127761b2a29ed88b3e268e9b7859b872c2c1f9d6712829e3e99e1335",
+      "engine": "VICE x64sc / PAL 6510 cycles / 16 MiB REU"
     }
   ],
   "all_checks_passed": true,
-  "passed": 1776,
-  "total": 1776,
+  "passed": 1812,
+  "total": 1812,
   "prior_release_validation": {
-    "report": "build/previous-underscore-release-validation.json",
-    "report_sha256": "bc08bfb810df8e44573c6bf1d74d3470abedf796eab3b0b2897f6a356c430f0d",
-    "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
-    "note": "Historical underscore release; current matching results are listed above."
+    "report": "build/previous-unified-heap-release-validation.json",
+    "report_sha256": "54f61c0256ee0d726b89f2651b29fd0500c22ec30e474fa9e55acf8bccb8b875",
+    "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+    "note": "Historical unified/heap release and benchmark baseline; matching current results are listed above."
   },
   "usage_guide": {
-    "note": "Updated for this unified executable and heap-statistics API."
+    "note": "Updated for this plotting optimization release.",
+    "pdf_sha256": "02947dcba44dd02e3f379ebf7890ede24b45425d4e3a8653978847ec0388e89b",
+    "pages": 60,
+    "review_report": "build/plot-speed-validation-20261215/guide-review.json"
   },
-  "rebuild_from_packaged_source_matches_tested_binary": true,
-  "rebuild_native_and_labels_match": true,
   "rebuild_in_MyScheme_matches_tested_binary": true
 }

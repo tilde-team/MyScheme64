@@ -1,0 +1,29 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "screenshot": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\display\\graphics.png",
+  "tests": [
+    {
+      "name": "viewer-restores-all-high-ram",
+      "passed": true,
+      "bytes": 13312,
+      "differences": 0
+    },
+    {
+      "name": "viewer-restores-vic-and-cia",
+      "passed": true
+    },
+    {
+      "name": "viewer-preserves-source-and-continuation",
+      "passed": true,
+      "actual": "(42 1 1)",
+      "error": 0
+    },
+    {
+      "name": "viewer-produced-screenshot",
+      "passed": true
+    }
+  ]
+}

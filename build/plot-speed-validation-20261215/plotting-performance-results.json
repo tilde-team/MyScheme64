@@ -1,0 +1,130 @@
+{
+  "passed": 10,
+  "total": 10,
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "suite_sha256": {
+    "tests\\plotting-performance.json": "dc64a7422f0ee06d744d88245e85113ddf852491595fca662785ab4a5e87d5e0"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards",
+  "seconds": 114.326,
+  "timing_note": "Sum of completed-prefix duration and parallel-shard duration; orchestration gap excluded.",
+  "source_reports": [
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\plotting-performance\\part-1\\results.json",
+      "sha256": "d3e800d8d044324cc3a2562037d61f1872a30c72a00d3eeddcbc8faf710b057a",
+      "selected_indices": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\plotting-performance\\part-2\\results.json",
+      "sha256": "7c6b9fc93b8ffa9ca305a7b8e6c2b2b20d54c57a574efc5798131257b770b8d7",
+      "selected_indices": [
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\plotting-performance\\part-3\\results.json",
+      "sha256": "b566d40b3da21884ee61a5d034d98de1aec24f2605f93631060633c1a64bc6b2",
+      "selected_indices": [
+        2,
+        6
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\plotting-performance\\part-4\\results.json",
+      "sha256": "558edbbdec590046e5f616199c0e68ffff59476af5b653b9356e62f532eb8d46",
+      "selected_indices": [
+        3,
+        7
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "plot-render-preserves-public-scene-and-options",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-render-refreshes-replaced-viewport",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-render-refreshes-mutated-viewport",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-render-error-does-not-poison-next-scene",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-log-invalid-middle-point-still-breaks-line",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "plot-log-bounds-remain-lazy-for-empty-scene",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-log-bound-errors-remain-gaps",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "plot-render-refreshes-logarithmic-options",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "plot-render-refreshes-mutated-grid-values",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "plot-multiplot-cache-does-not-escape-viewport",
+      "suite": "plotting-performance.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    }
+  ]
+}

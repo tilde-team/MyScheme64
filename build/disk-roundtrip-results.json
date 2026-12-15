@@ -1,6 +1,6 @@
 {
-  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
-  "disk_sha256": "776057229917e983fd7514136829f53e349ac69c7fb486d9150fa3d0db128644",
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "disk_sha256": "90464236b32fe331425ad7bbb446b80df9364f564671bca646e8531cf1e88b06",
   "executable_files": [
     "MYSCHEME"
   ],
@@ -13,8 +13,8 @@
       "name": "myscheme",
       "type": "PRG",
       "passed": true,
-      "bytes": 51141,
-      "sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11"
+      "bytes": 50392,
+      "sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882"
     },
     {
       "name": "plot-gallery.scm",

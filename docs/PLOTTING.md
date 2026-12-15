@@ -163,6 +163,13 @@ Start with 24–64 curve samples and grids around 8 by 8. Rendering is native
 can be slow. The framebuffer lives in the REU, while scenes and sampled values
 share the Scheme heap. Turbo on the Commodore 64 Ultimate or VICE warp can help.
 
+The optimized renderer batches framebuffer-byte updates and horizontal
+spans, caches coordinate transforms within each render, and reuses projected
+mesh vertices. Caches are rebuilt for each render so option/data changes take
+effect immediately. Projected vertices consume temporary heap storage;
+use `(heap-free-cells)` from `(myscheme heap)` when increasing grid sizes.
+See [measured benchmarks and reproduction instructions](PLOTTING-PERFORMANCE.md).
+
 ## Validation
 
 `tests/plotting.json` contains native framebuffer probes for every named chart

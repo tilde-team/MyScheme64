@@ -1,0 +1,62 @@
+[
+  {
+    "name": "plot-render-preserves-public-scene-and-options",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((options '((axes . #f) (viewport . #(10 10 110 110)))) (p (make-plot 0 10 0 10 options))) (plot-lines! p '((1 1) (5 5) (9 9))) (and (eq? (plot-render! p) p) (plot? p) (= (vector-length p) 7) (eq? (plot-options p) options) (= (graphics-pixel 60 60) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-render-refreshes-replaced-viewport",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((5 5)) '((marker . dot))) (plot-render! p) (plot-option! p 'viewport '#(20 20 220 120)) (plot-render! p) (and (= (graphics-pixel 120 70) 1) (= (graphics-pixel 60 60) 0) (equal? (plot-coordinate p 5 5) '(120 70))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-render-refreshes-mutated-viewport",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((view (vector 10 10 110 110)) (p (make-plot 0 10 0 10 (list '(axes . #f) (cons 'viewport view))))) (plot-points! p '((5 5)) '((marker . dot))) (plot-render! p) (vector-set! view 2 210) (plot-render! p) (and (= (graphics-pixel 110 60) 1) (= (graphics-pixel 60 60) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-render-error-does-not-poison-next-scene",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 0 10 0 10 '((axes . #f) (ticks . 0) (viewport . #(10 10 110 110)))))) (plot-points! p '((5 5)) '((marker . dot))) (let ((caught (guard (condition (else #t)) (plot-render! p) #f))) (plot-option! p 'ticks 4) (plot-option! p 'viewport '#(20 20 220 120)) (plot-render! p) (and caught (= (graphics-pixel 120 70) 1) (equal? (plot-coordinate p 5 5) '(120 70)))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-log-invalid-middle-point-still-breaks-line",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 1 100 0 10 '((axes . #f) (x-log . #t) (viewport . #(10 10 110 110)))))) (plot-lines! p '((1 2) (-1 5) (100 8))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-log-bounds-remain-lazy-for-empty-scene",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot -1 1 0 10 '((axes . #f) (x-log . #t) (viewport . #(10 10 110 110)))))) (plot-render! p) (= (graphics-pixel 10 10) 1))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-log-bound-errors-remain-gaps",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot -1 1 0 10 '((axes . #f) (x-log . #t) (viewport . #(10 10 110 110)))))) (plot-lines! p '((0.1 2) (1 8))) (plot-render! p) (= (graphics-pixel 60 60) 0))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-render-refreshes-logarithmic-options",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let ((p (make-plot 1 100 1 100 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-points! p '((10 10)) '((marker . dot))) (plot-render! p) (plot-option! p 'x-log #t) (plot-option! p 'y-log #t) (plot-render! p) (and (equal? (plot-coordinate p 10 10) '(60 60)) (= (graphics-pixel 60 60) 1) (= (graphics-pixel 19 101) 0)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-render-refreshes-mutated-grid-values",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((g (plot-grid (lambda (x y) 0) 0 1 0 1 2 2)) (p (make-plot 0 1 0 1 '((axes . #f) (viewport . #(10 10 110 110)))))) (plot-heatmap! p g '((z-range . (0 4)))) (plot-render! p) (let ((before (graphics-pixel 60 60))) (vector-set! (vector-ref (vector-ref g 3) 0) 0 16) (plot-render! p) (and (= before 0) (= (graphics-pixel 60 60) 1))))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  },
+  {
+    "name": "plot-multiplot-cache-does-not-escape-viewport",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics)) (let* ((options '((axes . #f) (viewport . #(10 10 110 110)))) (p (make-plot 0 10 0 10 options))) (plot-lines! p '((1 1) (9 9))) (plot-multiplot! (list p) 1 2) (and (eq? options (plot-options p)) (equal? (plot-coordinate p 5 5) '(60 60)) (eq? (plot-render! p) p) (= (graphics-pixel 60 60) 1)))",
+    "expect": "#t",
+    "max_steps": 1000000000
+  }
+]

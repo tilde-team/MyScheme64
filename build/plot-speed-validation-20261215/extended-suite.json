@@ -1,0 +1,853 @@
+[
+  {
+    "name": "float/float-reader-decimal",
+    "source": "(= 1.25 (/ 5 4))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-leading-dot",
+    "source": "(= .5 (/ 1 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-negative",
+    "source": "(= -0.125 (/ -1 8))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-exponent",
+    "source": "(= 1.25e2 125.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-prefix",
+    "source": "(and (inexact? #i12) (= #i12 12))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-hex",
+    "source": "(and (inexact? #i#x10000) (= #i#x10000 65536.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-prefix-order",
+    "source": "(= #x#i10 #i#x10)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-inexact-ratio",
+    "source": "(and (inexact? #i6/3) (= #i6/3 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-default-ratio",
+    "source": "(and (inexact? 1/2) (= 1/2 .5))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-exact-preserved",
+    "source": "(and (exact? #e1.0) (= #e1.0 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-reader-hex-ratio",
+    "source": "(= #x1/2 .5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-add-mixed",
+    "source": "(= (+ 1 .25 2) 3.25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-subtract-mixed",
+    "source": "(= (- 8 1.5 2) 4.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-subtract-unary",
+    "source": "(= (- .5) -.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-multiply-mixed",
+    "source": "(= (* 3 .5 2) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-divide-inexact",
+    "source": "(and (inexact? (/ 1 4)) (= (/ 1 4) .25))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-divide-exact",
+    "source": "(and (exact? (/ 6 3)) (= (/ 6 3) 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-many",
+    "source": "(= (/ 1 2 2) .25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-unary",
+    "source": "(= (/ 4) .25)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-compare-negative",
+    "source": "(< -2.5 -2 -1.5 0 0.5)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-compare-all",
+    "source": "(and (> 3.0 2 1.5) (<= -1.0 -1 0.5) (>= 2.0 2 1.0) (= 1 1.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-tower-predicates",
+    "source": "(and (number? .5) (complex? .5) (real? .5) (rational? .5) (not (integer? .5)) (integer? 3.0) (not (exact-integer? 3.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-type-predicates",
+    "source": "(and (not (number? #t)) (not (inexact? 3)) (exact? 3) (inexact? 3.0) (not (exact? 3.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integral",
+    "source": "(and (integer? 1e20) (not (integer? 1e-20)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-convert-inexact",
+    "source": "(and (inexact? (inexact 1)) (= (inexact 1) 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-convert-exact",
+    "source": "(and (exact? (exact 2.0)) (= (exact 2.0) 2) (= (exact -32768.0) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-fraction-restriction",
+    "source": "(guard (e (else #t)) (exact .5) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-large-restriction",
+    "source": "(guard (e (else #t)) (exact 32768.0) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-overflow-preserved",
+    "source": "(guard (e (else #t)) (+ 32767 1) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exact-cancellation-preserved",
+    "source": "(and (exact? (+ 32767 1 -1)) (= (+ 32767 1 -1) 32767))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-absolute",
+    "source": "(and (= (abs -.5) .5) (inexact? (abs -.5)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sign-tests",
+    "source": "(and (zero? 0.0) (negative? -.5) (positive? .5))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-floor-ceiling",
+    "source": "(and (= (floor -1.25) -2) (= (ceiling -1.25) -1) (inexact? (floor 1.25)) (= (ceiling -32768) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-truncate",
+    "source": "(and (= (truncate -1.75) -1) (= (truncate 1.75) 1) (= (truncate -32768) -32768))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-round-ties-even",
+    "source": "(and (= (round 1.5) 2) (= (round 2.5) 2) (= (round -1.5) -2) (= (round -2.5) -2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-parity",
+    "source": "(and (odd? 3.0) (odd? -3.0) (even? 4.0) (even? 1e20))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax",
+    "source": "(and (= (min 3 2.5 4) 2.5) (= (max 3 2.5 4) 4) (inexact? (max 3 2.5 4)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-quotient-remainder",
+    "source": "(and (= (quotient -7.0 3) -2) (= (remainder -7.0 3) -1) (= (modulo -7.0 3) 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-division-values",
+    "source": "(call-with-values (lambda () (floor/ -7.0 3)) (lambda (q r) (and (= q -3) (= r 2) (inexact? q))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-gcd-lcm",
+    "source": "(and (= (gcd 6.0 9) 3) (inexact? (gcd 6.0 9)) (= (lcm 6.0 9) 18) (inexact? (lcm 6.0 0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-fraction-parts",
+    "source": "(and (= (numerator 1.25) 5) (= (denominator 1.25) 4) (inexact? (numerator .5)) (= (denominator 0.0) 1))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-eqv-exactness",
+    "source": "(and (eqv? 1.25 1.25) (equal? (list 1.25) (list 1.25)) (not (eqv? 1 1.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-print-reader-roundtrip-simple",
+    "source": "(let ((x 1.25)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-format-preserves-inexact",
+    "source": "(and (inexact? (string->number (number->string 1.0))) (inexact? (string->number (number->string 0.0))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-string-number",
+    "source": "(and (= (string->number \"1.25\") 1.25) (= (string->number \"#i#x10\") 16.0) (= (string->number \"1/2\") .5) (not (string->number \" 1.0\")) (not (string->number \"1.0;comment\")))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-string-number-radix",
+    "source": "(= (string->number \"#i10\" 16) 16.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sqrt",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (sqrt 2) 1.41421356)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sin",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (sin .5) .479425539)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-cos",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (cos .5) .877582562)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-tan",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (tan .5) .54630249)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan 1) .785398163)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-second",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan 1 -1) 2.35619449)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-third",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan -1 -1) -2.35619449)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-atan2-fourth",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (atan -1 1) -.785398163)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-asin",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (asin .5) .523598776)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-acos",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (acos .5) 1.04719755)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-log",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (log 2) .693147181)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-log-base",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (log 8 2) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exp",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (exp 1) 2.71828183)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-fractional",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt 9 .5) 3.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt 2 -3) .125)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative-base",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (expt -2 -3) -.125)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-rationalize",
+    "source": "(define (near? a b) (< (abs (- a b)) 1e-6)) (near? (rationalize .3 .1) (/ 1.0 3))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-finite-predicates",
+    "source": "(and (finite? 1e20) (not (infinite? 1e20)) (not (nan? 1.25)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-inexact-library",
+    "source": "(import (scheme inexact)) (and (procedure? sin) (procedure? asin) (procedure? finite?))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-zero-divisor-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (/ 1.0 0) #f) (= (+ .5 .25) .75))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-domain-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (sqrt -1) #f) (< (abs (- (cos 0) 1)) 1e-6))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-overflow-handler-restores",
+    "source": "(guard (e (else #f)) (guard (e (else #t)) (exp 1000) #f) (= (+ 1 2) 3))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-sqrt",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-sin",
+    "source": "(let ((x (sin 1))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-exp",
+    "source": "(let ((x (exp 1))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-literal",
+    "source": "(let ((x 1.234567891)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-large",
+    "source": "(let ((x 1.234567891e20)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-small",
+    "source": "(let ((x 1.234567891e-20)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-tiny-result",
+    "source": "(let ((x (/ 1.0 1e38))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-large-result",
+    "source": "(let ((x (* 1.23456789e20 3.0))) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-2",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 2) 2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-8",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 8) 8)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-radix-16",
+    "source": "(let ((x (sqrt 2))) (eqv? x (string->number (number->string x 16) 16)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-zero-large-exponent",
+    "source": "(and (inexact? 0e65535) (= 0e65535 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-negative-zero-large-exponent",
+    "source": "(= -0.000e65535 0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-display-short",
+    "source": "(list (%float-display-string 1.25) (%float-display-string 1.0) (%float-display-string 42))",
+    "expect": "(\"1.25\" \"1\" \"42\")"
+  },
+  {
+    "name": "float/float-expt-zero-negative-domain",
+    "source": "(guard (e (else #t)) (expt 0 -1) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-expt-negative-fraction-domain",
+    "source": "(guard (e (else #t)) (expt -1 .5) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-display-alias",
+    "source": "(let ((s (number->decimal-string (sqrt 2)))) (and (not (char=? (string-ref s 0) #\\#)) (< (abs (- (string->number s) (sqrt 2))) 1e-7)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-numeric-library",
+    "source": "(import (myscheme numeric)) (and (procedure? number->decimal-string) (procedure? sin) (inexact? (inexact 1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-integral-precision",
+    "source": "(= 4294967295.0 #i#xffffffff)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-parity",
+    "source": "(and (odd? 4294967295.0) (even? 4294967296.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-mantissa-cancellation",
+    "source": "(= 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-100 1.0)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-decimal-fraction-cancellation",
+    "source": "(= 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e-101 .1)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-exponent-underflow",
+    "source": "(and (inexact? 1e-65535) (= 1e-65535 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-roundtrip-legacy-rom-integer",
+    "source": "(let ((x #i12345678906785792/1)) (eqv? x (string->number (number->string x))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-quotient",
+    "source": "(= (quotient #i#x180000002/1 3) #i#x80000000/1)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-remainder",
+    "source": "(= (remainder #i#x180000002/1 3) 2)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-modulo-signs",
+    "source": "(let ((n #i#x180000002/1)) (and (= (modulo n 3) 2) (= (modulo (- n) 3) 1) (= (modulo n -3) -1) (= (modulo (- n) -3) -2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-floor-quotient",
+    "source": "(let ((n #i#x180000002/1)) (and (= (floor-quotient (- n) 3) #i#x-80000001/1) (= (floor-quotient n -3) #i#x-80000001/1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-truncate-values",
+    "source": "(call-with-values (lambda () (truncate/ #i#x-180000002/1 3)) (lambda (q r) (and (= q #i#x-80000000/1) (= r -2) (inexact? q) (inexact? r))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-floor-values",
+    "source": "(call-with-values (lambda () (floor/ #i#x-180000002/1 3)) (lambda (q r) (and (= q #i#x-80000001/1) (= r 1))))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-large-integer-gcd",
+    "source": "(let ((g (gcd #i#x180000002/1 3))) (and (= g 1) (inexact? g)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-integer-quotient-representation-limit",
+    "source": "(guard (e (else #t)) (quotient #i#x3fffffffc00/1 7) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-exact-boundaries",
+    "source": "(and (= (min 32767 -32768 0) -32768) (= (max -32768 32767 0) 32767) (exact-integer? (min 32767 -32768)) (exact-integer? (max -32768 32767)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-mixed-ties",
+    "source": "(and (= (min 2 2.0) 2) (= (min 2.0 2) 2) (= (max 2 2.0) 2) (= (max 2.0 2) 2) (inexact? (min 2 2.0)) (inexact? (min 2.0 2)) (inexact? (max 2 2.0)) (inexact? (max 2.0 2)))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-minmax-type-errors",
+    "source": "(and (guard (e (else #t)) (min 1 'bad) #f) (guard (e (else #t)) (max 'bad 1.0) #f) (guard (e (else #t)) (min) #f) (guard (e (else #t)) (max) #f))",
+    "expect": "#t"
+  },
+  {
+    "name": "float/float-sign-boundaries-and-type-errors",
+    "source": "(and (positive? 32767) (negative? -32768) (not (positive? 0.0)) (not (negative? 0.0)) (guard (e (else #t)) (zero? 'bad) #f) (guard (e (else #t)) (positive? \"bad\") #f) (guard (e (else #t)) (negative? #f) #f))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-library-registration",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (and (procedure? current-jiffy) (procedure? jiffies-per-second) (procedure? current-second) (procedure? time-call) (procedure? set-current-second!) (procedure? clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-jiffy-exact-profile",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((j (current-jiffy)) (rate (jiffies-per-second))) (and (exact-integer? j) (>= j 0) (exact-integer? rate) (= rate 1)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-jiffy-monotonic",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (let loop ((n 20)) (if (> n 0) (loop (- n 1)))) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-clock-starts-unset",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (not (clock-set?))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-current-second-unset-restriction",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (current-second) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-set-current-second",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (let ((now (current-second))) (and (clock-set?) (inexact? now) (<= 10000.0 now 10030.0)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-reset-calendar-clock",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! 10000.0) (set-current-second! 42.0) (let ((now (current-second))) (<= 42.0 now 72.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-calendar-set-does-not-reset-jiffy",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (let ((before (current-jiffy))) (set-current-second! 42.0) (>= (current-jiffy) before))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-calendar-nonnumeric-error",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (set-current-second! \"today\")",
+    "error": true
+  },
+  {
+    "name": "time/time-macro-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (+ 20 22)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-call-normal-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time-call (lambda () 42)))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-expression-evaluated-once",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define calls 0) (define answer (parameterize ((current-output-port out)) (time (begin (set! calls (+ calls 1)) 42)))) (list calls answer (timing-report? (get-output-string out)))",
+    "expect": "(1 42 #t)"
+  },
+  {
+    "name": "time/time-preserves-zero-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values)))) (lambda xs (null? xs))) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (and (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time (values 20 22)))) +) 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-call-preserves-multiple-values",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (= (call-with-values (lambda () (parameterize ((current-output-port out)) (time-call (lambda () (values 20 22))))) +) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-macro-hygiene",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define (timing-report? s) (let ((n (string-length s))) (and (> n 12) (string=? (substring s 0 9) \"Elapsed: \") (string=? (substring s (- n 3) n) \" s\\n\") (let ((v (string->number (substring s 9 (- n 3))))) (and (real? v) (>= v 0)))))) (define out (open-output-string)) (define answer (let ((time-call (lambda args (error \"hijacked\"))) (start 999) (results 999)) (parameterize ((current-output-port out)) (time (+ 20 22))))) (and (= answer 42) (timing-report? (get-output-string out)))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-body-lexical-environment",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (let ((answer 42)) (= (parameterize ((current-output-port out)) (time answer)) 42))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-exception-propagates-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define caught (guard (e (else (and (error-object? e) (string=? (error-object-message e) \"stop\")))) (parameterize ((current-output-port out)) (time (error \"stop\"))) #f)) (and caught (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-continuation-escape-without-report",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (call/cc (lambda (escape) (parameterize ((current-output-port out)) (time (escape 42)))))) (and (= answer 42) (string=? (get-output-string out) \"\"))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-nested-reports",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define answer (parameterize ((current-output-port out)) (time (time 42)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-continuation-reentry-reports-again",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (define out (open-output-string)) (define resume #f) (define count 0) (define answer (parameterize ((current-output-port out)) (let ((value (time (call/cc (lambda (k) (set! resume k) 1))))) (set! count (+ count 1)) (if (= count 1) (resume 42) value)))) (define lines 0) (string-for-each (lambda (c) (if (char=? c #\\newline) (set! lines (+ lines 1)))) (get-output-string out)) (and (= answer 42) (= count 2) (= lines 2))",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-custom-library-prefix",
+    "source": "(import (scheme base) (prefix (myscheme time) tm:)) (define out (open-output-string)) (= (parameterize ((current-output-port out)) (tm:time 42)) 42)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-standard-library-excludes-macro",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (guard (e (else (error-object? e))) (environment '(only (scheme time) time)) #f)",
+    "expect": "#t"
+  },
+  {
+    "name": "time/time-macro-missing-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time)",
+    "error": true
+  },
+  {
+    "name": "time/time-macro-requires-one-expression",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time 1 2)",
+    "error": true
+  },
+  {
+    "name": "time/time-call-requires-procedure",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (time-call 42)",
+    "error": true
+  },
+  {
+    "name": "time/time-current-jiffy-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-jiffy 1)",
+    "error": true
+  },
+  {
+    "name": "time/time-jiffy-rate-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (jiffies-per-second 1)",
+    "error": true
+  },
+  {
+    "name": "time/time-current-second-arity",
+    "source": "(import (scheme base) (scheme time) (myscheme time)) (current-second 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-library-registration",
+    "source": "(import (scheme base) (myscheme heap)) (and (procedure? heap-stats) (procedure? heap-by-type) (procedure? heap-total-cells) (procedure? heap-free-cells) (procedure? heap-used-cells) (procedure? heap-total-bytes) (procedure? heap-free-bytes) (procedure? heap-used-bytes) (procedure? gc-count) (procedure? gc))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap/heap-library-isolated-environment",
+    "source": "(eval '(heap-total-cells) (environment '(scheme base) '(myscheme heap)))",
+    "expect": "32767"
+  },
+  {
+    "name": "heap/heap-snapshot-keys-and-invariants",
+    "source": "(import (scheme base) (myscheme heap)) (let ((s (heap-stats))) (let ((total (cdr (assq 'total-cells s))) (used (cdr (assq 'used-cells s))) (free (cdr (assq 'free-cells s))) (bytes (cdr (assq 'cell-bytes s))) (collections (cdr (assq 'collections s)))) (and (= (length s) 9) (= total 32767) (= bytes 8) (exact-integer? used) (exact-integer? free) (>= used 0) (>= free 0) (= total (+ used free)) (>= collections 0) (= (cdr (assq 'total-bytes s)) (* 8.0 total)) (= (cdr (assq 'used-bytes s)) (* 8.0 used)) (= (cdr (assq 'free-bytes s)) (* 8.0 free)))))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap/heap-individual-counter-ranges",
+    "source": "(import (scheme base) (myscheme heap)) (and (= (heap-total-cells) 32767) (exact-integer? (heap-free-cells)) (exact-integer? (heap-used-cells)) (< 0 (heap-used-cells) 32767) (< 0 (heap-free-cells) 32767) (>= (gc-count) 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap/heap-allocation-consumes-free-cells",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (heap-free-cells))) (let ((kept (make-vector 1000 42))) (and (> (- before (heap-free-cells)) 500) (= (vector-ref kept 999) 42))))",
+    "expect": "#t",
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap/heap-gc-reclaims-cleared-vector-elements",
+    "source": "(import (scheme base) (myscheme heap)) (define obsolete (make-vector 8 #f)) (do ((i 0 (+ i 1))) ((= i 8)) (vector-set! obsolete i (make-vector 64 42))) (define before (gc)) (vector-fill! obsolete #f) (gc) (and (> (- (heap-free-cells) before) 256) (= (vector-length obsolete) 8) (eq? (vector-ref obsolete 0) #f) (eq? (vector-ref obsolete 7) #f))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap/heap-gc-counter-increments",
+    "source": "(import (scheme base) (myscheme heap)) (let ((before (gc-count))) (gc) (= (gc-count) (+ before 1)))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap/heap-scalar-statistics-do-not-force-gc",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (gc-count))) (heap-free-cells) (heap-used-cells) (heap-total-cells) (= before (gc-count)))",
+    "note": "Detailed heap reports allocate and may trigger automatic collection; this assertion covers the fast scalar queries.",
+    "expect": "#t",
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap/heap-snapshot-survives-allocations-and-gc",
+    "source": "(import (scheme base) (myscheme heap)) (define s (heap-stats)) (define saved-free (cdr (assq 'free-cells s))) (define kept (make-vector 128 42)) (gc) (and (= saved-free (cdr (assq 'free-cells s))) (= (vector-ref kept 127) 42) (= (+ (cdr (assq 'used-cells s)) (cdr (assq 'free-cells s))) 32767))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap/heap-gc-return-range",
+    "source": "(import (scheme base) (myscheme heap)) (let ((free (gc))) (and (exact-integer? free) (<= 0 free 32767)))",
+    "expect": "#t",
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap/heap-total-cells-arity",
+    "source": "(heap-total-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-free-cells-arity",
+    "source": "(heap-free-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-used-cells-arity",
+    "source": "(heap-used-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-gc-count-arity",
+    "source": "(gc-count 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-stats-arity",
+    "source": "(heap-stats 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-type-counts-match-coherent-snapshot",
+    "source": "(import (scheme base) (myscheme heap)) (let ((s (heap-stats))) (let ((rows (cdr (assq 'by-type s))) (used (cdr (assq 'used-cells s)))) (and (= (length rows) 35) (= (cdr (assq 'unknown rows)) 0) (let loop ((rows rows) (n 0)) (if (null? rows) (= n used) (and (pair? (car rows)) (symbol? (caar rows)) (exact-integer? (cdar rows)) (<= 0 (cdar rows) 32767) (loop (cdr rows) (+ n (cdar rows)))))))))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap/heap-byte-counters-cover-full-capacity-without-overflow",
+    "source": "(import (scheme base) (myscheme heap)) (and (= (heap-total-bytes) 262136.0) (inexact? (heap-total-bytes)) (<= 0.0 (heap-free-bytes) 262136.0) (<= 0.0 (heap-used-bytes) 262136.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap/heap-by-type-locates-vector-header-and-backing-pairs",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (define before (heap-by-type)) (define kept (make-vector 256 42)) (gc) (define after (heap-by-type)) (and (> (cdr (assq 'vectors after)) (cdr (assq 'vectors before))) (>= (- (cdr (assq 'pairs after)) (cdr (assq 'pairs before))) 256) (= (vector-ref kept 255) 42))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap/heap-by-type-locates-string-text-storage",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (define before (heap-by-type)) (define kept (make-string 128 #\\x)) (gc) (define after (heap-by-type)) (and (> (cdr (assq 'strings after)) (cdr (assq 'strings before))) (>= (- (cdr (assq 'text-chunks after)) (cdr (assq 'text-chunks before))) 32) (= (string-length kept) 128))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap/heap-type-report-survives-later-collection",
+    "source": "(import (scheme base) (myscheme heap)) (define saved (heap-stats)) (define old-types (map cdr (cdr (assq 'by-type saved)))) (define kept (make-vector 256 42)) (gc) (and (equal? old-types (map cdr (cdr (assq 'by-type saved)))) (= (apply + old-types) (cdr (assq 'used-cells saved))) (= (vector-ref kept 255) 42))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap/heap-by-type-arity",
+    "source": "(heap-by-type 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-total-bytes-arity",
+    "source": "(heap-total-bytes 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-free-bytes-arity",
+    "source": "(heap-free-bytes 1)",
+    "error": true
+  },
+  {
+    "name": "heap/heap-used-bytes-arity",
+    "source": "(heap-used-bytes 1)",
+    "error": true
+  },
+  {
+    "name": "bootstrap-index/all-bootstrap-root-bindings-have-index-locations",
+    "source": "(let loop ((bs (%environment-bindings %syntax-home)) (n 0)) (if (null? bs) (> n 200) (and (eq? (%binding %syntax-home (caar bs)) (car bs)) (loop (cdr bs) (+ n 1)))))",
+    "expect": "#t",
+    "max_steps": 120000000
+  },
+  {
+    "name": "bootstrap-index/root-definition-after-child-miss",
+    "source": "(define child (%new-environment %syntax-home)) (and (not (%binding child 'index-late)) (begin (%bind-in! 'index-late 42 %syntax-home) (= (eval 'index-late child) 42)))",
+    "expect": "#t",
+    "max_steps": 120000000
+  },
+  {
+    "name": "bootstrap-index/child-definition-shadows-indexed-parent",
+    "source": "(define child (%new-environment %syntax-home)) (define old (%binding %syntax-home 'map)) (eval '(define map 42) child) (and (= (eval 'map child) 42) (eq? old (%binding %syntax-home 'map)) (procedure? map))",
+    "expect": "#t",
+    "max_steps": 120000000
+  },
+  {
+    "name": "bootstrap-index/indexed-root-alias-is-readable",
+    "source": "(define child (%new-environment %syntax-home)) (%alias-in! 'indexed-add (%binding %syntax-home '+) child) (= (eval '(indexed-add 20 22) child) 42)",
+    "expect": "#t",
+    "max_steps": 120000000
+  },
+  {
+    "name": "bootstrap-index/indexed-root-alias-is-readonly",
+    "source": "(define child (%new-environment %syntax-home)) (%alias-in! 'indexed-add (%binding %syntax-home '+) child) (eval '(set! indexed-add (lambda args 0)) child)",
+    "error": true,
+    "max_steps": 120000000
+  },
+  {
+    "name": "console-encoding/underscore-text-port-preserves-ascii",
+    "source": "(let ((p (open-output-string))) (display \"_\" p) (write-char #\\_ p) (write '_ p) (map char->integer (string->list (get-output-string p))))",
+    "expect": "(95 95 95)"
+  },
+  {
+    "name": "console-encoding/underscore-current-output-port-preserves-ascii",
+    "source": "(let ((p (open-output-string))) (parameterize ((current-output-port p)) (display \"_\") (write-char #\\_) (write '_)) (map char->integer (string->list (get-output-string p))))",
+    "expect": "(95 95 95)"
+  },
+  {
+    "name": "console-encoding/underscore-and-petscii-bytevector-values-stay-distinct",
+    "source": "(let ((p (open-output-bytevector))) (write-u8 95 p) (write-u8 164 p) (get-output-bytevector p))",
+    "expect": "#u8(95 164)"
+  },
+  {
+    "name": "console-encoding/underscore-symbol-string-roundtrip-remains-ascii",
+    "source": "(let ((p (open-output-string))) (write 'a_b p) (list (equal? (read (open-input-string (get-output-string p))) 'a_b) (map char->integer (string->list (get-output-string p)))))",
+    "expect": "(#t (97 95 98))"
+  }
+]

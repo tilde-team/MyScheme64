@@ -1,0 +1,31 @@
+{
+  "passed": 1,
+  "total": 1,
+  "program_sha256": "f63b14eebbfac09a071d43d1c9d39fcf7ff8ed8b4d4139152b6c6b53f1cd6882",
+  "suite_sha256": {
+    "tests\\plotting-grid-memory.json": "697080e82e57653e64847af3b849420bd58c478860461597c487a4ec52db4c31"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards",
+  "seconds": 411.401,
+  "timing_note": "Sum of completed-prefix duration and parallel-shard duration; orchestration gap excluded.",
+  "source_reports": [
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\plot-speed-validation-20261215\\grid-memory\\part-1\\results.json",
+      "sha256": "133ce14f932ef4b0eae713929d9111067fd9434eb442c44b5545233ab5fb5175",
+      "selected_indices": [
+        0
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "plot-eight-by-eight-wire-retains-grid-and-free-heap",
+      "suite": "plotting-grid-memory.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 47
+    }
+  ]
+}

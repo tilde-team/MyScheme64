@@ -1,0 +1,57 @@
+{
+  "program_sha256": "1619cf3c4f7771e556a7587d8d2d244c1fcdc7fa91a89ff2744d768644a5e49a",
+  "baseline_program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
+  "passed": 10,
+  "total": 10,
+  "engine": "py65 NMOS6502 / assembled native graphics / modeled REU",
+  "timing_note": "Cycle counts excluded: this model does not emulate VIC or DMA stalls.",
+  "seconds": 30.075,
+  "tests": [
+    {
+      "name": "all-span-bit-alignments-and-row-boundaries",
+      "passed": true,
+      "comparisons": 768
+    },
+    {
+      "name": "single-byte-span-masks-preserve-neighbor-bits",
+      "passed": true,
+      "comparisons": 72
+    },
+    {
+      "name": "full-width-span-coalesces-to-byte-transfers",
+      "passed": true,
+      "baseline_dma": 640,
+      "optimized_dma": 80
+    },
+    {
+      "name": "dirty-byte-read-after-write-and-erase",
+      "passed": true
+    },
+    {
+      "name": "cache-misses-flush-old-address-before-new-load",
+      "passed": true
+    },
+    {
+      "name": "cache-flush-restores-descriptor-after-palette-dma",
+      "passed": true
+    },
+    {
+      "name": "bitmap-clear-discards-stale-dirty-byte-and-invalidates-cache",
+      "passed": true
+    },
+    {
+      "name": "horizontal-line-fastpath-signed-clipping",
+      "passed": true,
+      "comparisons": 18
+    },
+    {
+      "name": "sloped-lines-match-bresenham-reference",
+      "passed": true,
+      "comparisons": 24
+    },
+    {
+      "name": "public-draw-finish-commits-last-byte",
+      "passed": true
+    }
+  ]
+}

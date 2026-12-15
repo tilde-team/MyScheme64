@@ -1,0 +1,9 @@
+[
+  {
+    "name": "plot-eight-by-eight-wire-retains-grid-and-free-heap",
+    "source": "(import (scheme base) (myscheme plot) (myscheme graphics) (myscheme heap)) (let* ((g (plot-grid (lambda (x y) (+ (* x x) (* y y))) -2 2 -2 2 8 8)) (p (make-plot -2 2 -2 2 '((axes . #f))))) (plot-wireframe! p g) (plot-render! p) (gc) (and (plot? p) (plot-grid? g) (= (vector-length (vector-ref g 1)) 8) (= (vector-length (vector-ref g 2)) 8) (= (vector-length (vector-ref g 3)) 8) (let rows ((i 0)) (or (= i 8) (and (= (vector-length (vector-ref (vector-ref g 3) i)) 8) (rows (+ i 1))))) (< (abs (- (vector-ref (vector-ref (vector-ref g 3) 0) 0) 8.0)) 0.001) (< (abs (- (vector-ref (vector-ref (vector-ref g 3) 7) 7) 8.0)) 0.001) (eq? (vector-ref (car (plot-series p)) 1) g) (= (graphics-pixel 36 18) 1) (> (heap-free-cells) 0)))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 2000000000
+  }
+]
