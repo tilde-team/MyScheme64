@@ -5,7 +5,7 @@ param(
     [switch]$Conformance,
     [string]$Vice = (Join-Path $PSScriptRoot '..\GTK3VICE-3.10-win64\bin\x64sc.exe'),
     [ValidateRange(1, 86400)][int]$TestTimeoutSeconds = 3600,
-    [ValidateRange(-1, 15)][int]$UltimateTurboIndex = -1
+    [ValidateRange(-1, 15)][int]$UltimateTurboIndex = 15
 )
 $ErrorActionPreference = 'Stop'
 $OutputDirectory = [System.IO.Path]::GetFullPath($OutputDirectory)
@@ -42,7 +42,7 @@ try {
         )
         foreach ($suite in @(
             'base-more', 'bootstrap-index', 'conformance-audit', 'console-encoding', 'control', 'core', 'data',
-            'derived', 'gc', 'libraries', 'macros', 'numeric-read',
+            'derived', 'gc', 'heap', 'libraries', 'macros', 'numeric-read',
             'ports', 'r7rs-required', 'reader', 'reu',
             'runtime', 'syntax', 'float', 'graphics', 'plotting', 'time'
         )) {

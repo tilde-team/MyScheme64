@@ -1,0 +1,256 @@
+{
+  "passed": 24,
+  "total": 24,
+  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+  "suite_sha256": {
+    "tests\\heap.json": "3e9a85336f1f739d3751aaec9ed4bac1f11fca8c8a7e44e73167697fc2d6952b"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / deterministic shards",
+  "seconds": 88.31,
+  "timing_note": "Sum of completed-prefix duration and parallel-shard duration; orchestration gap excluded.",
+  "source_reports": [
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\unified-heap-validation-20261215\\heap-corrected\\part-1\\results.json",
+      "sha256": "6b8861bb9f83da4d89bb5b39fffa52058ff1dd543cfca7a842dacacc6ba24445",
+      "selected_indices": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\unified-heap-validation-20261215\\heap-corrected\\part-2\\results.json",
+      "sha256": "4c4755f9487388ab90a1e4ada38131d923d2e52dbd0a814f91b6e58e6c49deef",
+      "selected_indices": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\unified-heap-validation-20261215\\heap-corrected\\part-3\\results.json",
+      "sha256": "48b27adcc9e29a50a71a7b9701ae5e30795e30b6af1ccd4d97559badb08c845e",
+      "selected_indices": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22
+      ]
+    },
+    {
+      "path": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\unified-heap-validation-20261215\\heap-corrected\\part-4\\results.json",
+      "sha256": "3ba78cc46e74b189c7cb357dd4bb6356a856e1b5a80b672f2d00017f7877e4c9",
+      "selected_indices": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "heap-library-registration",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-library-isolated-environment",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "32767",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-snapshot-keys-and-invariants",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap-individual-counter-ranges",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-allocation-consumes-free-cells",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 5
+    },
+    {
+      "name": "heap-gc-reclaims-cleared-vector-elements",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "heap-gc-counter-increments",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap-statistics-do-not-force-gc",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap-snapshot-survives-allocations-and-gc",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "heap-gc-return-range",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 1
+    },
+    {
+      "name": "heap-total-cells-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-free-cells-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-used-cells-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-gc-count-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-stats-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-type-counts-match-coherent-snapshot",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 2
+    },
+    {
+      "name": "heap-byte-counters-cover-full-capacity-without-overflow",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-by-type-locates-vector-header-and-backing-pairs",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 4
+    },
+    {
+      "name": "heap-by-type-locates-string-text-storage",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "heap-type-report-survives-later-collection",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "#t",
+      "error": 0,
+      "garbage_collections": 3
+    },
+    {
+      "name": "heap-by-type-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-total-bytes-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-free-bytes-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    },
+    {
+      "name": "heap-used-bytes-arity",
+      "suite": "heap.json",
+      "passed": true,
+      "actual": "",
+      "error": 3,
+      "garbage_collections": 0
+    }
+  ]
+}

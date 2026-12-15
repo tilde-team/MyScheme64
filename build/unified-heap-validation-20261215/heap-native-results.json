@@ -1,0 +1,75 @@
+{
+  "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
+  "engine": "py65 NMOS 6502 / assembled heap runtime / modeled 16 MiB REU DMA",
+  "passed": 13,
+  "total": 13,
+  "seconds": 57.05,
+  "tests": [
+    {
+      "name": "runtime-init-resets-counters-and-free-list",
+      "passed": true,
+      "instructions": 571731
+    },
+    {
+      "name": "allocator-decrements-current-count-across-byte-borrow",
+      "passed": true,
+      "allocated": 257
+    },
+    {
+      "name": "empty-heap-statistics-sample-before-one-result-allocation",
+      "passed": true
+    },
+    {
+      "name": "collection-count-preserves-unsigned-boundaries",
+      "passed": true,
+      "values": [
+        0,
+        32767,
+        32768,
+        65535
+      ]
+    },
+    {
+      "name": "snapshot-is-coherent-and-does-not-force-collection",
+      "passed": true
+    },
+    {
+      "name": "profile-counts-free-heap-and-preserves-source-reader-and-intern-storage",
+      "passed": true,
+      "bulk_page_fetches": 1024,
+      "returned_values": 40,
+      "result_cells": 80
+    },
+    {
+      "name": "profile-flushes-dirty-cached-tags-and-counts-across-byte-carry",
+      "passed": true,
+      "allocated": 257
+    },
+    {
+      "name": "profile-categorizes-every-tag-and-unknown-tags",
+      "passed": true,
+      "bins": 36,
+      "allocated": 852
+    },
+    {
+      "name": "full-heap-statistics-preserve-pre-collection-values",
+      "passed": true
+    },
+    {
+      "name": "snapshot-survives-automatic-collection-during-result-construction",
+      "passed": true
+    },
+    {
+      "name": "profile-keeps-frozen-counts-and-entire-result-rooted-through-automatic-collection",
+      "passed": true
+    },
+    {
+      "name": "collection-count-saturates-at-65535",
+      "passed": true
+    },
+    {
+      "name": "gc-result-measures-free-cells-before-its-result-allocation",
+      "passed": true
+    }
+  ]
+}

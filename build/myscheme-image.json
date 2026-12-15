@@ -1,11 +1,11 @@
 {
   "format": "MyScheme REU loader 2",
-  "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
-  "native_sha256": "d76110a94bbf6966d39af2a629a968f61986a01d158b2d7c3918ef69d65f1bf7",
-  "native_bytes": 43867,
-  "native_packed_bytes": 28361,
-  "prelude_packed_bytes": 21373,
-  "program_bytes": 50336,
-  "native_end": 45914,
-  "ultimate_startup_turbo_index": -1
+  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+  "native_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
+  "native_bytes": 44410,
+  "native_packed_bytes": 28677,
+  "prelude_packed_bytes": 21778,
+  "program_bytes": 51141,
+  "native_end": 46457,
+  "ultimate_startup_turbo_index": 15
 }

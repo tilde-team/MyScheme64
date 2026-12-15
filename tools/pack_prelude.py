@@ -3,7 +3,7 @@ from pathlib import Path
 from lzpack import compress, decompress
 import huffpack
 ROOT = Path(__file__).resolve().parents[1]
-names = ['library.scm','library_extra.scm','data.scm','base_more.scm','float.scm','graphics.scm','macros.scm','libraries.scm','time.scm','plotting.scm']
+names = ['library.scm','library_extra.scm','data.scm','base_more.scm','float.scm','graphics.scm','macros.scm','libraries.scm','time.scm','heap.scm','plotting.scm']
 source = b'\n'.join((ROOT/n).read_bytes() for n in names if (ROOT/n).exists())
 source += b'\n(%register-builtins)\n' if (ROOT/'libraries.scm').exists() else b''
 source += b"\n(%register-if-complete '(scheme inexact) %inexact-exports)\n" if (ROOT/'float.scm').exists() else b''
@@ -12,6 +12,7 @@ source += b"\n(%register-library '(myscheme graphics) %graphics-exports)\n" if (
 source += b"\n(%register-library '(myscheme plot) %plot-exports)\n" if (ROOT/'plotting.scm').exists() else b''
 source += b"\n(%register-if-complete '(scheme time) '(current-jiffy jiffies-per-second current-second))\n" if (ROOT/'time.scm').exists() else b''
 source += b"\n(%register-library '(myscheme time) %time-exports)\n" if (ROOT/'time.scm').exists() else b''
+source += b"\n(%register-library '(myscheme heap) %heap-exports)\n" if (ROOT/'heap.scm').exists() else b''
 # Lexical minification leaves original source files readable. Quoted strings,
 # escaped identifiers, and character literals are copied byte-for-byte.
 tokens=[]

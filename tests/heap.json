@@ -1,0 +1,137 @@
+[
+  {
+    "name": "heap-library-registration",
+    "source": "(import (scheme base) (myscheme heap)) (and (procedure? heap-stats) (procedure? heap-by-type) (procedure? heap-total-cells) (procedure? heap-free-cells) (procedure? heap-used-cells) (procedure? heap-total-bytes) (procedure? heap-free-bytes) (procedure? heap-used-bytes) (procedure? gc-count) (procedure? gc))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap-library-isolated-environment",
+    "source": "(eval '(heap-total-cells) (environment '(scheme base) '(myscheme heap)))",
+    "expect": "32767"
+  },
+  {
+    "name": "heap-snapshot-keys-and-invariants",
+    "source": "(import (scheme base) (myscheme heap)) (let ((s (heap-stats))) (let ((total (cdr (assq 'total-cells s))) (used (cdr (assq 'used-cells s))) (free (cdr (assq 'free-cells s))) (bytes (cdr (assq 'cell-bytes s))) (collections (cdr (assq 'collections s)))) (and (= (length s) 9) (= total 32767) (= bytes 8) (exact-integer? used) (exact-integer? free) (>= used 0) (>= free 0) (= total (+ used free)) (>= collections 0) (= (cdr (assq 'total-bytes s)) (* 8.0 total)) (= (cdr (assq 'used-bytes s)) (* 8.0 used)) (= (cdr (assq 'free-bytes s)) (* 8.0 free)))))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap-individual-counter-ranges",
+    "source": "(import (scheme base) (myscheme heap)) (and (= (heap-total-cells) 32767) (exact-integer? (heap-free-cells)) (exact-integer? (heap-used-cells)) (< 0 (heap-used-cells) 32767) (< 0 (heap-free-cells) 32767) (>= (gc-count) 0))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap-allocation-consumes-free-cells",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (heap-free-cells))) (let ((kept (make-vector 1000 42))) (and (> (- before (heap-free-cells)) 500) (= (vector-ref kept 999) 42))))",
+    "expect": "#t",
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap-gc-reclaims-cleared-vector-elements",
+    "source": "(import (scheme base) (myscheme heap)) (define obsolete (make-vector 8 #f)) (do ((i 0 (+ i 1))) ((= i 8)) (vector-set! obsolete i (make-vector 64 42))) (define before (gc)) (vector-fill! obsolete #f) (gc) (and (> (- (heap-free-cells) before) 256) (= (vector-length obsolete) 8) (eq? (vector-ref obsolete 0) #f) (eq? (vector-ref obsolete 7) #f))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap-gc-counter-increments",
+    "source": "(import (scheme base) (myscheme heap)) (let ((before (gc-count))) (gc) (= (gc-count) (+ before 1)))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap-statistics-do-not-force-gc",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (let ((before (gc-count))) (heap-stats) (heap-free-cells) (heap-used-cells) (heap-total-cells) (= before (gc-count)))",
+    "expect": "#t",
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap-snapshot-survives-allocations-and-gc",
+    "source": "(import (scheme base) (myscheme heap)) (define s (heap-stats)) (define saved-free (cdr (assq 'free-cells s))) (define kept (make-vector 128 42)) (gc) (and (= saved-free (cdr (assq 'free-cells s))) (= (vector-ref kept 127) 42) (= (+ (cdr (assq 'used-cells s)) (cdr (assq 'free-cells s))) 32767))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap-gc-return-range",
+    "source": "(import (scheme base) (myscheme heap)) (let ((free (gc))) (and (exact-integer? free) (<= 0 free 32767)))",
+    "expect": "#t",
+    "max_steps": 30000000
+  },
+  {
+    "name": "heap-total-cells-arity",
+    "source": "(heap-total-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap-free-cells-arity",
+    "source": "(heap-free-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap-used-cells-arity",
+    "source": "(heap-used-cells 1)",
+    "error": true
+  },
+  {
+    "name": "heap-gc-count-arity",
+    "source": "(gc-count 1)",
+    "error": true
+  },
+  {
+    "name": "heap-stats-arity",
+    "source": "(heap-stats 1)",
+    "error": true
+  },
+  {
+    "name": "heap-type-counts-match-coherent-snapshot",
+    "source": "(import (scheme base) (myscheme heap)) (let ((s (heap-stats))) (let ((rows (cdr (assq 'by-type s))) (used (cdr (assq 'used-cells s)))) (and (= (length rows) 35) (= (cdr (assq 'unknown rows)) 0) (let loop ((rows rows) (n 0)) (if (null? rows) (= n used) (and (pair? (car rows)) (symbol? (caar rows)) (exact-integer? (cdar rows)) (<= 0 (cdar rows) 32767) (loop (cdr rows) (+ n (cdar rows)))))))))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap-byte-counters-cover-full-capacity-without-overflow",
+    "source": "(import (scheme base) (myscheme heap)) (and (= (heap-total-bytes) 262136.0) (inexact? (heap-total-bytes)) (<= 0.0 (heap-free-bytes) 262136.0) (<= 0.0 (heap-used-bytes) 262136.0))",
+    "expect": "#t"
+  },
+  {
+    "name": "heap-by-type-locates-vector-header-and-backing-pairs",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (define before (heap-by-type)) (define kept (make-vector 256 42)) (gc) (define after (heap-by-type)) (and (> (cdr (assq 'vectors after)) (cdr (assq 'vectors before))) (>= (- (cdr (assq 'pairs after)) (cdr (assq 'pairs before))) 256) (= (vector-ref kept 255) 42))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap-by-type-locates-string-text-storage",
+    "source": "(import (scheme base) (myscheme heap)) (gc) (define before (heap-by-type)) (define kept (make-string 128 #\\x)) (gc) (define after (heap-by-type)) (and (> (cdr (assq 'strings after)) (cdr (assq 'strings before))) (>= (- (cdr (assq 'text-chunks after)) (cdr (assq 'text-chunks before))) 32) (= (string-length kept) 128))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap-type-report-survives-later-collection",
+    "source": "(import (scheme base) (myscheme heap)) (define saved (heap-stats)) (define old-types (map cdr (cdr (assq 'by-type saved)))) (define kept (make-vector 256 42)) (gc) (and (equal? old-types (map cdr (cdr (assq 'by-type saved)))) (= (apply + old-types) (cdr (assq 'used-cells saved))) (= (vector-ref kept 255) 42))",
+    "expect": "#t",
+    "require_gc": true,
+    "max_steps": 60000000
+  },
+  {
+    "name": "heap-by-type-arity",
+    "source": "(heap-by-type 1)",
+    "error": true
+  },
+  {
+    "name": "heap-total-bytes-arity",
+    "source": "(heap-total-bytes 1)",
+    "error": true
+  },
+  {
+    "name": "heap-free-bytes-arity",
+    "source": "(heap-free-bytes 1)",
+    "error": true
+  },
+  {
+    "name": "heap-used-bytes-arity",
+    "source": "(heap-used-bytes 1)",
+    "error": true
+  }
+]

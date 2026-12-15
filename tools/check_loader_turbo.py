@@ -62,7 +62,7 @@ def main():
     parser.add_argument('--work-dir', type=Path, default=ROOT / 'build/loader-turbo-tests')
     parser.add_argument('--json', type=Path, default=ROOT / 'build/loader-turbo-results.json')
     parser.add_argument('--candidate-dir', type=Path,
-                        help='Also check both complete PRGs and their loader labels from this build.')
+                        help='Also check the complete unified myscheme.prg and its loader labels.')
     options = parser.parse_args()
     work = options.work_dir.resolve()
     work.mkdir(parents=True, exist_ok=True)
@@ -76,7 +76,7 @@ def main():
         return '"' + str(path).replace('\\', '/') + '"'
 
     fixtures = {}
-    for variant, index in [('normal', -1), ('turbo', 15)]:
+    for variant, index in [('opt-out', -1), ('unified', 15)]:
         prefix = work / variant
         source = (f'NATIVE_LOAD = $1000\nNATIVE_START = $1000\n'
                   f'NATIVE_SIZE = {len(native)}\nPACKED_NATIVE_SIZE = {len(packed)}\n'
@@ -94,7 +94,7 @@ def main():
                              read_labels(prefix.with_suffix('.labels')))
     records = []
 
-    def run_helper(name, registers, expected, *, delayed=False, timeout=False, variant='turbo'):
+    def run_helper(name, registers, expected, *, delayed=False, timeout=False, variant='unified'):
         program, labels = fixtures[variant]
         load = int.from_bytes(program[:2], 'little')
         begin = labels['relocated_stub'] - load + 2
@@ -186,30 +186,30 @@ def main():
                             firmware_reset_injected=reset))
         print('PASS', name, flush=True)
 
-    run_loader('normal-build-never-touches-present-turbo-registers', 'normal', Registers(gate=0))
-    run_loader('turbo-build-on-standard-C64-never-writes-registers', 'turbo', Registers(exposed=False))
-    run_loader('turbo-loader-reasserts-request-after-decompression', 'turbo', Registers())
-    run_loader('post-decompression-request-recovers-late-firmware-reset', 'turbo', Registers(gate=0), True)
+    run_loader('explicit-opt-out-never-touches-present-turbo-registers', 'opt-out', Registers(gate=0))
+    run_loader('unified-build-on-standard-C64-never-writes-registers', 'unified', Registers(exposed=False))
+    run_loader('unified-loader-reasserts-request-after-decompression', 'unified', Registers())
+    run_loader('post-decompression-request-recovers-late-firmware-reset', 'unified', Registers(gate=0), True)
     if options.candidate_dir:
         candidate = options.candidate_dir.resolve()
-        for stem, variant in [('myscheme', 'candidate-normal'), ('myscheme-turbo', 'candidate-turbo')]:
-            fixtures[variant] = ((candidate / (stem + '.prg')).read_bytes(),
-                                 read_labels(candidate / (stem + '-loader.labels')))
+        fixtures['candidate'] = ((candidate / 'myscheme.prg').read_bytes(),
+                                 read_labels(candidate / 'myscheme-loader.labels'))
+        assert fixtures['candidate'][1]['ULTIMATE_TURBO_INDEX'] == 15
         candidate_native = (candidate / 'myscheme-native.prg').read_bytes()[2:]
         candidate_scheme = (candidate / 'prelude.pack').read_bytes()
         run_helper('candidate-ignored-speed-write-retried', Registers(ready_cycles=50_000), True,
-                   delayed=True, variant='candidate-turbo')
-        run_loader('candidate-normal-build-has-no-register-writes', 'candidate-normal', Registers(gate=0),
+                   delayed=True, variant='candidate')
+        run_loader('candidate-standard-C64-has-no-register-writes', 'candidate', Registers(exposed=False),
                    expected_native=candidate_native, expected_scheme=candidate_scheme)
-        run_loader('candidate-standard-C64-has-no-register-writes', 'candidate-turbo', Registers(exposed=False),
-                   expected_native=candidate_native, expected_scheme=candidate_scheme)
-        run_loader('candidate-late-firmware-reset-recovered-after-full-decode', 'candidate-turbo', Registers(gate=0),
+        run_loader('candidate-late-firmware-reset-recovered-after-full-decode', 'candidate', Registers(gate=0),
                    True, expected_native=candidate_native, expected_scheme=candidate_scheme)
     report = dict(engine='py65 NMOS 6502 / actual loader assembly / modeled Ultimate registers and REU',
                   loader_source_sha256=hashlib.sha256((ROOT / 'loader.asm').read_bytes()).hexdigest(),
                   passed=len(records), total=len(records), tests=records,
                   fixtures={name: hashlib.sha256(value[0]).hexdigest() for name, value in fixtures.items()},
                   limitations='Register timing is modeled; physical Ultimate acceleration is not emulated.')
+    if options.candidate_dir:
+        report['program_sha256'] = report['fixtures']['candidate']
     options.json.parent.mkdir(parents=True, exist_ok=True)
     options.json.write_text(json.dumps(report, indent=2) + '\n')
     print(f'{len(records)}/{len(records)} loader turbo checks passed')

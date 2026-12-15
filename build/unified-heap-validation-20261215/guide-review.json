@@ -1,0 +1,19 @@
+{
+  "pages": 60,
+  "rendered_pages": 60,
+  "contact_sheets": 4,
+  "reviewed_all_page_layouts": true,
+  "new_chapter_pages": [
+    29,
+    30,
+    31,
+    32
+  ],
+  "encoding_issues": 0,
+  "page_bound_overflows": 0,
+  "render_tool": "Poppler pdftoppm",
+  "text_check_tool": "PyMuPDF",
+  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+  "pdf_sha256": "6cfdae1c1e67d03ff45ea45a7ac3076573b9b605fa6bc15c6bcff3b569e4e9cf",
+  "pdf_bytes": 286609
+}

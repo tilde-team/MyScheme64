@@ -1808,6 +1808,8 @@ prim_gc:
     sta num+1
     jmp make_integer
 
+.include "heap_stats.asm"
+
 pm_mode: .byte 0
 pm_sign: .byte 0
 pm_dividend_sign: .byte 0
@@ -2066,6 +2068,24 @@ primitive_table:
     .byte 1,1
     .byte 103,99,0 ; gc
     .word prim_gc
+    .byte 0,0
+    .null "heap-total-cells"
+    .word prim_heap_total_cells
+    .byte 0,0
+    .null "heap-free-cells"
+    .word prim_heap_free_cells
+    .byte 0,0
+    .null "heap-used-cells"
+    .word prim_heap_used_cells
+    .byte 0,0
+    .null "gc-count"
+    .word prim_gc_count
+    .byte 0,0
+    .null "%heap-snapshot"
+    .word prim_heap_snapshot
+    .byte 0,0
+    .null "%heap-profile"
+    .word prim_heap_profile
     .byte 0,0
     .byte 97,112,112,108,121,0 ; apply
     .word prim_apply

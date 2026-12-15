@@ -1,0 +1,41 @@
+{
+  "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
+  "engine": "py65 NMOS6502 / assembled binding index and GC / 16 MiB REU",
+  "passed": 8,
+  "total": 8,
+  "tests": [
+    {
+      "name": "clear-complete-index-and-capture-root",
+      "passed": true
+    },
+    {
+      "name": "negative-then-new-binding-and-stable-location-update",
+      "passed": true
+    },
+    {
+      "name": "child-shadowing-and-parent-definition-after-miss",
+      "passed": true
+    },
+    {
+      "name": "hygienic-identifiers-use-normal-lexical-fallback",
+      "passed": true
+    },
+    {
+      "name": "indexed-alias-follows-shared-location-and-remains-readonly",
+      "passed": true
+    },
+    {
+      "name": "every-root-frame-entry-has-exact-index-location",
+      "passed": true,
+      "bindings": 3
+    },
+    {
+      "name": "root-bound-noninterned-symbol-survives-garbage-collection",
+      "passed": true
+    },
+    {
+      "name": "reclaimed-negative-symbol-handle-can-be-defined-after-reuse",
+      "passed": true
+    }
+  ]
+}

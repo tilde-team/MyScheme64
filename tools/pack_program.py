@@ -10,7 +10,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=ROOT/'build')
     parser.add_argument('--assembler',type=Path,default=ROOT.parent/'64tass-1.60.3243/64tass.exe')
-    parser.add_argument('--ultimate-turbo-index',type=int,default=-1,choices=range(-1,16))
+    parser.add_argument('--ultimate-turbo-index',type=int,default=15,choices=range(-1,16),
+                        help='Request this startup speed on exposed Ultimate registers (default: 15; -1 disables).')
     parser.add_argument('--program-name',default='myscheme.prg')
     args=parser.parse_args(); out=args.output.resolve(); out.mkdir(exist_ok=True,parents=True)
     if Path(args.program_name).name!=args.program_name or not args.program_name.endswith('.prg'):
@@ -18,7 +19,9 @@ def main():
     stem=Path(args.program_name).stem
     native=(out/'myscheme-native.prg').read_bytes(); payload=native[2:]
     load=int.from_bytes(native[:2],'little'); labels=read_labels(out/'myscheme.labels')
-    if load+len(payload)>0xc000: raise SystemExit('Resident native code exceeds $BFFF')
+    native_limit=labels.get('heap_cache',0xc000)
+    if load+len(payload)>native_limit:
+        raise SystemExit(f'Resident native code overlaps work RAM at ${native_limit:04X}')
     choices=[]
     for minimum in (3,4):
         for lazy in (False,True):

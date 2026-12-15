@@ -76,10 +76,14 @@ ellipse procedures use the inexact numeric library to find clipped boundaries.
 
 Ultimate hardware turbo
 
-Turbo is opt-in. The ordinary myscheme.prg startup leaves speed unchanged;
-the supplied myscheme-turbo.prg requests index15 before initialization if
-the Ultimate exposes its turbo registers. On a normal C64 or
-ordinary VICE C64 configuration, the following report unavailable and leave
+The single myscheme.prg requests speed index 15 before native decompression
+and again before Scheme initialization when the Ultimate exposes its turbo
+registers. It enables the separate turbo gate when exposed and retries
+briefly if firmware ignores a request. Enable software turbo control in the
+Ultimate menu first. Manual/off modes keep their current speed. To build
+with automatic startup turbo disabled, use ./build.ps1 -UltimateTurboIndex -1.
+On a normal C64 or ordinary VICE C64 configuration, the following report
+unavailable and leave
 the hardware untouched:
 
   (turbo-supported?)                         -> #f

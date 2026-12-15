@@ -7,7 +7,7 @@ assemble programs, prepare disk images, and test the emulator; they are not
 an execution backend for Scheme calculations.
 
 This guide describes the December 2026 build with finite floating point,
-graphics, native plots, timing, and Ultimate turbo controls. It documents the
+graphics, native plots, timing, heap statistics, and Ultimate turbo controls. It documents the
 implemented interface and its practical limits. Passing the supplied tests
 is regression evidence, not formal certification of every R7RS behavior.
 
@@ -19,11 +19,9 @@ interpreter, but the ready-to-run release is `MyScheme`.
 
 | File | Purpose |
 | --- | --- |
-| `myscheme.prg` | Normal self-contained C64 executable. |
-| `myscheme-turbo.prg` | Same interpreter with opt-in Ultimate startup turbo. |
-| `myscheme.d64` | Conventional disk-image filename; use the timing disk below for this release. |
-| `myscheme-time.d64` | Timing-enabled release disk; use this for the new timing build. |
-| `run-vice.ps1` | Launch the normal PRG with a 16 MiB REU. |
+| `myscheme.prg` | Unified self-contained executable for C64, Ultimate and VICE. |
+| `myscheme.d64` | Release disk containing `MYSCHEME` first, followed by Scheme examples. |
+| `run-vice.ps1` | Launch the unified PRG with a 16 MiB REU. |
 | `examples/plot-gallery.scm` | Four-panel plotting example. |
 | `examples/plots-2d.scm`, `examples/plots-3d.scm` | More plotting examples. |
 | `build/release-validation.json` | Build hashes and matching test reports. |
@@ -40,7 +38,7 @@ initialization. It returns to normal speed at the first input request.
 Its default emulator is the sibling
 `GTK3VICE-3.10-win64/bin/x64sc.exe`; `-Vice` accepts another executable.
 The ordinary launcher does not automatically attach the example disk.
-Attach `myscheme-time.d64` to drive 8 in VICE for this timing release.
+Attach `myscheme.d64` to drive 8 in VICE to use the examples.
 
 For manual VICE startup, enable REU emulation and select 16384 KiB. Attach
 the release D64 to an emulated 1541 or 1541-II drive as device 8. From BASIC:
@@ -56,12 +54,14 @@ Run the packed `myscheme.prg`; `build/myscheme-native.prg` is an intermediate
 image used by the build, not the complete standalone application.
 
 On an Ultimate, enable a 16 MiB REU, mount the D64 on its emulated 1541
-drive, and load the PRG in the same way. The normal PRG leaves speed
-unchanged. The turbo PRG requests hardware speed index 15 when the
-Ultimate exposes its software turbo registers; configure the Ultimate's
-software-control mode first. Physical Ultimate clock changes have not been
-tested. Stock-speed initialization and complex plots are slow, so VICE
-warp or Ultimate turbo is useful.
+drive, and load the same PRG. Enable "C64U Turbo Registers" in the Ultimate
+Turbo Control menu ("U64 Turbo Registers" on older boards) to permit startup
+acceleration. The unified loader requests hardware speed index 15 when the
+registers are exposed. It leaves unavailable hardware untouched, so ordinary
+VICE uses its configured speed. If software control is disabled on the
+Ultimate, its menu speed remains in effect. Physical Ultimate clock changes
+have not been tested. Stock-speed initialization and complex plots are slow,
+so VICE warp or Ultimate turbo is useful.
 
 Wait for the MyScheme banner and the `>` prompt. Reset the emulated or
 physical C64 to exit the interpreter. Reset discards the current Scheme
@@ -601,7 +601,7 @@ The provided standard libraries are:
 | `(scheme time)` | `current-jiffy`, `jiffies-per-second`, `current-second`. |
 
 Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`,
-`(myscheme plot)`, and `(myscheme time)`. The timing chapter explains
+`(myscheme plot)`, `(myscheme time)`, and `(myscheme heap)`. The timing chapter explains
 the `time` macro, elapsed-clock limits, and calendar calibration.
 REU and native file helpers remain interactive
 extensions; no `(myscheme reu)` library is registered. Other optional
@@ -744,6 +744,9 @@ data explicitly instead of treating raw bytes as durable Scheme pointers.
 Most heap cells are not free after bootstrap: the interpreter's Scheme
 libraries and plotting definitions occupy part of the same heap as your
 data. A 16 MiB REU therefore does not mean a 16 MiB Scheme object heap.
+Use `(heap-free-cells)` for a quick counter, or import `(myscheme heap)`
+and call `(heap-stats)` for a coherent count and object-type histogram.
+The Heap and memory statistics chapter explains these measurements.
 Large vectors/lists, retained plot scenes, strings, and captured
 continuations compete for those cells. Interned symbols persist for the
 session, so generating unlimited fresh symbol names eventually exhausts

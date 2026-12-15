@@ -20,10 +20,8 @@ The canvas is a 320x200 binary bitmap with two global C64 palette colors.
 
 The release in `MyScheme` contains `myscheme.prg`, the same program in
 `build/myscheme.prg`, and a D64 disk with that program and examples.
-`myscheme-turbo.prg` is the optional Ultimate startup-turbo variant.
-The timing-enabled release disk is also provided as `myscheme-time.d64`.
-The startup-optimized `myscheme-fast.d64` lists `MYSCHEME-TURBO` first, so
-`LOAD"*",8,1` followed by `RUN` selects that build.
+There is one runnable executable for VICE and the Ultimate: `myscheme.prg`.
+The disk lists `MYSCHEME` first, so `LOAD"*",8,1` followed by `RUN` selects it.
 
 ```powershell
 ./run-vice.ps1
@@ -32,19 +30,18 @@ The startup-optimized `myscheme-fast.d64` lists `MYSCHEME-TURBO` first, so
 The launcher enables the 16 MiB REU and uses VICE warp for initialization,
 then returns to normal speed at the first prompt. Its default executable is
 `../GTK3VICE-3.10-win64/bin/x64sc.exe`; override with `-Vice`.
-On the Ultimate, enable the **16 MiB REU** and use **`myscheme-turbo.prg`**
-for fast startup. Enable **C64U Turbo Registers** in Turbo Control first
+On the Ultimate, enable the **16 MiB REU** and use **`myscheme.prg`**.
+Enable **C64U Turbo Registers** in Turbo Control first
 (called **U64 Turbo Registers** on older Ultimate boards), then load and
-`RUN` the PRG (`SYS 2064`). The ordinary `myscheme.prg` leaves CPU speed
-unchanged and can take many minutes to initialize at 1 MHz. Setting a
-faster CPU speed manually in the Ultimate menu also speeds the ordinary
-build. Reset the machine to exit.
+`RUN` the PRG (`SYS 2064`). The loader requests turbo index 15 when those
+registers are available; ordinary VICE continues at its configured speed.
+If software turbo control is disabled, initialization runs at the speed
+selected in the Ultimate menu. Reset the machine to exit.
 
 Startup displays heap/library initialization messages before the prompt.
 The current native build initializes the heap with block DMA and uses an
 eight-page heap cache. An exact index accelerates built-in binding lookups
-and installation. Together these changes reduce measured startup CPU cycles
-by **39.4%** compared with the previous timing release. The turbo loader
+and installation. These changes reduce startup work on both machines. The turbo loader
 verifies register writes, retries
 ignored requests for a bounded interval, and requests the speed again after
 decompression. See [startup settings and measurements](docs/STARTUP.md).
@@ -156,10 +153,9 @@ that table. Ordinary VICE/C64 returns `#f` without writing turbo registers.
 Hardware clock changes have not been tested on a physical Ultimate.
 See the [official control register documentation](https://1541u-documentation.readthedocs.io/en/latest/config/turbo_mode.html).
 
-To opt in before Scheme initialization, load the supplied
-`myscheme-turbo.prg`, or rebuild with `./build.ps1 -UltimateTurboIndex 15`.
-The ordinary `myscheme.prg` leaves startup turbo unchanged. Both variants
-check for exposed Ultimate registers before any turbo write.
+The unified `myscheme.prg` requests turbo before Scheme initialization.
+To build a version that leaves startup speed unchanged, use
+`./build.ps1 -UltimateTurboIndex -1`. The output still has the same filename.
 
 ## Build and verify
 
@@ -174,11 +170,9 @@ python tools/vice_smoke.py
 python tools/vice_graphics_smoke.py
 ```
 
-To rebuild the optional startup-turbo PRG and the example disk after the
-ordinary build:
+To rebuild the example disk after building the program:
 
 ```powershell
-python tools/pack_program.py --program-name myscheme-turbo.prg --ultimate-turbo-index 15
 python tools/make_disk.py
 ```
 
@@ -202,6 +196,23 @@ See [conformance and verification](docs/CONFORMANCE.md) and the packaged
 `build/release-validation.json` for executable hashes and matching reports.
 
 ## Memory
+
+```scheme
+(import (myscheme heap))
+(heap-free-cells)             ; fast current free-space counter
+(heap-free-bytes)             ; free cell storage, in bytes
+(heap-stats)                  ; coherent totals and breakdown by object type
+(heap-by-type)                ; allocated cells grouped by type
+(gc)                         ; reclaim unreachable objects
+(heap-stats)
+```
+
+Each heap cell uses eight bytes. The fast counters do not scan the heap;
+`heap-stats` and `heap-by-type` scan the 256 KiB heap through REU DMA.
+The detailed report describes memory immediately before allocating its
+own result. Allocated cells include garbage until collection, and symbols
+remain interned. Counts include internal environments, text chunks, and
+continuation storage. See [heap accounting and memory layout](docs/HEAP.md).
 
 Values are 16-bit handles into 32767 eight-byte REU heap cells; collection
 uses an iterative REU worklist. The Scheme value stack is 4 KiB. Strings

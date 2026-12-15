@@ -22,8 +22,9 @@ their protected library environment when user globals are redefined.
 Provided standard libraries are `(scheme base)`, `(scheme read)`,
 `(scheme write)`, `(scheme eval)`, `(scheme repl)`, `(scheme inexact)`, and
 `(scheme time)`.
-Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`, and
-`(myscheme plot)` and `(myscheme time)`. Other optional standard libraries are omitted, including
+Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`,
+`(myscheme plot)`, `(myscheme time)`, and `(myscheme heap)`.
+Other optional standard libraries are omitted, including
 `(scheme char)`, `(scheme complex)`, `(scheme file)`, and `(scheme lazy)`.
 Optional libraries may be omitted under
 [R7RS 1.3.1](https://standards.scheme.org/corrected-r7rs/r7rs-Z-H-3.html#node_sec_1.3.1).
@@ -137,8 +138,9 @@ All graphics, statistics, sampling, contour construction, 3D projection, and
 rasterization run on the C64. The framebuffer is a 320x200 binary bitmap
 with two global C64 palette colors. An explicit blocking presentation saves
 and restores CC00..FFFF in REU so the live Scheme stack and continuations
-survive. A key returns to the text REPL. Ultimate turbo controls are opt-in,
-probe for exposed hardware registers, and return false on ordinary VICE.
+survive. A key returns to the text REPL. The unified executable requests
+startup turbo when Ultimate software control is enabled. Turbo functions
+probe for exposed hardware registers and return false on ordinary VICE.
 Physical Ultimate clock changes have not been tested.
 
 See [graphics/turbo](../GRAPHICS.txt) and [plotting](PLOTTING.md). Native
@@ -166,12 +168,14 @@ report inventory are in `build/release-validation.json`. The build's
 `myscheme-image.json` also records the packed and native image hashes.
 `SHA256SUMS.json` covers packaged source, artifacts, reports, and examples.
 
-Validation includes the existing authored R7RS suites, focused float
-arithmetic/reader/format/error tests, native graphics/shape tests, native
-plot tests, bitmap RAM restoration with continuation resumption, disk
-inclusion, ROM keyboard/screen, and actual BASIC loader checks. Individual
-reports carry their binary and suite hashes. Results from earlier
-candidates are not represented as final-executable results.
+The current validation covers heap statistics and allocation/collection
+boundaries, the authored Scheme suites, the 702-case Chibi compatibility
+baseline, floating point, graphics, plotting, timing, disk I/O, keyboard
+shortcuts, display restoration, the actual BASIC loader, modeled Ultimate
+turbo registers, and byte-exact disk extraction. Individual reports carry
+their binary and suite hashes. Earlier reports retain their original hashes
+as historical evidence; the current report inventory identifies the checks
+run against this executable.
 
 The native VICE runner executes the assembled 6510 with real C64 ROMs and
 a 16 MiB REU, restoring an initialized snapshot before each source case.

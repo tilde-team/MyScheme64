@@ -1,0 +1,122 @@
+{
+  "release": "2026-12-15 Commodore+@ underscore input and console output",
+  "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+  "turbo_program_sha256": "c426f3f25e52b9d2589989d104b323ce8455c8afcc037b3c94343fc50d9a2d3e",
+  "native_sha256": "d76110a94bbf6966d39af2a629a968f61986a01d158b2d7c3918ef69d65f1bf7",
+  "program_bytes": 50336,
+  "turbo_program_bytes": 50420,
+  "native_end": 45914,
+  "compiler": "64tass 1.60.3243",
+  "target": "6510 C64/Ultimate with 16 MiB REU",
+  "all_calculation_and_rendering_on_C64": true,
+  "physical_Ultimate_turbo_tested": false,
+  "complete_gnuplot_compatibility": false,
+  "verified_disk_image": "myscheme-fast.d64",
+  "disk_roundtrip_matches_both_tested_binaries": true,
+  "keyboard": {
+    "shift_asterisk_is_backquote": true,
+    "commodore_at_is_underscore": true,
+    "left_arrow_is_underscore": true,
+    "scope": "interactive REPL input and console output",
+    "underscore_input_petscii": 164,
+    "underscore_ascii": 95,
+    "underscore_console_petscii": 164,
+    "redirected_output_ascii_preserved": true,
+    "source_file_bytes_preserved": true
+  },
+  "startup": {
+    "engine": "VICE x64sc PAL / actual BASIC SYS to first keyboard request",
+    "previous_program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+    "before_cycles": 1437470497,
+    "after_cycles": 871454767,
+    "fewer_cycles_percent": 39.375815446736084,
+    "same_clock_speedup": 1.6495067230494591,
+    "excludes_file_transfer": true
+  },
+  "heap_cache": {
+    "c64_start": 47104,
+    "pages": 8,
+    "page_bytes": 256
+  },
+  "bootstrap_binding_index": {
+    "reu_start": 16121856,
+    "bytes": 65536
+  },
+  "reports": [
+    {
+      "report": "build/underscore-keyboard-results.json",
+      "passed": 18,
+      "total": 18,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "09c5363a8a676f338cf544a3ee2c45fdd6e08c696fd1dcb2e1adfbe237e048e6",
+      "engine": "VICE x64sc / actual C64 ROM keyboard editor, native REPL and evaluation / 16 MiB REU"
+    },
+    {
+      "report": "build/underscore-memory-encoding-results.json",
+      "passed": 4,
+      "total": 4,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "fb9302139ace4149599686b78b027da868934bcefa2bfc461b6e08f66751842d",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
+    },
+    {
+      "report": "build/underscore-disk-encoding-results.json",
+      "passed": 2,
+      "total": 2,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "986186d7fc189db48d0bbf01825b128f121dc657c77c412c4948f762fde7a464",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation"
+    },
+    {
+      "report": "build/underscore-quasiquote-results.json",
+      "passed": 15,
+      "total": 15,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "66d74dbc0fe31e11e43d266ba626e74bd11f1bf6ab419321a6b8a21d1eb5c254",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
+    },
+    {
+      "report": "build/underscore-repl-boundary-results.json",
+      "passed": 7,
+      "total": 7,
+      "program_sha256": "d76110a94bbf6966d39af2a629a968f61986a01d158b2d7c3918ef69d65f1bf7",
+      "report_sha256": "d1d01e3f8b0c19728a725ffa2295b1bff64d6efafbef7742a19decdd394b1c0a",
+      "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed"
+    },
+    {
+      "report": "build/underscore-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "5c9f927fc9ed866665f4c25ba6744331b4180dc477e9140712cf521a477d0719",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/underscore-turbo-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "c426f3f25e52b9d2589989d104b323ce8455c8afcc037b3c94343fc50d9a2d3e",
+      "report_sha256": "902252713fc34e8455371807a64b86e1a9f4563b17daa4195988a3e948cc8702",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/underscore-disk-roundtrip-results.json",
+      "passed": 5,
+      "total": 5,
+      "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+      "report_sha256": "fd28b900a325b8bfd185992ca96cc5ced9e196cd9aefffcd38680dd3e60e7060",
+      "engine": "VICE c1541 / D64 creation and byte-exact extraction"
+    }
+  ],
+  "prior_release_validation": {
+    "report": "build/previous-backtick-release-validation.json",
+    "report_sha256": "9932d2b3b57b5126b3241a76b6145203536ec7cd5ff5e9ff79f20bdd5e385bdb",
+    "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+    "note": "Previous validation remains historical with its original executable hashes; current input/output changes use the fresh focused reports above."
+  },
+  "usage_guide": {
+    "note": "The included PDF documents the earlier timing release; current keyboard notes are in README.md and docs/guide-core.md."
+  },
+  "rebuild_in_MyScheme_matches_tested_binary": true,
+  "rebuilt_labels_semantically_match": true
+}

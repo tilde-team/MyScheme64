@@ -1,0 +1,41 @@
+{
+  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+  "disk_sha256": "776057229917e983fd7514136829f53e349ac69c7fb486d9150fa3d0db128644",
+  "executable_files": [
+    "MYSCHEME"
+  ],
+  "executable_count": 1,
+  "engine": "VICE c1541 / D64 creation and byte-exact extraction",
+  "passed": 4,
+  "total": 4,
+  "tests": [
+    {
+      "name": "myscheme",
+      "type": "PRG",
+      "passed": true,
+      "bytes": 51141,
+      "sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11"
+    },
+    {
+      "name": "plot-gallery.scm",
+      "type": "SEQ",
+      "passed": true,
+      "bytes": 707,
+      "sha256": "e3e6cf3d2ca5aaf6c0ff838ab5b52600bc9ad92080bff7db8c92437fa48322a4"
+    },
+    {
+      "name": "plots-2d.scm",
+      "type": "SEQ",
+      "passed": true,
+      "bytes": 1417,
+      "sha256": "f5e8ddeaba7b51f742da007c05f0f4f3efd3918400eb6531458d3eb65dbc9441"
+    },
+    {
+      "name": "plots-3d.scm",
+      "type": "SEQ",
+      "passed": true,
+      "bytes": 956,
+      "sha256": "691b6523bb3e46aeeb057eb1982abb56c94e044a96d3c4681b7e7907ab821f63"
+    }
+  ]
+}

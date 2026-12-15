@@ -1,0 +1,21 @@
+{
+  "program_sha256": "f7c953b75ead69d68245216126c9f31477da18ab08e97c8fd09a4fc8b920a192",
+  "engine": "py65 NMOS 6502 / assembled runtime initializer / modeled 16 MiB REU",
+  "passed": 9,
+  "total": 9,
+  "checks": {
+    "all_256_KiB_match_free_cell_layout": true,
+    "handle_zero_reservation_is_zero": true,
+    "head_is_handle_two": true,
+    "intern_head_is_static_nil": true,
+    "symbol_buckets_are_zero": true,
+    "only_1024_page_transfers": true,
+    "other_REU_regions_preserved": true,
+    "stale_cached_heap_page_discarded": true,
+    "allocator_consumes_new_free_list": true
+  },
+  "instructions": 571731,
+  "cpu_cycles_excluding_DMA": 1585954,
+  "REU_transfers": 1024,
+  "REU_bytes_written": 262144
+}

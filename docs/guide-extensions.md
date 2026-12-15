@@ -364,10 +364,12 @@ Ordinary C64 VICE reports the hardware interface unavailable.
 
 For indexed speeds, configure the Ultimate Turbo Mode menu to expose
 "U64 Turbo Registers" (wording can appear as "C64U Turbo Registers" on
-some models). Load the ordinary PRG to select speed from Scheme, or load
-the supplied `myscheme-turbo.prg` to request index 15 before the lengthy
-Scheme initialization. The normal `myscheme.prg` leaves startup speed
-unchanged.
+some models). The single `myscheme.prg` works on both Ultimate and VICE.
+It requests index 15 before native decompression and again before Scheme
+initialization when the Ultimate registers are exposed. On ordinary VICE
+and C64 systems it leaves hardware speed unchanged. To preserve the
+startup speed on an Ultimate too, rebuild with
+`./build.ps1 -UltimateTurboIndex -1`.
 
 ```scheme
 (import (myscheme graphics))

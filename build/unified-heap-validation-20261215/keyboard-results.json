@@ -1,0 +1,556 @@
+{
+  "program_sha256": "3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11",
+  "input_labels_sha256": "bc76fba52378f0ae923c79076bbab669f75708ce5405464649757d21f9a05ee6",
+  "engine": "VICE x64sc / actual C64 ROM keyboard editor, native REPL and evaluation / 16 MiB REU",
+  "capture_note": "ROM I/O is unchanged during interactive input/evaluation; only completed values are serialized again to capture ASCII.",
+  "passed": 18,
+  "total": 18,
+  "tests": [
+    {
+      "name": "shift-star-quasiquote-list",
+      "passed": true,
+      "expected": "(1 2)",
+      "keyboard_petscii": [
+        192,
+        40,
+        49,
+        32,
+        50,
+        41,
+        13
+      ],
+      "expected_input": [
+        96,
+        40,
+        49,
+        32,
+        50,
+        41,
+        0
+      ],
+      "actual_input": [
+        96,
+        40,
+        49,
+        32,
+        50,
+        41,
+        0
+      ],
+      "actual": "(1 2)",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "shift-star-quasiquote-unquote",
+      "passed": true,
+      "expected": "(1 2)",
+      "keyboard_petscii": [
+        192,
+        40,
+        49,
+        32,
+        44,
+        50,
+        41,
+        13
+      ],
+      "expected_input": [
+        96,
+        40,
+        49,
+        32,
+        44,
+        50,
+        41,
+        0
+      ],
+      "actual_input": [
+        96,
+        40,
+        49,
+        32,
+        44,
+        50,
+        41,
+        0
+      ],
+      "actual": "(1 2)",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "nested-shift-star-quasiquote",
+      "passed": true,
+      "expected": "((quasiquote (1)))",
+      "keyboard_petscii": [
+        192,
+        40,
+        192,
+        40,
+        49,
+        41,
+        41,
+        13
+      ],
+      "expected_input": [
+        96,
+        40,
+        96,
+        40,
+        49,
+        41,
+        41,
+        0
+      ],
+      "actual_input": [
+        96,
+        40,
+        96,
+        40,
+        49,
+        41,
+        41,
+        0
+      ],
+      "actual": "((quasiquote (1)))",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "shift-star-in-string",
+      "passed": true,
+      "expected": "\"`\"",
+      "keyboard_petscii": [
+        34,
+        192,
+        34,
+        13
+      ],
+      "expected_input": [
+        34,
+        96,
+        34,
+        0
+      ],
+      "actual_input": [
+        34,
+        96,
+        34,
+        0
+      ],
+      "actual": "\"`\"",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "shift-star-character-literal",
+      "passed": true,
+      "expected": "#\\`",
+      "keyboard_petscii": [
+        35,
+        92,
+        192,
+        13
+      ],
+      "expected_input": [
+        35,
+        92,
+        96,
+        0
+      ],
+      "actual_input": [
+        35,
+        92,
+        96,
+        0
+      ],
+      "actual": "#\\`",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "left-arrow-is-underscore",
+      "passed": true,
+      "expected": "_",
+      "keyboard_petscii": [
+        39,
+        95,
+        13
+      ],
+      "expected_input": [
+        39,
+        95,
+        0
+      ],
+      "actual_input": [
+        39,
+        95,
+        0
+      ],
+      "result_screen_codes": [
+        100
+      ],
+      "actual": "_",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true,
+        "underscore_result_uses_screen_code_100": true
+      }
+    },
+    {
+      "name": "commodore-at-is-underscore",
+      "passed": true,
+      "expected": "_",
+      "keyboard_petscii": [
+        39,
+        164,
+        13
+      ],
+      "expected_input": [
+        39,
+        95,
+        0
+      ],
+      "actual_input": [
+        39,
+        95,
+        0
+      ],
+      "result_screen_codes": [
+        100
+      ],
+      "actual": "_",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true,
+        "underscore_result_uses_screen_code_100": true
+      }
+    },
+    {
+      "name": "commodore-at-in-string",
+      "passed": true,
+      "expected": "\"_\"",
+      "keyboard_petscii": [
+        34,
+        164,
+        34,
+        13
+      ],
+      "expected_input": [
+        34,
+        95,
+        34,
+        0
+      ],
+      "actual_input": [
+        34,
+        95,
+        34,
+        0
+      ],
+      "result_screen_codes": [
+        34,
+        100,
+        34
+      ],
+      "actual": "\"_\"",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true,
+        "underscore_result_uses_screen_code_100": true
+      }
+    },
+    {
+      "name": "commodore-at-character-literal",
+      "passed": true,
+      "expected": "#\\_",
+      "keyboard_petscii": [
+        35,
+        92,
+        164,
+        13
+      ],
+      "expected_input": [
+        35,
+        92,
+        95,
+        0
+      ],
+      "actual_input": [
+        35,
+        92,
+        95,
+        0
+      ],
+      "result_screen_codes": [
+        35,
+        28,
+        100
+      ],
+      "actual": "#\\_",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true,
+        "underscore_result_uses_screen_code_100": true
+      }
+    },
+    {
+      "name": "rom-alias-of-commodore-at",
+      "passed": true,
+      "expected": "_",
+      "keyboard_petscii": [
+        39,
+        228,
+        13
+      ],
+      "expected_input": [
+        39,
+        95,
+        0
+      ],
+      "actual_input": [
+        39,
+        95,
+        0
+      ],
+      "result_screen_codes": [
+        100
+      ],
+      "actual": "_",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true,
+        "underscore_result_uses_screen_code_100": true
+      }
+    },
+    {
+      "name": "unshifted-letter-case",
+      "passed": true,
+      "expected": "\"a\"",
+      "keyboard_petscii": [
+        34,
+        65,
+        34,
+        13
+      ],
+      "expected_input": [
+        34,
+        97,
+        34,
+        0
+      ],
+      "actual_input": [
+        34,
+        97,
+        34,
+        0
+      ],
+      "actual": "\"a\"",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "shifted-letter-case",
+      "passed": true,
+      "expected": "\"A\"",
+      "keyboard_petscii": [
+        34,
+        193,
+        34,
+        13
+      ],
+      "expected_input": [
+        34,
+        65,
+        34,
+        0
+      ],
+      "actual_input": [
+        34,
+        65,
+        34,
+        0
+      ],
+      "actual": "\"A\"",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "delete-before-return",
+      "passed": true,
+      "expected": "2",
+      "keyboard_petscii": [
+        192,
+        49,
+        20,
+        50,
+        13
+      ],
+      "expected_input": [
+        96,
+        50,
+        0
+      ],
+      "actual_input": [
+        96,
+        50,
+        0
+      ],
+      "actual": "2",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "rom-alias-of-ascii-grave",
+      "passed": true,
+      "expected": "(3)",
+      "keyboard_petscii": [
+        96,
+        40,
+        51,
+        41,
+        13
+      ],
+      "expected_input": [
+        96,
+        40,
+        51,
+        41,
+        0
+      ],
+      "actual_input": [
+        96,
+        40,
+        51,
+        41,
+        0
+      ],
+      "actual": "(3)",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "keyboard_bytes_match": true
+      }
+    },
+    {
+      "name": "source-backquote-graphics-byte-is-preserved",
+      "passed": true,
+      "expected": "192",
+      "actual": "192",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true
+      }
+    },
+    {
+      "name": "source-underscore-graphics-byte-is-preserved",
+      "passed": true,
+      "expected": "164",
+      "actual": "164",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true
+      }
+    },
+    {
+      "name": "console-underscore-glyphs",
+      "passed": true,
+      "expected": "42",
+      "underscore_screen_cells": 3,
+      "actual": "42",
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "display_write_and_write_char_use_screen_code_100": true
+      }
+    },
+    {
+      "name": "console-gateway-preserves-character-and-index-registers",
+      "passed": true,
+      "expected": [
+        95,
+        90,
+        165
+      ],
+      "underscore_screen_cells": 1,
+      "actual": [
+        95,
+        90,
+        165
+      ],
+      "error": 0,
+      "checks": {
+        "native_evaluation_returned": true,
+        "no_scheme_error": true,
+        "value_matches": true,
+        "display_write_and_write_char_use_screen_code_100": true
+      }
+    }
+  ],
+  "seconds": 3.596,
+  "work_directory": "C:\\Users\\jtrujil1\\OneDrive - Arizona State University\\devel\\Experimental_Stuff\\Assembly_code\\C64\\MyScheme64\\build\\unified-heap-validation-20261215\\keyboard\\run-1797359560654872500"
+}

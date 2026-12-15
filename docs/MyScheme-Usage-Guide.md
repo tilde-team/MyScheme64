@@ -10,7 +10,7 @@ language, terminal/plugin system, and full feature set are not implemented.
 Start with Getting started, then Writing Scheme programs. The I/O chapter
 explains disk filenames and libraries. Raw REU storage is separate from
 Scheme-managed objects. The complete base reference covers all 238 exports.
-The later chapters provide the numeric, graphics, turbo, plot, and timing references
+The later chapters provide the heap, numeric, graphics, turbo, plot, and timing references
 and complete examples. Use the PDF contents, bookmarks, or text search to
 find a procedure. Code blocks omit the interactive prompt: type the forms,
 not a leading greater-than sign. Semicolons introduce example comments.
@@ -34,7 +34,7 @@ assemble programs, prepare disk images, and test the emulator; they are not
 an execution backend for Scheme calculations.
 
 This guide describes the December 2026 build with finite floating point,
-graphics, native plots, timing, and Ultimate turbo controls. It documents the
+graphics, native plots, timing, heap statistics, and Ultimate turbo controls. It documents the
 implemented interface and its practical limits. Passing the supplied tests
 is regression evidence, not formal certification of every R7RS behavior.
 
@@ -46,11 +46,9 @@ interpreter, but the ready-to-run release is `MyScheme`.
 
 | File | Purpose |
 | --- | --- |
-| `myscheme.prg` | Normal self-contained C64 executable. |
-| `myscheme-turbo.prg` | Same interpreter with opt-in Ultimate startup turbo. |
-| `myscheme.d64` | Conventional disk-image filename; use the timing disk below for this release. |
-| `myscheme-time.d64` | Timing-enabled release disk; use this for the new timing build. |
-| `run-vice.ps1` | Launch the normal PRG with a 16 MiB REU. |
+| `myscheme.prg` | Unified self-contained executable for C64, Ultimate and VICE. |
+| `myscheme.d64` | Release disk containing `MYSCHEME` first, followed by Scheme examples. |
+| `run-vice.ps1` | Launch the unified PRG with a 16 MiB REU. |
 | `examples/plot-gallery.scm` | Four-panel plotting example. |
 | `examples/plots-2d.scm`, `examples/plots-3d.scm` | More plotting examples. |
 | `build/release-validation.json` | Build hashes and matching test reports. |
@@ -67,7 +65,7 @@ initialization. It returns to normal speed at the first input request.
 Its default emulator is the sibling
 `GTK3VICE-3.10-win64/bin/x64sc.exe`; `-Vice` accepts another executable.
 The ordinary launcher does not automatically attach the example disk.
-Attach `myscheme-time.d64` to drive 8 in VICE for this timing release.
+Attach `myscheme.d64` to drive 8 in VICE to use the examples.
 
 For manual VICE startup, enable REU emulation and select 16384 KiB. Attach
 the release D64 to an emulated 1541 or 1541-II drive as device 8. From BASIC:
@@ -83,12 +81,14 @@ Run the packed `myscheme.prg`; `build/myscheme-native.prg` is an intermediate
 image used by the build, not the complete standalone application.
 
 On an Ultimate, enable a 16 MiB REU, mount the D64 on its emulated 1541
-drive, and load the PRG in the same way. The normal PRG leaves speed
-unchanged. The turbo PRG requests hardware speed index 15 when the
-Ultimate exposes its software turbo registers; configure the Ultimate's
-software-control mode first. Physical Ultimate clock changes have not been
-tested. Stock-speed initialization and complex plots are slow, so VICE
-warp or Ultimate turbo is useful.
+drive, and load the same PRG. Enable "C64U Turbo Registers" in the Ultimate
+Turbo Control menu ("U64 Turbo Registers" on older boards) to permit startup
+acceleration. The unified loader requests hardware speed index 15 when the
+registers are exposed. It leaves unavailable hardware untouched, so ordinary
+VICE uses its configured speed. If software control is disabled on the
+Ultimate, its menu speed remains in effect. Physical Ultimate clock changes
+have not been tested. Stock-speed initialization and complex plots are slow,
+so VICE warp or Ultimate turbo is useful.
 
 Wait for the MyScheme banner and the `>` prompt. Reset the emulated or
 physical C64 to exit the interpreter. Reset discards the current Scheme
@@ -628,7 +628,7 @@ The provided standard libraries are:
 | `(scheme time)` | `current-jiffy`, `jiffies-per-second`, `current-second`. |
 
 Custom libraries are `(myscheme numeric)`, `(myscheme graphics)`,
-`(myscheme plot)`, and `(myscheme time)`. The timing chapter explains
+`(myscheme plot)`, `(myscheme time)`, and `(myscheme heap)`. The timing chapter explains
 the `time` macro, elapsed-clock limits, and calendar calibration.
 REU and native file helpers remain interactive
 extensions; no `(myscheme reu)` library is registered. Other optional
@@ -771,6 +771,9 @@ data explicitly instead of treating raw bytes as durable Scheme pointers.
 Most heap cells are not free after bootstrap: the interpreter's Scheme
 libraries and plotting definitions occupy part of the same heap as your
 data. A 16 MiB REU therefore does not mean a 16 MiB Scheme object heap.
+Use `(heap-free-cells)` for a quick counter, or import `(myscheme heap)`
+and call `(heap-stats)` for a coherent count and object-type histogram.
+The Heap and memory statistics chapter explains these measurements.
 Large vectors/lists, retained plot scenes, strings, and captured
 continuations compete for those cells. Interned symbols persist for the
 session, so generating unlimited fresh symbol names eventually exhausts
@@ -1012,6 +1015,191 @@ described in this guide rather than an unrestricted numeric tower.
 list. `eval` and environment constructors belong to their libraries as
 described above. The complete inventory does not imply that arbitrary
 unbounded source, data, or numeric representations fit the C64 target.
+
+# Heap and memory statistics
+
+MyScheme keeps Scheme objects in the 16 MiB REU. Import the heap library to
+inspect its allocator and request a garbage collection:
+
+```scheme
+(import (scheme base) (myscheme heap))
+(heap-free-cells)
+(heap-free-bytes)
+(heap-stats)
+```
+
+There are **32,767 allocatable cells of 8 bytes each**, or **262,136 bytes**.
+The physical heap occupies REU addresses `$FC0000` through `$FFFFFF`; its
+first eight bytes are reserved. The rest of the REU serves other runtime
+storage and the public raw REU interface. These statistics describe the
+Scheme heap, rather than all 16 MiB as one pool of interchangeable memory.
+
+## Quick measurements
+
+All the following procedures take no arguments:
+
+| Procedure | Result |
+| --- | --- |
+| `(heap-total-cells)` | Allocator capacity: `32767`. |
+| `(heap-used-cells)` | Cells currently allocated, including garbage not yet collected. |
+| `(heap-free-cells)` | Cells on the allocator's free list. |
+| `(heap-total-bytes)` | Allocator capacity: `262136.0`. |
+| `(heap-used-bytes)` | Allocated cells multiplied by eight. |
+| `(heap-free-bytes)` | Free cells multiplied by eight. |
+| `(gc-count)` | Number of completed garbage collections since startup. |
+| `(gc)` | Collect garbage and return the free-cell count after collection. |
+
+The cell-count and collection-count queries read maintained counters, so they
+do not scan the heap. Reading a counter allocates its numeric result. Byte
+helpers also allocate while evaluating their arithmetic. Measurements are
+taken before allocating the returned value; consecutive queries need not add
+up to the capacity because evaluation between them consumes cells.
+
+Byte counts are deliberately inexact numbers: the full capacity exceeds the
+implementation's exact-integer range. Multiplication uses `8.0` to avoid
+16-bit integer overflow. These byte counts are nevertheless represented
+exactly by MyScheme's floating-point format. Cell counts remain exact integers.
+The collection counter saturates at `65535`; results above `32767` use an
+inexact number to preserve their positive value.
+
+## A coherent report
+
+`(heap-stats)` returns an association list. Its counts and type histogram all
+describe the same instant, before the procedure allocates the returned report.
+
+```scheme
+(define report (heap-stats))
+(cdr (assq 'free-cells report))
+(cdr (assq 'free-bytes report))
+(cdr (assq 'collections report))
+(cdr (assq 'by-type report))
+```
+
+| Key | Value |
+| --- | --- |
+| `total-cells` | `32767`. |
+| `used-cells` | Number of allocated cells. |
+| `free-cells` | Number of free cells. |
+| `total-bytes` | `262136.0`. |
+| `used-bytes` | `used-cells` times `8.0`. |
+| `free-bytes` | `free-cells` times `8.0`. |
+| `cell-bytes` | `8`. |
+| `collections` | Completed collection count. |
+| `by-type` | Association list of allocated cell counts by object type. |
+
+In a single report, `used-cells + free-cells = total-cells`, and the sum of
+the `by-type` counts equals `used-cells`. The report scans all 32,767 cells;
+use `heap-free-cells` for frequent measurements in a running computation.
+
+Neither reporting procedure explicitly requests a collection. Constructing a
+report allocates lists and numbers, so ordinary automatic collection can occur
+if necessary. The captured numbers survive that collection unchanged. The
+report itself uses heap space after the measured instant, and retaining old
+reports keeps that space allocated. As with any allocating operation, a full
+heap of reachable objects can prevent construction of a report.
+
+## Finding what uses cells
+
+`(heap-by-type)` returns only the type association list. To examine a coherent
+report that you already have, use its `by-type` entry instead:
+
+```scheme
+(define types (cdr (assq 'by-type (heap-stats))))
+(cdr (assq 'pairs types))
+(cdr (assq 'text-chunks types))
+(cdr (assq 'vectors types))
+(cdr (assq 'inexact-reals types))
+```
+
+Each count is a number of eight-byte cells. The labels are:
+
+```scheme
+pairs exact-integers symbols strings booleans nulls primitives closures
+characters eof unspecified environments text-chunks continuations
+multiple-values parameters errors control-packets winders vectors
+bytevectors ports records record-types reserved-25 reserved-26
+reserved-27 reserved-28 reserved-29 syntax identifiers locations
+core-syntax inexact-reals unknown
+```
+
+The reserved labels normally have zero counts. `unknown` collects any
+unrecognized future object tags. Free cells appear in `free-cells`, rather
+than in the allocated-type list. Static values stored outside the dynamic
+heap do not contribute a cell to this histogram.
+
+Types describe the implementation's storage, including internal objects:
+
+* A vector or bytevector uses a header and a backing list with one pair per
+  element. Its storage therefore appears under both its own type and `pairs`.
+  Referenced Scheme values may require additional cells.
+* A string or symbol uses a header and `text-chunks` cells. Each text cell
+  holds up to four payload bytes. Strings and symbol names share this storage
+  category. Interned symbols remain rooted for the session.
+* Closures, environments, syntax and locations include the loaded Scheme
+  libraries and definitions as well as objects created by your program.
+
+The report counts allocated objects, not variable ownership. Shared objects
+are counted once, and it cannot attribute a cell to one variable or function.
+Unreachable objects stay allocated until a collection. Use `(gc)` before a
+report when you want an estimate of the currently reachable working set:
+
+```scheme
+(gc)
+(heap-stats)
+```
+
+The collector also scans machine registers and stack memory conservatively.
+A stale value that looks like a heap handle can temporarily keep an otherwise
+unreachable object alive. Dropping a reference and collecting does not promise
+that every obsolete object is reclaimed immediately.
+
+## Comparing a workload
+
+This example keeps a vector alive, then drops it and requests collection. Expect a
+change larger than the vector header because its elements use backing pairs
+and evaluating these expressions also uses memory.
+
+```scheme
+(gc)
+(define before (heap-free-cells))
+(define samples (make-vector 1000 0))
+(- before (heap-free-cells))
+
+(set! samples #f)
+(gc)
+(heap-free-cells)
+```
+
+Use the type report to see the vector's backing storage. Do not assume every
+observed delta belongs to the data alone: evaluation creates temporary values,
+and retained reports, definitions and interned names also occupy cells.
+
+## Raw REU buffers and C64 RAM
+
+The public raw REU area is `$000000` through `$EFFFFF`: 15 MiB, exposed as
+480 banks of 32,768 bytes. It is separate from the Scheme heap. Writing raw
+REU bytes does not allocate Scheme cells, and the runtime does not maintain
+a free-space counter for your raw buffers. Track their addresses and lengths
+in your own buffer allocator. Reserve only this public area; the upper
+1 MiB belongs to MyScheme's runtime.
+
+| Memory | Address range | Use |
+| --- | --- | --- |
+| REU | `$000000` to `$EFFFFF` | 15 MiB of public raw buffers, managed by your program. |
+| REU | `$F00000` to `$FBFFFF` | 768 KiB reserved for bootstrap assets, graphics, fill work, indexes, collector and other runtime scratch. |
+| REU | `$FC0000` to `$FFFFFF` | 256 KiB object heap; eight bytes reserved, 262,136 bytes allocatable. |
+| C64 RAM | `$0801` to below `$B800` | BASIC launch stub, native machine code and resident data. |
+| C64 RAM | `$B800` to `$BFFF` | 2 KiB cache containing eight REU heap pages. |
+| C64 RAM | `$C000` to `$CD3F` | Input/token buffers, source cache, profile scratch, intern and datum-label tables. |
+| C64 RAM | `$E000` to `$EFFF` | 4 KiB Scheme value stack. |
+| C64 RAM | `$F000` to `$FFFF` | 4 KiB source buffer for embedding and native tests. |
+
+Native machine code, C64 buffers, the heap cache and the execution stack use
+C64 RAM rather than allocatable REU cells. Their fixed reservations are not
+subtracted from `heap-free-bytes`; the type histogram is not a C64 RAM map.
+Graphics presentation temporarily saves `$CC00` to `$FFFF` to private REU
+storage and restores it before Scheme evaluation resumes.
+Resetting or restarting MyScheme resets its heap and collection statistics.
 
 # Floating-point calculations
 
@@ -1379,10 +1567,12 @@ Ordinary C64 VICE reports the hardware interface unavailable.
 
 For indexed speeds, configure the Ultimate Turbo Mode menu to expose
 "U64 Turbo Registers" (wording can appear as "C64U Turbo Registers" on
-some models). Load the ordinary PRG to select speed from Scheme, or load
-the supplied `myscheme-turbo.prg` to request index 15 before the lengthy
-Scheme initialization. The normal `myscheme.prg` leaves startup speed
-unchanged.
+some models). The single `myscheme.prg` works on both Ultimate and VICE.
+It requests index 15 before native decompression and again before Scheme
+initialization when the Ultimate registers are exposed. On ordinary VICE
+and C64 systems it leaves hardware speed unchanged. To preserve the
+startup speed on an Ultimate too, rebuild with
+`./build.ps1 -UltimateTurboIndex -1`.
 
 ```scheme
 (import (myscheme graphics))
@@ -2121,25 +2311,20 @@ long uptimes. None of these clocks provides persistent time across reset.
 
 ## Release identity and rebuilding
 
-This guide describes the release compiled with 64tass 1.60.3243 on
-09 December 2026. Both source folders contain the same runtime source;
-the runnable release is saved in MyScheme. The packed PRG is self-contained.
+This guide describes the unified release compiled with 64tass 1.60.3243.
+The same myscheme.prg runs on the C64 Ultimate and VICE. The packed PRG is self-contained.
 The intermediate myscheme-native.prg is not the program to launch.
 
 | Artifact | Verified identity |
 | --- | --- |
-| Ordinary PRG | 50,021 bytes; startup leaves Ultimate speed unchanged. |
-| Startup-turbo PRG | 50,037 bytes; requests index 15 when exposed. |
-| Ordinary SHA-256 | `02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab` |
-| Turbo SHA-256 | `ac25fb5813ec9012a757e177de269252467383903b592fa9ee7f8990a9b99c74` |
+| Unified PRG | 51,141 bytes; requests Ultimate speed index 15 when exposed. |
+| SHA-256 | `3f3ac3e7ac0c9fdfebffe5a8f0763a52631b81bb83aba2f4273d4897f3a94b11` |
 
 From the source folder in PowerShell, using Python 3 and the supplied
 neighboring assembler and VICE folders:
 
 ```powershell
 ./build.ps1
-python tools/pack_program.py --program-name myscheme-turbo.prg `
-  --ultimate-turbo-index 15
 python tools/make_disk.py
 ./run-vice.ps1
 ```
@@ -2149,10 +2334,17 @@ coding. The loader stages these in private REU storage before expansion.
 User calculations and drawing then execute on the C64. Host build and test
 tools are development utilities, not a calculation or rendering backend.
 
+The loader detects exposed Ultimate turbo registers before writes and
+requests index 15 before native decompression and again before Scheme
+initialization. Ordinary C64/VICE runs use the same executable and leave
+unavailable turbo registers untouched. Ultimate software turbo control must
+be enabled in the device menu. Rebuild with ./build.ps1 -UltimateTurboIndex -1
+to leave startup speed unchanged on every device.
+
 ## Validation record
 
-The 21 canonical report sets below all passed for the shipped binary or,
-for the turbo-loader check, its matching startup-turbo variant. Sharded
+The 16 report sets below record the binaries identified in their reports.
+Use the program hashes to match validation to an executable. Sharded
 runs preserve the original case indices and order. Their retained prefix
 provenance can contain unexecuted rows; canonical reports use only completed,
 disjoint cases. This is regression evidence, not exhaustive proof or formal
@@ -2160,27 +2352,24 @@ R7RS certification. Physical Ultimate clock changes have not been tested.
 
 | Packaged report | Passed / total |
 | --- | --- |
-| `time-t2-authored-results.json` | 717 / 717 |
-| `time-t2-chibi-results.json` | 702 / 702 |
-| `time-t2-float-results.json` | 104 / 104 |
-| `time-t2-graphics-results.json` | 50 / 50 |
-| `time-t2-viewer-results.json` | 4 / 4 |
-| `time-t2-plotting-results.json` | 38 / 38 |
-| `time-t2-gallery-results.json` | 1 / 1 |
-| `time-t2-loader-results.json` | 1 / 1 |
-| `time-t2-turbo-loader-results.json` | 1 / 1 |
-| `vice-smoke-results.json` | 1 / 1 |
-| `reader-native-results.json` | 23 / 23 |
-| `time-t2-gc-results.json` | 3 / 3 |
-| `repl-boundary-results.json` | 7 / 7 |
-| `time-t2-disk-results.json` | 13 / 13 |
-| `time-t2-disk-raw-results.json` | 3 / 3 |
-| `loader-cache-results.json` | 3 / 3 |
-| `disk-roundtrip-results.json` | 5 / 5 |
-| `time-t2-results.json` | 29 / 29 |
-| `time-t2-hardware-results.json` | 11 / 11 |
-| `bootstrap-decoder-results.json` | 4 / 4 |
-| `time-t2-viewer-sequence-results.json` | 4 / 4 |
+| `unified-heap-validation-20261215/authored-results.json` | 717 / 717 |
+| `unified-heap-validation-20261215/chibi-results.json` | 702 / 702 |
+| `unified-heap-validation-20261215/extended-results.json` | 230 / 230 |
+| `unified-heap-validation-20261215/heap-results.json` | 24 / 24 |
+| `unified-heap-validation-20261215/runtime-init-results.json` | 9 / 9 |
+| `unified-heap-validation-20261215/gc-graphs-results.json` | 3 / 3 |
+| `unified-heap-validation-20261215/heap-cache-results.json` | 7 / 7 |
+| `unified-heap-validation-20261215/bootstrap-index-results.json` | 8 / 8 |
+| `unified-heap-validation-20261215/heap-native-results.json` | 13 / 13 |
+| `unified-heap-validation-20261215/display-results.json` | 4 / 4 |
+| `unified-heap-validation-20261215/keyboard-results.json` | 18 / 18 |
+| `unified-heap-validation-20261215/disk-results.json` | 13 / 13 |
+| `unified-heap-validation-20261215/repl-boundary-results.json` | 7 / 7 |
+| `unified-heap-validation-20261215/loader-results.json` | 1 / 1 |
+| `unified-heap-validation-20261215/loader-turbo-results.json` | 16 / 16 |
+| `unified-heap-validation-20261215/disk-roundtrip-results.json` | 4 / 4 |
+
+## Sources and companion material
 
 The 702 retained Chibi groups are the original exact16/ASCII compatibility
 baseline. They do not cover every newly supported float input. Focused
@@ -2189,14 +2378,12 @@ and docs/CONFORMANCE.md for provenance and profile details. SHA256SUMS.json
 records release-file checksums. The Chibi source and BSD license remain
 under tests/vendor/chibi; the project license is LICENSE.
 
-## Sources and companion material
-
 The source-verified API references in this guide were checked against
 libraries.scm, float.scm/float.asm, graphics.scm/graphics.asm, plotting.scm,
-time.scm/time.asm,
+time.scm/time.asm, heap.scm/heap_stats.asm,
 ports.asm/data.scm, architecture.inc, and the focused tests. Companion
 references are README.md, GRAPHICS.txt, docs/FLOATING-POINT.md,
-docs/PLOTTING.md, docs/TIMING.md, and docs/CONFORMANCE.md. Example files are on the D64 and
+docs/PLOTTING.md, docs/TIMING.md, docs/HEAP.md, and docs/CONFORMANCE.md. Example files are on the D64 and
 in examples/. These describe the shipped implementation's behavior.
 
 - [R7RS-small corrected report and standard libraries](https://standards.scheme.org/corrected-r7rs/)

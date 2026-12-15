@@ -99,6 +99,13 @@ rt_init_copy_page:
     sta free_head
     lda #>HEAP_BASE
     sta free_head+1
+    lda #<HEAP_CELLS
+    sta free_count
+    lda #>HEAP_CELLS
+    sta free_count+1
+    lda #0
+    sta gc_count
+    sta gc_count+1
     rts
 
 ; A=tag. Return fresh, zeroed cell in val. Preserve p, q, num, text_ptr.
@@ -126,6 +133,11 @@ rt_alloc_have:
     iny
     #hlda rt_work
     sta free_head+1
+    lda free_count
+    bne rt_alloc_count_low
+    dec free_count+1
+rt_alloc_count_low:
+    dec free_count
     ldy #7
     lda #0
 rt_alloc_zero:
@@ -510,6 +522,12 @@ rt_mark_range_limit:
 collect_garbage:
     jsr gc_queue_init
     jsr lookup_cache_init
+    ; A saturated counter remains useful; silently wrapping would mislead
+    ; memory reports after a long-running session.
+    lda gc_count
+    and gc_count+1
+    cmp #$ff
+    beq rt_gc_count_done
     inc gc_count
     bne rt_gc_count_done
     inc gc_count+1
