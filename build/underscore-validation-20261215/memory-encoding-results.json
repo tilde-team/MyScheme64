@@ -1,0 +1,45 @@
+{
+  "passed": 4,
+  "total": 4,
+  "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+  "suite_sha256": {
+    "tests\\console-encoding.json": "951149d10d0f4f50e20d2334764abbe57b2cf0f91d9c25a4cf037abf683f3f85"
+  },
+  "case_selector": null,
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU",
+  "seconds": 3.057,
+  "tests": [
+    {
+      "name": "underscore-text-port-preserves-ascii",
+      "suite": "console-encoding.json",
+      "passed": true,
+      "actual": "(95 95 95)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "underscore-current-output-port-preserves-ascii",
+      "suite": "console-encoding.json",
+      "passed": true,
+      "actual": "(95 95 95)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "underscore-and-petscii-bytevector-values-stay-distinct",
+      "suite": "console-encoding.json",
+      "passed": true,
+      "actual": "#u8(95 164)",
+      "error": 0,
+      "garbage_collections": 0
+    },
+    {
+      "name": "underscore-symbol-string-roundtrip-remains-ascii",
+      "suite": "console-encoding.json",
+      "passed": true,
+      "actual": "(#t (97 95 98))",
+      "error": 0,
+      "garbage_collections": 0
+    }
+  ]
+}

@@ -140,8 +140,11 @@ inside typed strings. Use escapes such as `\x41;` when an exact character
 value matters. Existing source files use their actual source bytes.
 On the C64/C64U keyboard, Shift+asterisk supplies Scheme backquote. Its
 PETSCII graphics glyph is normalized to ASCII 96 before reading the form,
-including inside typed strings and character literals. The left-arrow key
-supplies underscore (ASCII 95). The displayed glyphs remain C64 glyphs.
+including inside typed strings and character literals. Commodore-logo + @
+supplies underscore (ASCII 95); the left-arrow shortcut also remains valid.
+Console output renders underscores with PETSCII 164, the low-line glyph.
+Source-file bytes and redirected output retain their ASCII values. The
+backquote still displays the C64 graphics glyph during line editing.
 The KERNAL screen editor handles ordinary current-line editing before
 Return. Do not assume a command history or multi-line editing facility.
 

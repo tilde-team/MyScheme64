@@ -1,0 +1,24 @@
+{
+  "passed": 2,
+  "total": 2,
+  "program_sha256": "bc3952356bb1e71c850100a8bb366d9f5fe3d7da9e38015e08a06e3468d0bba6",
+  "suite_sha256": "5fa8a8d5e3db7c0b75b008a145aea29fe2766304954f4c556e510704caa8aef5",
+  "fixture_sha256": {},
+  "disk_sha256": "da354f738ebb4591c6e2ac1e983dd5660f86668b50da7c9f9bfd7f307974bf1f",
+  "engine": "VICE x64sc / native 6510 / 16 MiB REU / true 1541-II emulation",
+  "seconds": 2.046,
+  "tests": [
+    {
+      "name": "underscore-text-file-remains-ascii",
+      "passed": true,
+      "actual": "(95 95 95 #t)",
+      "error": 0
+    },
+    {
+      "name": "underscore-binary-file-keeps-byte-values",
+      "passed": true,
+      "actual": "(95 164 #t)",
+      "error": 0
+    }
+  ]
+}

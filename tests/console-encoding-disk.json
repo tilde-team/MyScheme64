@@ -1,0 +1,14 @@
+[
+  {
+    "name": "underscore-text-file-remains-ascii",
+    "source": "(define p (open-output-file \"UND-TEXT\")) (display \"_\" p) (write-char #\\_ p) (write '_ p) (close-port p) (define q (open-binary-input-file \"UND-TEXT\")) (list (read-u8 q) (read-u8 q) (read-u8 q) (eof-object? (read-u8 q)))",
+    "expect": "(95 95 95 #t)",
+    "files": {}
+  },
+  {
+    "name": "underscore-binary-file-keeps-byte-values",
+    "source": "(define p (open-binary-output-file \"UND-BINARY\")) (write-u8 95 p) (write-u8 164 p) (close-port p) (define q (open-binary-input-file \"UND-BINARY\")) (list (read-u8 q) (read-u8 q) (eof-object? (read-u8 q)))",
+    "expect": "(95 164 #t)",
+    "files": {}
+  }
+]

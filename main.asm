@@ -47,6 +47,12 @@ repl_read:
     beq repl_line
     cmp #20
     beq repl_delete
+    ; Commodore+@ is the PETSCII low-line glyph. Keep Scheme ASCII inside.
+    cmp #$a4
+    bne repl_backquote
+    lda #$5f
+    jmp repl_store
+repl_backquote:
     ; Shift+* is PETSCII $C0. Translate it to Scheme's ASCII backquote.
     ; Source files bypass this interactive keyboard normalization.
     cmp #$c0
@@ -653,6 +659,12 @@ rom_putchar:
     lda #$37
     sta $01
     lda io_char
+    ; Translate only the console glyph; redirected ports retain ASCII 95.
+    cmp #$5f
+    bne putchar_lower
+    lda #$a4
+    jmp putchar_rom
+putchar_lower:
     ; Map ASCII lower case to C64 unshifted letter PETSCII.
     cmp #97
     bcc putchar_upper

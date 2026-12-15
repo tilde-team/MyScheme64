@@ -1,0 +1,102 @@
+{
+  "release": "2026-12-14 Shift+asterisk keyboard shortcut",
+  "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+  "turbo_program_sha256": "9b3549e9f7be77d33c1d049ed3915541a4fe371c19aba32c3b54bbfc8c05551b",
+  "native_sha256": "5babcbb63ccd00f7d8481f821e3b97d5fa2ff0d9f50c6a1dba7e6ed1b825c6f3",
+  "program_bytes": 50314,
+  "turbo_program_bytes": 50398,
+  "native_end": 45896,
+  "compiler": "64tass 1.60.3243",
+  "target": "6510 C64/Ultimate with 16 MiB REU",
+  "all_calculation_and_rendering_on_C64": true,
+  "physical_Ultimate_turbo_tested": false,
+  "complete_gnuplot_compatibility": false,
+  "verified_disk_image": "myscheme-fast.d64",
+  "disk_roundtrip_matches_both_tested_binaries": true,
+  "keyboard": {
+    "petscii": 192,
+    "ascii": 96,
+    "scope": "interactive REPL only",
+    "shift_asterisk_is_backquote": true,
+    "source_file_bytes_preserved": true
+  },
+  "startup": {
+    "engine": "VICE x64sc PAL / actual BASIC SYS to first keyboard request",
+    "previous_program_sha256": "02189e312a4bf1e0c279405743c798d5100e55aa224576007360ae4e306be4ab",
+    "before_cycles": 1437470497,
+    "after_cycles": 871113777,
+    "fewer_cycles_percent": 39.39953697707091,
+    "same_clock_speedup": 1.6501524082772026,
+    "excludes_file_transfer": true
+  },
+  "heap_cache": {
+    "c64_start": 47104,
+    "pages": 8,
+    "page_bytes": 256
+  },
+  "bootstrap_binding_index": {
+    "reu_start": 16121856,
+    "bytes": 65536
+  },
+  "reports": [
+    {
+      "report": "build/keyboard-keyboard-results.json",
+      "passed": 11,
+      "total": 11,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "62adb1e658e4a95345ce3b171b1c32e9559a95f75d5af45fb05f61bcbc8e7cb8",
+      "engine": "VICE x64sc / actual C64 ROM keyboard editor, native REPL and evaluation / 16 MiB REU"
+    },
+    {
+      "report": "build/keyboard-quasiquote-results.json",
+      "passed": 15,
+      "total": 15,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "953306977abe6ffc45a9dbc1cae67d16ac31bb68a1aa4baf4f700f7e557ed9f8",
+      "engine": "VICE x64sc / native 6510 / 16 MiB REU"
+    },
+    {
+      "report": "build/keyboard-repl-boundary-results.json",
+      "passed": 7,
+      "total": 7,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "7a9955fbabd3ea06469d138af0c8e73bf6d48c292e2397560d43c455f6bf4129",
+      "engine": "py65 NMOS 6502 / assembled REPL editor / ROM output bypassed"
+    },
+    {
+      "report": "build/keyboard-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "a07036e75fa3a65af9116d9fb910f8a287954275c704acb1d46d40fb67c7af53",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/keyboard-turbo-loader-results.json",
+      "passed": 1,
+      "total": 1,
+      "program_sha256": "9b3549e9f7be77d33c1d049ed3915541a4fe371c19aba32c3b54bbfc8c05551b",
+      "report_sha256": "43d8403d86ef5d81b1c25e8edd10cab9fc118f69f4af159067ab84359ae6272f",
+      "engine": "VICE x64sc / actual BASIC autostart PRG mode 1 / 16 MiB REU"
+    },
+    {
+      "report": "build/keyboard-disk-roundtrip-results.json",
+      "passed": 5,
+      "total": 5,
+      "program_sha256": "046c751b4af35519173fb103153f054c5d9f2a3e07dfafc91f535846be4f4881",
+      "report_sha256": "bd549325d480999b06825d1fd23534c115c3d22e6606eefa6bbe23e55e448264",
+      "engine": "VICE c1541 / D64 creation and byte-exact extraction"
+    }
+  ],
+  "prior_release_validation": {
+    "report": "build/previous-startup-release-validation.json",
+    "report_sha256": "78ddf2f22cb208f1dfce33431a423c0b33644db87ac611273a18276f0935d375",
+    "program_sha256": "be265dbf31d46d906cbe66ec65b850aaabd0fc7c5e048756150567b3c185c979",
+    "note": "The full 1645 Scheme-case regression and previous component reports belong to the prior startup build. Current keyboard-only changes have the fresh focused reports listed above."
+  },
+  "usage_guide": {
+    "note": "The included PDF documents the earlier timing release; current keyboard notes are in README.md and docs/guide-core.md."
+  },
+  "rebuild_in_MyScheme_matches_tested_binary": true,
+  "rebuilt_labels_semantically_match": true
+}

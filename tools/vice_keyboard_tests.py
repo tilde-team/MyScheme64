@@ -31,12 +31,23 @@ CASES = (
     ('shift-star-in-string', b'"\xc0"\r', b'"`"\0', '"`"'),
     ('shift-star-character-literal', b'#\\\xc0\r', b'#\\`\0', '#\\`'),
     ('left-arrow-is-underscore', b"'\x5f\r", b"'_\0", '_'),
+    ('commodore-at-is-underscore', b"'\xa4\r", b"'_\0", '_'),
+    ('commodore-at-in-string', b'"\xa4"\r', b'"_"\0', '"_"'),
+    ('commodore-at-character-literal', b'#\\\xa4\r', b'#\\_\0', '#\\_'),
+    ('rom-alias-of-commodore-at', b"'\xe4\r", b"'_\0", '_'),
     ('unshifted-letter-case', b'"A"\r', b'"a"\0', '"a"'),
     ('shifted-letter-case', b'"\xc1"\r', b'"A"\0', '"A"'),
     ('delete-before-return', b'\xc01\x142\r', b'`2\0', '2'),
     ('rom-alias-of-ascii-grave', b'\x60(3)\r', b'`(3)\0', '(3)'),
 )
-RAW_SOURCE = b'(char->integer (string-ref "\xc0" 0))\0'
+RAW_SOURCES = (
+    ('source-backquote-graphics-byte-is-preserved',
+     b'(char->integer (string-ref "\xc0" 0))\0', '192'),
+    ('source-underscore-graphics-byte-is-preserved',
+     b'(char->integer (string-ref "\xa4" 0))\0', '164'),
+)
+CONSOLE_SOURCE = (b'(begin (display "_") (newline) (write-char #\\_) '
+                  b'(newline) (write \'_) (newline) 42)\0')
 
 
 def output_capture() -> list[int]:
@@ -103,15 +114,55 @@ def main() -> int:
                           expected_input=expected_input, expected=expected))
         append_capture(commands, directory, labels)
 
-    directory = run / 'source-bytes-are-not-keyboard-normalized'
+    for name, source, expected in RAW_SOURCES:
+        directory = run / name
+        directory.mkdir()
+        source_file = directory / 'source.prg'
+        source_file.write_bytes(bytes(word(labels['INPUT_BUFFER'])) + source)
+        commands.extend(['undump ' + quoted(snapshot), 'delete',
+                         'load ' + quoted(source_file) + ' 0'])
+        append_capture(commands, directory, labels, source=True)
+        cases.append(dict(name=name, directory=directory,
+                          expected_input=None, expected=expected))
+
+    # Exercise the public display/write-char/write procedures with real ROM
+    # output, then capture a separate serialization of their final value.
+    directory = run / 'console-underscore-glyphs'
     directory.mkdir()
     source_file = directory / 'source.prg'
-    source_file.write_bytes(bytes(word(labels['INPUT_BUFFER'])) + RAW_SOURCE)
+    source_file.write_bytes(bytes(word(labels['INPUT_BUFFER'])) + CONSOLE_SOURCE)
+    stub = [0xA9, labels['INPUT_BUFFER'] & 255, 0x85, labels['src'],
+            0xA9, labels['INPUT_BUFFER'] >> 8, 0x85, labels['src'] + 1,
+            0xA9, 0, 0x8D, *word(labels['interactive']),
+            0x20, *word(labels['run_source']), 0x4C, *word(STOP)]
     commands.extend(['undump ' + quoted(snapshot), 'delete',
-                     'load ' + quoted(source_file) + ' 0'])
-    append_capture(commands, directory, labels, source=True)
+                     'f $0400 $07e7 20', 'load ' + quoted(source_file) + ' 0',
+                     store(STUB, stub), 'r sp=$ff',
+                     f'break exec ${STOP:04x}', f'g ${STUB:04x}', 'delete',
+                     'save ' + quoted(directory / 'screen.prg') + ' 0 $0400 $07e7',
+                     'save ' + quoted(directory / 'error.prg') +
+                     f' 0 ${labels["error_code"]:04x} ${labels["error_code"]:04x}'])
+    append_capture(commands, directory, labels)
     cases.append(dict(name=directory.name, directory=directory,
-                      expected_input=None, expected='192'))
+                      expected_input=None, expected='42', console_underscores=3))
+
+    directory = run / 'console-gateway-preserves-character-and-index-registers'
+    directory.mkdir()
+    saved = CAPTURE + 40
+    stub = [0xA9, 95, 0xA2, 90, 0xA0, 165,
+            0x20, *word(labels.get('rom_putchar', labels['putchar'])),
+            0x8D, *word(saved), 0x8E, *word(saved + 1), 0x8C, *word(saved + 2),
+            0x4C, *word(STOP)]
+    commands.extend(['undump ' + quoted(snapshot), 'delete',
+                     'f $0400 $07e7 20', store(STUB, stub), 'r sp=$ff',
+                     f'break exec ${STOP:04x}', f'g ${STUB:04x}', 'delete',
+                     'save ' + quoted(directory / 'output.prg') + f' 0 ${saved:04x} ${saved + 2:04x}',
+                     'save ' + quoted(directory / 'screen.prg') + ' 0 $0400 $07e7',
+                     'save ' + quoted(directory / 'error.prg') +
+                     f' 0 ${labels["error_code"]:04x} ${labels["error_code"]:04x}'])
+    cases.append(dict(name=directory.name, directory=directory,
+                      expected_input=None, expected=[95, 90, 165],
+                      registers=True, console_underscores=1))
     commands.append('quit')
     script = run / 'keyboard.mon'
     script.write_text('\n'.join(commands) + '\n', encoding='ascii')
@@ -127,7 +178,8 @@ def main() -> int:
         row = dict(name=case['name'], passed=False, expected=case['expected'])
         try:
             directory = case['directory']
-            actual = (directory / 'output.prg').read_bytes()[2:].rstrip(b'\0').decode('latin1')
+            output = (directory / 'output.prg').read_bytes()[2:]
+            actual = list(output) if case.get('registers') else output.rstrip(b'\0').decode('latin1')
             error = (directory / 'error.prg').read_bytes()[2]
             checks = dict(native_evaluation_returned=exit_code == 0,
                           no_scheme_error=error == 0, value_matches=actual == case['expected'])
@@ -136,6 +188,18 @@ def main() -> int:
                 checks['keyboard_bytes_match'] = actual_input == case['expected_input']
                 row.update(keyboard_petscii=list(case['keys']),
                            expected_input=list(case['expected_input']), actual_input=list(actual_input))
+                if '_' in case['expected']:
+                    screen = (directory / 'screen.prg').read_bytes()[2:]
+                    screen_rows = [screen[i:i + 40] for i in range(0, len(screen), 40)]
+                    result_row = next(r for r in reversed(screen_rows) if r.strip(b' '))
+                    checks['underscore_result_uses_screen_code_100'] = (
+                        result_row.count(100) == case['expected'].count('_') and 31 not in result_row)
+                    row['result_screen_codes'] = list(result_row.rstrip(b' '))
+            if 'console_underscores' in case:
+                screen = (directory / 'screen.prg').read_bytes()[2:]
+                checks['display_write_and_write_char_use_screen_code_100'] = (
+                    screen.count(100) == case['console_underscores'] and 31 not in screen)
+                row['underscore_screen_cells'] = screen.count(100)
             row.update(actual=actual, error=error, checks=checks,
                        passed=all(checks.values()))
         except Exception as error:

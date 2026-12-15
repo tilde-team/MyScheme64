@@ -1,0 +1,22 @@
+[
+  {
+    "name": "underscore-text-port-preserves-ascii",
+    "source": "(let ((p (open-output-string))) (display \"_\" p) (write-char #\\_ p) (write '_ p) (map char->integer (string->list (get-output-string p))))",
+    "expect": "(95 95 95)"
+  },
+  {
+    "name": "underscore-current-output-port-preserves-ascii",
+    "source": "(let ((p (open-output-string))) (parameterize ((current-output-port p)) (display \"_\") (write-char #\\_) (write '_)) (map char->integer (string->list (get-output-string p))))",
+    "expect": "(95 95 95)"
+  },
+  {
+    "name": "underscore-and-petscii-bytevector-values-stay-distinct",
+    "source": "(let ((p (open-output-bytevector))) (write-u8 95 p) (write-u8 164 p) (get-output-bytevector p))",
+    "expect": "#u8(95 164)"
+  },
+  {
+    "name": "underscore-symbol-string-roundtrip-remains-ascii",
+    "source": "(let ((p (open-output-string))) (write 'a_b p) (list (equal? (read (open-input-string (get-output-string p))) 'a_b) (map char->integer (string->list (get-output-string p)))))",
+    "expect": "(#t (97 95 98))"
+  }
+]
